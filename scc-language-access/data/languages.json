@@ -1,0 +1,179 @@
+{
+  "schema_version": 1,
+  "note": "Planning metadata, not completed translations. Interface locale and spoken service language are separate selections. Chinese script preference cannot determine Mandarin versus Cantonese. Filipino interface may offer a Tagalog service search while preserving the provider's original label.",
+  "locales": [
+    {
+      "code": "en",
+      "label": "English",
+      "native_label": "English",
+      "direction": "ltr",
+      "suggested_service_languages": [
+        "en"
+      ],
+      "translation_status": "source_text_to_be_written",
+      "human_review_status": "not_reviewed"
+    },
+    {
+      "code": "zh-Hans",
+      "label": "Chinese (Simplified)",
+      "native_label": "中文（简体）",
+      "direction": "ltr",
+      "suggested_service_languages": [
+        "cmn",
+        "yue"
+      ],
+      "translation_status": "planned",
+      "human_review_status": "not_reviewed"
+    },
+    {
+      "code": "zh-Hant",
+      "label": "Chinese (Traditional)",
+      "native_label": "中文（繁體）",
+      "direction": "ltr",
+      "suggested_service_languages": [
+        "cmn",
+        "yue"
+      ],
+      "translation_status": "planned",
+      "human_review_status": "not_reviewed"
+    },
+    {
+      "code": "fil",
+      "label": "Filipino",
+      "native_label": "Filipino",
+      "direction": "ltr",
+      "suggested_service_languages": [
+        "tl"
+      ],
+      "translation_status": "planned",
+      "human_review_status": "not_reviewed"
+    },
+    {
+      "code": "fr",
+      "label": "French",
+      "native_label": "Français",
+      "direction": "ltr",
+      "suggested_service_languages": [
+        "fr"
+      ],
+      "translation_status": "planned",
+      "human_review_status": "not_reviewed"
+    },
+    {
+      "code": "de",
+      "label": "German",
+      "native_label": "Deutsch",
+      "direction": "ltr",
+      "suggested_service_languages": [
+        "de"
+      ],
+      "translation_status": "planned",
+      "human_review_status": "not_reviewed"
+    },
+    {
+      "code": "hi",
+      "label": "Hindi",
+      "native_label": "हिन्दी",
+      "direction": "ltr",
+      "suggested_service_languages": [
+        "hi"
+      ],
+      "translation_status": "planned",
+      "human_review_status": "not_reviewed"
+    },
+    {
+      "code": "it",
+      "label": "Italian",
+      "native_label": "Italiano",
+      "direction": "ltr",
+      "suggested_service_languages": [
+        "it"
+      ],
+      "translation_status": "planned",
+      "human_review_status": "not_reviewed"
+    },
+    {
+      "code": "ja",
+      "label": "Japanese",
+      "native_label": "日本語",
+      "direction": "ltr",
+      "suggested_service_languages": [
+        "ja"
+      ],
+      "translation_status": "planned",
+      "human_review_status": "not_reviewed"
+    },
+    {
+      "code": "ko",
+      "label": "Korean",
+      "native_label": "한국어",
+      "direction": "ltr",
+      "suggested_service_languages": [
+        "ko"
+      ],
+      "translation_status": "planned",
+      "human_review_status": "not_reviewed"
+    },
+    {
+      "code": "fa",
+      "label": "Persian",
+      "native_label": "فارسی",
+      "direction": "rtl",
+      "suggested_service_languages": [
+        "fa"
+      ],
+      "translation_status": "planned",
+      "human_review_status": "not_reviewed"
+    },
+    {
+      "code": "ru",
+      "label": "Russian",
+      "native_label": "Русский",
+      "direction": "ltr",
+      "suggested_service_languages": [
+        "ru"
+      ],
+      "translation_status": "planned",
+      "human_review_status": "not_reviewed"
+    },
+    {
+      "code": "es",
+      "label": "Spanish",
+      "native_label": "Español",
+      "direction": "ltr",
+      "suggested_service_languages": [
+        "es"
+      ],
+      "translation_status": "planned",
+      "human_review_status": "not_reviewed"
+    },
+    {
+      "code": "vi",
+      "label": "Vietnamese",
+      "native_label": "Tiếng Việt",
+      "direction": "ltr",
+      "suggested_service_languages": [
+        "vi"
+      ],
+      "translation_status": "planned",
+      "human_review_status": "not_reviewed"
+    }
+  ],
+  "service_language_labels": {
+    "en": "English",
+    "cmn": "Mandarin",
+    "yue": "Cantonese",
+    "tl": "Tagalog",
+    "fr": "French",
+    "de": "German",
+    "hi": "Hindi",
+    "it": "Italian",
+    "ja": "Japanese",
+    "ko": "Korean",
+    "fa": "Persian / Farsi",
+    "ru": "Russian",
+    "es": "Spanish",
+    "vi": "Vietnamese",
+    "pa": "Punjabi"
+  }
+}

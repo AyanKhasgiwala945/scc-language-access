@@ -1,0 +1,285 @@
+{
+  "schema_version": 1,
+  "scope": "Santa Clara County pilot",
+  "checked_timezone": "America/Los_Angeles",
+  "categories": {
+    "work": "Work support",
+    "legal_advocacy": "Legal and advocacy",
+    "benefits_health_access": "Benefits and health access"
+  },
+  "sources": [
+    {
+      "id": "county-worker-partners",
+      "url": "https://desj.santaclaracounty.gov/olse/partnerships",
+      "publisher": "County of Santa Clara",
+      "title": "OLSE partnerships",
+      "checked_on": "2026-10-15"
+    },
+    {
+      "id": "day-worker-home",
+      "url": "https://www.dayworkercentermv.org/",
+      "publisher": "Day Worker Center of Mountain View",
+      "title": "Home",
+      "checked_on": "2026-10-15"
+    },
+    {
+      "id": "ala-legal",
+      "url": "https://asianlawalliance.org/legal-services",
+      "publisher": "Asian Law Alliance",
+      "title": "Legal Services",
+      "checked_on": "2026-10-15"
+    },
+    {
+      "id": "cc-ombudsman",
+      "url": "https://www.ccscc.org/seniors-ombudsman",
+      "publisher": "Catholic Charities of Santa Clara County",
+      "title": "Long-term Care Ombudsman Program",
+      "checked_on": "2026-10-15"
+    },
+    {
+      "id": "scfhp-language",
+      "url": "https://www.scfhp.com/for-members/interpreter-and-translation-services/",
+      "publisher": "Santa Clara Family Health Plan",
+      "title": "Interpreter and translation services",
+      "checked_on": "2026-10-15"
+    },
+    {
+      "id": "ssa-apply",
+      "url": "https://ssa.santaclaracounty.gov/apply-public-benefits",
+      "publisher": "County of Santa Clara Social Services Agency",
+      "title": "Apply for public benefits",
+      "checked_on": "2026-10-15"
+    }
+  ],
+  "services": [
+    {
+      "service_area": "Santa Clara County, California",
+      "latitude": null,
+      "longitude": null,
+      "source_checked_on": "2026-10-15",
+      "provider_contacted": false,
+      "publication_status": "research_draft",
+      "id": "day-worker-mountain-view",
+      "name": "Day Worker Center of Mountain View — worker support",
+      "category": "work",
+      "city": "Mountain View",
+      "address": "113 Escuela Avenue, Mountain View, CA 94040",
+      "address_role": "service location listed by county",
+      "phone": "650-903-4102",
+      "service_url": "https://www.dayworkercentermv.org/",
+      "summary": "Employment connections and worker training.",
+      "language_support": [
+        {
+          "languages": [
+            "en",
+            "es"
+          ],
+          "mode": "listed_method_unspecified",
+          "details": "County partner listing names English and Spanish; the communication method is not specified.",
+          "source_ids": [
+            "county-worker-partners"
+          ]
+        }
+      ],
+      "hours_text": "Center website: Monday–Saturday, 7:00 a.m.–3:30 p.m.; individual programs may have different hours.",
+      "access_steps": [
+        "Use the provider website's For Workers section or call the center."
+      ],
+      "eligibility_note": "Intended for day workers; confirm the relevant program with the center.",
+      "source_ids": [
+        "county-worker-partners",
+        "day-worker-home"
+      ],
+      "remaining_checks": [
+        "Verify coordinates and program-specific intake details."
+      ]
+    },
+    {
+      "service_area": "Santa Clara County, California",
+      "latitude": null,
+      "longitude": null,
+      "source_checked_on": "2026-10-15",
+      "provider_contacted": false,
+      "publication_status": "research_draft",
+      "id": "asian-law-alliance",
+      "name": "Asian Law Alliance — legal services",
+      "category": "legal_advocacy",
+      "city": "San Jose",
+      "address": "991 W. Hedding Street #202, San Jose, CA 95126",
+      "address_role": "published organization office; walk-in availability not established",
+      "phone": "408-287-9710",
+      "service_url": "https://asianlawalliance.org/legal-services",
+      "summary": "Legal assistance involving housing, benefits and immigration.",
+      "language_support": [
+        {
+          "languages": [
+            "cmn",
+            "yue",
+            "es",
+            "vi",
+            "tl",
+            "ko"
+          ],
+          "mode": "staff_or_volunteers",
+          "details": "Provider identifies multilingual attorneys, support personnel and volunteers; this does not establish daily availability.",
+          "source_ids": [
+            "ala-legal"
+          ]
+        }
+      ],
+      "hours_text": null,
+      "access_steps": [
+        "Use the provider's Get Help link or call to discuss intake and language needs."
+      ],
+      "eligibility_note": "Acceptance depends on the legal issue and program; refer to the provider's intake process.",
+      "source_ids": [
+        "ala-legal"
+      ],
+      "remaining_checks": [
+        "Verify coordinates, hours and appointment instructions."
+      ]
+    },
+    {
+      "service_area": "Santa Clara County, California",
+      "latitude": null,
+      "longitude": null,
+      "source_checked_on": "2026-10-15",
+      "provider_contacted": false,
+      "publication_status": "research_draft",
+      "id": "ccscc-ombudsman",
+      "name": "Catholic Charities — Long-term Care Ombudsman Program",
+      "category": "legal_advocacy",
+      "city": "San Jose",
+      "address": "2625 Zanker Rd, Suite 201, San Jose, CA 95134",
+      "address_role": "organization address in page footer; program walk-in site not established",
+      "phone": "408-944-0567",
+      "service_url": "https://www.ccscc.org/seniors-ombudsman",
+      "summary": "Advocacy for residents of long-term-care facilities.",
+      "language_support": [
+        {
+          "languages": [
+            "en",
+            "es",
+            "ja",
+            "cmn",
+            "yue",
+            "tl",
+            "pa",
+            "hi",
+            "fa"
+          ],
+          "mode": "listed_method_unspecified",
+          "details": "Program lists these languages without identifying staff versus interpreter arrangements.",
+          "source_ids": [
+            "cc-ombudsman"
+          ]
+        }
+      ],
+      "hours_text": null,
+      "access_steps": [
+        "Call the program's published contact number to discuss assistance and language needs."
+      ],
+      "eligibility_note": "For residents of long-term-care facilities in Santa Clara County; the page also describes support for families and others.",
+      "source_ids": [
+        "cc-ombudsman"
+      ],
+      "remaining_checks": [
+        "Establish whether the administrative address should appear as a map pin.",
+        "Confirm program contact hours and language-request arrangements."
+      ]
+    },
+    {
+      "service_area": "Santa Clara County, California",
+      "latitude": null,
+      "longitude": null,
+      "source_checked_on": "2026-10-15",
+      "provider_contacted": false,
+      "publication_status": "research_draft",
+      "id": "scfhp-interpreting",
+      "name": "Santa Clara Family Health Plan — interpreter access",
+      "category": "benefits_health_access",
+      "city": "San Jose",
+      "address": "6201 San Ignacio Ave., San Jose, CA 95119",
+      "address_role": "health-plan administrative address; interpretation is arranged through member services or care providers",
+      "phone": "800-260-2055",
+      "service_url": "https://www.scfhp.com/for-members/interpreter-and-translation-services/",
+      "summary": "Member access to appointment interpreters and translated information.",
+      "language_support": [
+        {
+          "languages": [],
+          "mode": "interpreter_on_request_unenumerated",
+          "details": "Provider offers language interpretation generally; this page does not enumerate every supported spoken language.",
+          "source_ids": [
+            "scfhp-language"
+          ]
+        }
+      ],
+      "hours_text": "Medi-Cal customer service: weekdays 8:30 a.m.–5:00 p.m. Other plan contacts have different hours; see source.",
+      "access_steps": [
+        "Tell the doctor's office or member services that an interpreter is needed.",
+        "For in-person interpretation, the provider requests at least 72 hours' notice and may need longer for some languages.",
+        "The page says telephone interpretation does not require advance notice."
+      ],
+      "eligibility_note": "Member service; distinguish Medi-Cal from DualConnect. It is not a general-purpose public interpreting service.",
+      "source_ids": [
+        "scfhp-language"
+      ],
+      "remaining_checks": [
+        "Keep plan-specific contact details separate.",
+        "Do not present the administrative address as an interpreter drop-in center.",
+        "Verify a selected language before claiming a confirmed language-specific match."
+      ]
+    },
+    {
+      "service_area": "Santa Clara County, California",
+      "latitude": null,
+      "longitude": null,
+      "source_checked_on": "2026-10-15",
+      "provider_contacted": false,
+      "publication_status": "research_draft",
+      "id": "ssa-benefits-center",
+      "name": "County Social Services — Benefits Assistance Center",
+      "category": "benefits_health_access",
+      "city": "San Jose",
+      "address": "1867 Senter Road, San Jose, CA 95112",
+      "address_role": "published application office",
+      "phone": "408-758-3800",
+      "service_url": "https://ssa.santaclaracounty.gov/apply-public-benefits",
+      "summary": "Application assistance for county public-benefit programs.",
+      "language_support": [
+        {
+          "languages": [
+            "es",
+            "vi"
+          ],
+          "mode": "written_information",
+          "details": "Application page links to Spanish and Vietnamese versions; this alone does not establish spoken-language availability.",
+          "source_ids": [
+            "ssa-apply"
+          ]
+        },
+        {
+          "languages": [],
+          "mode": "interpreter_on_request_unenumerated",
+          "details": "Page directs people needing a language interpreter to inform staff; particular languages are not listed here.",
+          "source_ids": [
+            "ssa-apply"
+          ]
+        }
+      ],
+      "hours_text": "In-person applications: weekdays 8:00 a.m.–5:00 p.m., excluding county holidays.",
+      "access_steps": [
+        "Use the official application page for online, phone or in-person options.",
+        "Inform staff when interpreter assistance is needed."
+      ],
+      "eligibility_note": "Requirements vary by benefit program; link to official information rather than determining eligibility in this app.",
+      "source_ids": [
+        "ssa-apply"
+      ],
+      "remaining_checks": [
+        "Verify map coordinates.",
+        "Check the linked translated pages and any program-specific language instructions."
+      ]
+    }
+  ]
+}

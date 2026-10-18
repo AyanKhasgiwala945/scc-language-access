@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Santa Clara County Resources</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>Find help in your language</h1>
+    <p>Explore language support at services in Santa Clara County.</p>
+
+    <form id="search-form">
+      <label for="service-language">Language you need help in</label>
+      <select id="service-language">
+        <option value="all">All languages</option>
+        <option value="en">English</option>
+        <option value="cmn">Mandarin Chinese (普通话 / 普通話)</option>
+        <option value="yue">Cantonese Chinese (粤语 / 粵語)</option>
+        <option value="tl">Filipino / Tagalog</option>
+        <option value="fr">French (Français)</option>
+        <option value="de">German (Deutsch)</option>
+        <option value="hi">Hindi (हिंदी)</option>
+        <option value="it">Italian (Italiano)</option>
+        <option value="ja">Japanese (日本語)</option>
+        <option value="ko">Korean (한국어)</option>
+        <option value="fa">Persian (فارسی)</option>
+        <option value="ru">Russian (Русский)</option>
+        <option value="es">Spanish (Español)</option>
+        <option value="vi">Vietnamese (Tiếng Việt)</option>
+      </select>
+
+      <label for="category">Service type</label>
+      <select id="category">
+        <option value="all">All services</option>
+        <option value="work">Work support</option>
+        <option value="legal_advocacy">Legal and advocacy</option>
+        <option value="benefits_health_access">Benefits and health access</option>
+      </select>
+
+      <label for="city">City</label>
+      <select id="city">
+        <option value="all">All cities</option>
+        <option value="San Jose">San Jose</option>
+        <option value="Mountain View">Mountain View</option>
+      </select>
+
+      <button type="submit">Show my selections</button>
+    </form>
+
+    <p id="selection-summary" role="status">
+      Choose your preferences above.
+    </p>
+  </main>
+</body>
+</html>
