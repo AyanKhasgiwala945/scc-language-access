@@ -1,0 +1,445 @@
+{
+  "schema_version": 1,
+  "updated_on": "2026-10-18",
+  "scope": "Selected public contact locations for the 30-resource Santa Clara County and nearby Bay Area pilot",
+  "notes": [
+    "Public-source address research and Census exact address matches; not provider or field verification.",
+    "Contact offices are distinguished from appointment venues, tutoring sites and other program locations.",
+    "Pins do not establish eligibility, walk-in availability or selected-language availability.",
+    "Approximate address coordinates are separate from the published addresses used for directions.",
+    "Phone-only, multiple-site, administrative, confidential and unresolved locations remain in the resource list without pins."
+  ],
+  "locations": [
+    {
+      "service_id": "asian-law-alliance",
+      "published_address": "991 W. Hedding Street #202, San Jose, CA 95126",
+      "latitude": 37.342017809136,
+      "longitude": -121.921350835506,
+      "location_role": "published organization office; walk-in availability not established",
+      "visit_note": "Published legal-services office, Suite 202. Contact intake before visiting; walk-in availability has not been established.",
+      "address_sources": [
+        {
+          "id": "ala-legal",
+          "url": "https://asianlawalliance.org/legal-services",
+          "publisher": "Asian Law Alliance",
+          "title": "Legal Services",
+          "checked_on": "2026-10-15"
+        }
+      ],
+      "coordinate_source": {
+        "provider": "U.S. Census Bureau Geocoder",
+        "endpoint": "https://geocoding.geo.census.gov/geocoder/locations/addressbatch",
+        "benchmark": "Public_AR_Current (4)",
+        "checked_on": "2026-10-18",
+        "match": "Match",
+        "match_type": "Exact",
+        "matched_address": "991 W HEDDING ST, SAN JOSE, CA, 95126",
+        "tiger_line_id": "122903577",
+        "side": "R",
+        "accuracy_note": "Coordinate interpolated along a street address range; entrance and building position have not been field-verified."
+      }
+    },
+    {
+      "service_id": "day-worker-mountain-view",
+      "published_address": "113 Escuela Avenue, Mountain View, CA 94040",
+      "latitude": 37.400253677862,
+      "longitude": -122.091828834142,
+      "location_role": "service location listed by county",
+      "visit_note": "Public worker-support center. Call to confirm the program and current visiting arrangements.",
+      "address_sources": [
+        {
+          "id": "county-worker-partners",
+          "url": "https://desj.santaclaracounty.gov/olse/partnerships",
+          "publisher": "County of Santa Clara",
+          "title": "OLSE partnerships",
+          "checked_on": "2026-10-18"
+        },
+        {
+          "id": "day-worker-home",
+          "url": "https://www.dayworkercentermv.org/",
+          "publisher": "Day Worker Center of Mountain View",
+          "title": "Home",
+          "checked_on": "2026-10-15"
+        }
+      ],
+      "coordinate_source": {
+        "provider": "U.S. Census Bureau Geocoder",
+        "endpoint": "https://geocoding.geo.census.gov/geocoder/locations/addressbatch",
+        "benchmark": "Public_AR_Current (4)",
+        "checked_on": "2026-10-18",
+        "match": "Match",
+        "match_type": "Exact",
+        "matched_address": "113 ESCUELA AVE, MOUNTAIN VIEW, CA, 94040",
+        "tiger_line_id": "122954312",
+        "side": "L",
+        "accuracy_note": "Coordinate interpolated along a street address range; entrance and building position have not been field-verified."
+      }
+    },
+    {
+      "service_id": "iiba-fremont-immigration",
+      "published_address": "39055 Hastings Street, Suite 202, Fremont, CA 94538",
+      "latitude": 37.55281868021,
+      "longitude": -121.984193505494,
+      "location_role": "Published office; initial consultation is booked by phone",
+      "visit_note": "Fremont office, Suite 202. Book the initial phone consultation and confirm any in-person appointment and language arrangements.",
+      "address_sources": [
+        {
+          "id": "iiba-fremont",
+          "url": "https://iibayarea.org/offices/fremont/",
+          "publisher": "Immigration Institute of the Bay Area",
+          "title": "Fremont",
+          "checked_on": "2026-10-18"
+        },
+        {
+          "id": "iiba-faq",
+          "url": "https://iibayarea.org/services/faqs/",
+          "publisher": "Immigration Institute of the Bay Area",
+          "title": "Frequently Asked Questions",
+          "checked_on": "2026-10-18"
+        }
+      ],
+      "coordinate_source": {
+        "provider": "U.S. Census Bureau Geocoder",
+        "endpoint": "https://geocoding.geo.census.gov/geocoder/locations/addressbatch",
+        "benchmark": "Public_AR_Current (4)",
+        "checked_on": "2026-10-18",
+        "match": "Match",
+        "match_type": "Exact",
+        "matched_address": "39055 HASTINGS ST, FREMONT, CA, 94538",
+        "tiger_line_id": "606293784",
+        "side": "R",
+        "accuracy_note": "Coordinate interpolated along a street address range; entrance and building position have not been field-verified."
+      }
+    },
+    {
+      "service_id": "kgaclc-legal-clinics",
+      "published_address": "1030 The Alameda, San Jose, CA 95126",
+      "latitude": 37.331550783628,
+      "longitude": -121.910076975141,
+      "location_role": "Published law-center office; clinics require appointments",
+      "visit_note": "Law-center office. Advice clinics require appointments; confirm the session location when booking.",
+      "address_sources": [
+        {
+          "id": "kgaclc-home",
+          "url": "https://law.scu.edu/centers/kgaclc/",
+          "publisher": "Santa Clara University",
+          "title": "Katharine & George Alexander Community Law Center",
+          "checked_on": "2026-10-18"
+        },
+        {
+          "id": "kgaclc-clients",
+          "url": "https://law.scu.edu/centers/kgaclc/our-clients-and-services/",
+          "publisher": "Santa Clara University",
+          "title": "Our Clients and Services",
+          "checked_on": "2026-10-18"
+        },
+        {
+          "id": "kgaclc-english",
+          "url": "https://law.scu.edu/centers/kgaclc/our-clients-and-services/advice-clinic---english/",
+          "publisher": "Santa Clara University",
+          "title": "Advice Clinic - English",
+          "checked_on": "2026-10-18"
+        },
+        {
+          "id": "kgaclc-spanish",
+          "url": "https://law.scu.edu/centers/kgaclc/our-clients-and-services/advice-clinic---spanish/",
+          "publisher": "Santa Clara University",
+          "title": "Advice Clinic - Spanish",
+          "checked_on": "2026-10-18"
+        }
+      ],
+      "coordinate_source": {
+        "provider": "U.S. Census Bureau Geocoder",
+        "endpoint": "https://geocoding.geo.census.gov/geocoder/locations/addressbatch",
+        "benchmark": "Public_AR_Current (4)",
+        "checked_on": "2026-10-18",
+        "match": "Match",
+        "match_type": "Exact",
+        "matched_address": "1030 THE ALAMEDA, SAN JOSE, CA, 95126",
+        "tiger_line_id": "638207787",
+        "side": "R",
+        "accuracy_note": "Coordinate interpolated along a street address range; entrance and building position have not been field-verified."
+      }
+    },
+    {
+      "service_id": "legal-aid-san-mateo",
+      "published_address": "330 Twin Dolphin Drive, Suite 123, Redwood City, CA 94065",
+      "latitude": 37.521386329287,
+      "longitude": -122.2583861336,
+      "location_role": "Published office; call to arrange an appointment",
+      "visit_note": "Public office, Suite 123. Call to arrange an appointment and ask about the entrance on the opposite side from the 330 front entrance.",
+      "address_sources": [
+        {
+          "id": "lassmc-contact",
+          "url": "https://www.legalaidsmc.org/contact",
+          "publisher": "Legal Aid Society of San Mateo County",
+          "title": "Contact",
+          "checked_on": "2026-10-18"
+        },
+        {
+          "id": "lassmc-help",
+          "url": "https://www.legalaidsmc.org/getting-help",
+          "publisher": "Legal Aid Society of San Mateo County",
+          "title": "Getting Help",
+          "checked_on": "2026-10-18"
+        }
+      ],
+      "coordinate_source": {
+        "provider": "U.S. Census Bureau Geocoder",
+        "endpoint": "https://geocoding.geo.census.gov/geocoder/locations/addressbatch",
+        "benchmark": "Public_AR_Current (4)",
+        "checked_on": "2026-10-18",
+        "match": "Match",
+        "match_type": "Exact",
+        "matched_address": "330 TWIN DOLPHIN DR, REDWOOD CITY, CA, 94065",
+        "tiger_line_id": "657640973",
+        "side": "R",
+        "accuracy_note": "Coordinate interpolated along a street address range; entrance and building position have not been field-verified."
+      }
+    },
+    {
+      "service_id": "next-door-survivor-support",
+      "published_address": "1400 Parkmoor Avenue, Suite 120, San Jose, CA 95126",
+      "latitude": 37.31651329838,
+      "longitude": -121.911440950622,
+      "location_role": "Public community office; shelter is separate",
+      "visit_note": "Public community office, Suite 120. This pin identifies the public office; the shelter is at a separate location. Contact the provider about access.",
+      "address_sources": [
+        {
+          "id": "next-door-help",
+          "url": "https://www.nextdoorsolutions.org/help",
+          "publisher": "Next Door Solutions to Domestic Violence",
+          "title": "Domestic Violence Help and Partner Violence Support",
+          "checked_on": "2026-10-18"
+        }
+      ],
+      "coordinate_source": {
+        "provider": "U.S. Census Bureau Geocoder",
+        "endpoint": "https://geocoding.geo.census.gov/geocoder/locations/addressbatch",
+        "benchmark": "Public_AR_Current (4)",
+        "checked_on": "2026-10-18",
+        "match": "Match",
+        "match_type": "Exact",
+        "matched_address": "1400 PARKMOOR AVE, SAN JOSE, CA, 95126",
+        "tiger_line_id": "657524589",
+        "side": "L",
+        "accuracy_note": "Coordinate interpolated along a street address range; entrance and building position have not been field-verified."
+      }
+    },
+    {
+      "service_id": "project-sentinel-tenant-landlord",
+      "published_address": "1490 El Camino Real, Santa Clara, CA 95050",
+      "latitude": 37.352288995664,
+      "longitude": -121.953202452822,
+      "location_role": "Published main office; appointments required",
+      "visit_note": "Main office. Appointments are required; ask about service coverage and the relevant department.",
+      "address_sources": [
+        {
+          "id": "sentinel-contact",
+          "url": "https://www.housing.org/contact",
+          "publisher": "Project Sentinel",
+          "title": "Contact",
+          "checked_on": "2026-10-18"
+        },
+        {
+          "id": "sentinel-disputes",
+          "url": "https://www.housing.org/dispute-resolution",
+          "publisher": "Project Sentinel",
+          "title": "Dispute Resolution",
+          "checked_on": "2026-10-18"
+        }
+      ],
+      "coordinate_source": {
+        "provider": "U.S. Census Bureau Geocoder",
+        "endpoint": "https://geocoding.geo.census.gov/geocoder/locations/addressbatch",
+        "benchmark": "Public_AR_Current (4)",
+        "checked_on": "2026-10-18",
+        "match": "Match",
+        "match_type": "Exact",
+        "matched_address": "1490 EL CAMINO REAL, SANTA CLARA, CA, 95050",
+        "tiger_line_id": "636547454",
+        "side": "L",
+        "accuracy_note": "Coordinate interpolated along a street address range; entrance and building position have not been field-verified."
+      }
+    },
+    {
+      "service_id": "sacred-heart-food-clothing",
+      "published_address": "1381 South First Street, San Jose, CA 95110",
+      "latitude": 37.316553146348,
+      "longitude": -121.874305137426,
+      "location_role": "Published service facility",
+      "visit_note": "Published food and clothing facility. Check membership, service-area and program visit rules before traveling.",
+      "address_sources": [
+        {
+          "id": "shcs-food",
+          "url": "https://www.sacredheartcs.org/programs-food-clothing",
+          "publisher": "Sacred Heart Community Service",
+          "title": "Food & Clothing",
+          "checked_on": "2026-10-18"
+        },
+        {
+          "id": "shcs-contact",
+          "url": "https://www.sacredheartcs.org/contact",
+          "publisher": "Sacred Heart Community Service",
+          "title": "Contact",
+          "checked_on": "2026-10-18"
+        }
+      ],
+      "coordinate_source": {
+        "provider": "U.S. Census Bureau Geocoder",
+        "endpoint": "https://geocoding.geo.census.gov/geocoder/locations/addressbatch",
+        "benchmark": "Public_AR_Current (4)",
+        "checked_on": "2026-10-18",
+        "match": "Match",
+        "match_type": "Exact",
+        "matched_address": "1381 S 1ST ST, SAN JOSE, CA, 95110",
+        "tiger_line_id": "122910714",
+        "side": "R",
+        "accuracy_note": "Coordinate interpolated along a street address range; entrance and building position have not been field-verified."
+      }
+    },
+    {
+      "service_id": "sccld-reading-program",
+      "published_address": "350 West Sixth Street, Gilroy, CA 95020",
+      "latitude": 37.005510136456,
+      "longitude": -121.572879350006,
+      "location_role": "Published South County Reading Program office; tutoring may occur elsewhere",
+      "visit_note": "South County Reading Program office in Gilroy Library. Contact the program before visiting; tutoring can occur at other branches or online.",
+      "address_sources": [
+        {
+          "id": "sccld-reading-about",
+          "url": "https://sccld.org/reading-program/about/",
+          "publisher": "Santa Clara County Library District",
+          "title": "About the Reading Program",
+          "checked_on": "2026-10-18"
+        },
+        {
+          "id": "sccld-reading-learner",
+          "url": "https://sccld.org/reading-program/become-a-learner/",
+          "publisher": "Santa Clara County Library District",
+          "title": "Become a Learner",
+          "checked_on": "2026-10-18"
+        }
+      ],
+      "coordinate_source": {
+        "provider": "U.S. Census Bureau Geocoder",
+        "endpoint": "https://geocoding.geo.census.gov/geocoder/locations/addressbatch",
+        "benchmark": "Public_AR_Current (4)",
+        "checked_on": "2026-10-18",
+        "match": "Match",
+        "match_type": "Exact",
+        "matched_address": "350 W 6TH ST, GILROY, CA, 95020",
+        "tiger_line_id": "122932181",
+        "side": "L",
+        "accuracy_note": "Coordinate interpolated along a street address range; entrance and building position have not been field-verified."
+      }
+    },
+    {
+      "service_id": "ssa-benefits-center",
+      "published_address": "1867 Senter Road, San Jose, CA 95112",
+      "latitude": 37.316223369587,
+      "longitude": -121.856665046598,
+      "location_role": "published application office",
+      "visit_note": "Published benefits application office. Check the official page for current in-person options and interpreter arrangements.",
+      "address_sources": [
+        {
+          "id": "ssa-apply",
+          "url": "https://ssa.santaclaracounty.gov/apply-public-benefits",
+          "publisher": "County of Santa Clara Social Services Agency",
+          "title": "Apply for public benefits",
+          "checked_on": "2026-10-15"
+        }
+      ],
+      "coordinate_source": {
+        "provider": "U.S. Census Bureau Geocoder",
+        "endpoint": "https://geocoding.geo.census.gov/geocoder/locations/addressbatch",
+        "benchmark": "Public_AR_Current (4)",
+        "checked_on": "2026-10-18",
+        "match": "Match",
+        "match_type": "Exact",
+        "matched_address": "1867 SENTER RD, SAN JOSE, CA, 95112",
+        "tiger_line_id": "122910937",
+        "side": "R",
+        "accuracy_note": "Coordinate interpolated along a street address range; entrance and building position have not been field-verified."
+      }
+    },
+    {
+      "service_id": "sunnyvale-food-assistance",
+      "published_address": "1160 Kern Avenue, Sunnyvale, CA 94085",
+      "latitude": 37.382538447112,
+      "longitude": -121.996853368491,
+      "location_role": "Published service address; distribution and lobby schedules differ",
+      "visit_note": "Published service facility. Confirm enrollment and food-distribution times; they differ from lobby hours.",
+      "address_sources": [
+        {
+          "id": "scs-food",
+          "url": "https://svcommunityservices.org/food-nutrition/",
+          "publisher": "Sunnyvale Community Services",
+          "title": "Food & Nutrition",
+          "checked_on": "2026-10-18"
+        },
+        {
+          "id": "scs-contact",
+          "url": "https://svcommunityservices.org/contact-us/",
+          "publisher": "Sunnyvale Community Services",
+          "title": "Contact Us",
+          "checked_on": "2026-10-18"
+        }
+      ],
+      "coordinate_source": {
+        "provider": "U.S. Census Bureau Geocoder",
+        "endpoint": "https://geocoding.geo.census.gov/geocoder/locations/addressbatch",
+        "benchmark": "Public_AR_Current (4)",
+        "checked_on": "2026-10-18",
+        "match": "Match",
+        "match_type": "Exact",
+        "matched_address": "1160 KERN AVE, SUNNYVALE, CA, 94085",
+        "tiger_line_id": "122957975",
+        "side": "R",
+        "accuracy_note": "Coordinate interpolated along a street address range; entrance and building position have not been field-verified."
+      }
+    },
+    {
+      "service_id": "vasc-document-navigation",
+      "published_address": "2410 Senter Road, San Jose, CA 95111",
+      "latitude": 37.307029360645,
+      "longitude": -121.846662375074,
+      "location_role": "Service navigation requests at the first-floor lobby front desk",
+      "visit_note": "Public service center. Ask the front desk in the first-floor lobby about navigation and document help; confirm the schedule.",
+      "address_sources": [
+        {
+          "id": "vasc-navigation",
+          "url": "https://vasc.santaclaracounty.gov/services/get-help-benefits-service-navigation-and-translation",
+          "publisher": "County of Santa Clara",
+          "title": "Get help with benefits, service navigation, and translation",
+          "checked_on": "2026-10-18"
+        },
+        {
+          "id": "vasc-home",
+          "url": "https://vasc.santaclaracounty.gov/home",
+          "publisher": "County of Santa Clara",
+          "title": "Vietnamese American Service Center",
+          "checked_on": "2026-10-18"
+        }
+      ],
+      "coordinate_source": {
+        "provider": "U.S. Census Bureau Geocoder",
+        "endpoint": "https://geocoding.geo.census.gov/geocoder/locations/addressbatch",
+        "benchmark": "Public_AR_Current (4)",
+        "checked_on": "2026-10-18",
+        "match": "Match",
+        "match_type": "Exact",
+        "matched_address": "2410 SENTER RD, SAN JOSE, CA, 95111",
+        "tiger_line_id": "647579436",
+        "side": "R",
+        "accuracy_note": "Coordinate interpolated along a street address range; entrance and building position have not been field-verified."
+      }
+    }
+  ],
+  "pending_coordinates": [
+    {
+      "service_id": "wvcs-food-market",
+      "reason": "Public address is published, but this Census batch returned no exact coordinate match. Keep in the resource list pending coordinate review."
+    }
+  ]
+}

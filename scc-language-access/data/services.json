@@ -1,11 +1,17 @@
 {
   "schema_version": 1,
-  "scope": "Santa Clara County pilot",
+  "scope": "Santa Clara County pilot with selected nearby Bay Area programs",
   "checked_timezone": "America/Los_Angeles",
   "categories": {
     "work": "Work support",
     "legal_advocacy": "Legal and advocacy",
-    "benefits_health_access": "Benefits and health access"
+    "benefits_health_access": "Benefits and health access",
+    "food_basic_needs": "Food and basic needs",
+    "housing": "Housing support",
+    "safety_support": "Domestic violence and survivor support",
+    "education_library": "Learning and library resources",
+    "community_navigation": "Community and language assistance",
+    "transport": "Accessible transportation"
   },
   "sources": [
     {
@@ -13,7 +19,7 @@
       "url": "https://desj.santaclaracounty.gov/olse/partnerships",
       "publisher": "County of Santa Clara",
       "title": "OLSE partnerships",
-      "checked_on": "2026-10-15"
+      "checked_on": "2026-10-18"
     },
     {
       "id": "day-worker-home",
@@ -49,6 +55,293 @@
       "publisher": "County of Santa Clara Social Services Agency",
       "title": "Apply for public benefits",
       "checked_on": "2026-10-15"
+    },
+    {
+      "id": "kgaclc-home",
+      "url": "https://law.scu.edu/centers/kgaclc/",
+      "publisher": "Santa Clara University",
+      "title": "Katharine & George Alexander Community Law Center",
+      "checked_on": "2026-10-18"
+    },
+    {
+      "id": "kgaclc-clients",
+      "url": "https://law.scu.edu/centers/kgaclc/our-clients-and-services/",
+      "publisher": "Santa Clara University",
+      "title": "Our Clients and Services",
+      "checked_on": "2026-10-18"
+    },
+    {
+      "id": "kgaclc-english",
+      "url": "https://law.scu.edu/centers/kgaclc/our-clients-and-services/advice-clinic---english/",
+      "publisher": "Santa Clara University",
+      "title": "Advice Clinic - English",
+      "checked_on": "2026-10-18"
+    },
+    {
+      "id": "kgaclc-spanish",
+      "url": "https://law.scu.edu/centers/kgaclc/our-clients-and-services/advice-clinic---spanish/",
+      "publisher": "Santa Clara University",
+      "title": "Advice Clinic - Spanish",
+      "checked_on": "2026-10-18"
+    },
+    {
+      "id": "step-forward-home",
+      "url": "https://www.stepfwd.org/",
+      "publisher": "Step Forward Foundation",
+      "title": "Home",
+      "checked_on": "2026-10-18"
+    },
+    {
+      "id": "shfb-food",
+      "url": "https://www.shfb.org/get-food/",
+      "publisher": "Second Harvest of Silicon Valley",
+      "title": "Get Food",
+      "checked_on": "2026-10-18"
+    },
+    {
+      "id": "shfb-calfresh",
+      "url": "https://www.shfb.org/get-food/calfresh/",
+      "publisher": "Second Harvest of Silicon Valley",
+      "title": "CalFresh",
+      "checked_on": "2026-10-18"
+    },
+    {
+      "id": "shfb-contact",
+      "url": "https://www.shfb.org/about-us/contact-us/",
+      "publisher": "Second Harvest of Silicon Valley",
+      "title": "Contact Us",
+      "checked_on": "2026-10-18"
+    },
+    {
+      "id": "maitri-help",
+      "url": "https://maitri.org/get-help-today",
+      "publisher": "Maitri",
+      "title": "Get Help Today",
+      "checked_on": "2026-10-18"
+    },
+    {
+      "id": "maitri-contact",
+      "url": "https://maitri.org/contact-us",
+      "publisher": "Maitri",
+      "title": "Contact Us",
+      "checked_on": "2026-10-18"
+    },
+    {
+      "id": "maitri-home",
+      "url": "https://maitri.org/",
+      "publisher": "Maitri",
+      "title": "Home",
+      "checked_on": "2026-10-18"
+    },
+    {
+      "id": "aaci-womens-home",
+      "url": "https://aaci.org/wellness/womens-home/",
+      "publisher": "AACI",
+      "title": "Asian Women's Home",
+      "checked_on": "2026-10-18"
+    },
+    {
+      "id": "aaci-dvac",
+      "url": "https://aaci.org/press-release/dvac-call-for-action/",
+      "publisher": "AACI / Domestic Violence Advocacy Consortium",
+      "title": "A Call for Action: Everyone Is Needed To Help Prevent Domestic Violence and Support Survivors",
+      "checked_on": "2026-10-18"
+    },
+    {
+      "id": "wvcs-mobile",
+      "url": "https://www.wvcommunityservices.org/mobile",
+      "publisher": "West Valley Community Services",
+      "title": "Park-It Market",
+      "checked_on": "2026-10-18"
+    },
+    {
+      "id": "scs-food",
+      "url": "https://svcommunityservices.org/food-nutrition/",
+      "publisher": "Sunnyvale Community Services",
+      "title": "Food & Nutrition",
+      "checked_on": "2026-10-18"
+    },
+    {
+      "id": "scs-contact",
+      "url": "https://svcommunityservices.org/contact-us/",
+      "publisher": "Sunnyvale Community Services",
+      "title": "Contact Us",
+      "checked_on": "2026-10-18"
+    },
+    {
+      "id": "iiba-fremont",
+      "url": "https://iibayarea.org/offices/fremont/",
+      "publisher": "Immigration Institute of the Bay Area",
+      "title": "Fremont",
+      "checked_on": "2026-10-18"
+    },
+    {
+      "id": "iiba-faq",
+      "url": "https://iibayarea.org/services/faqs/",
+      "publisher": "Immigration Institute of the Bay Area",
+      "title": "Frequently Asked Questions",
+      "checked_on": "2026-10-18"
+    },
+    {
+      "id": "lassmc-contact",
+      "url": "https://www.legalaidsmc.org/contact",
+      "publisher": "Legal Aid Society of San Mateo County",
+      "title": "Contact",
+      "checked_on": "2026-10-18"
+    },
+    {
+      "id": "lassmc-help",
+      "url": "https://www.legalaidsmc.org/getting-help",
+      "publisher": "Legal Aid Society of San Mateo County",
+      "title": "Getting Help",
+      "checked_on": "2026-10-18"
+    },
+    {
+      "id": "next-door-help",
+      "url": "https://www.nextdoorsolutions.org/help",
+      "publisher": "Next Door Solutions to Domestic Violence",
+      "title": "Domestic Violence Help and Partner Violence Support",
+      "checked_on": "2026-10-18"
+    },
+    {
+      "id": "vasc-navigation",
+      "url": "https://vasc.santaclaracounty.gov/services/get-help-benefits-service-navigation-and-translation",
+      "publisher": "County of Santa Clara",
+      "title": "Get help with benefits, service navigation, and translation",
+      "checked_on": "2026-10-18"
+    },
+    {
+      "id": "vasc-home",
+      "url": "https://vasc.santaclaracounty.gov/home",
+      "publisher": "County of Santa Clara",
+      "title": "Vietnamese American Service Center",
+      "checked_on": "2026-10-18"
+    },
+    {
+      "id": "community-solutions-survivors",
+      "url": "https://www.communitysolutions.org/survivors-of-violence/",
+      "publisher": "Community Solutions",
+      "title": "Survivors of Violence",
+      "checked_on": "2026-10-18"
+    },
+    {
+      "id": "community-solutions-contact",
+      "url": "https://www.communitysolutions.org/contact-us/",
+      "publisher": "Community Solutions",
+      "title": "Contact Us",
+      "checked_on": "2026-10-18"
+    },
+    {
+      "id": "shcs-food",
+      "url": "https://www.sacredheartcs.org/programs-food-clothing",
+      "publisher": "Sacred Heart Community Service",
+      "title": "Food & Clothing",
+      "checked_on": "2026-10-18"
+    },
+    {
+      "id": "shcs-contact",
+      "url": "https://www.sacredheartcs.org/contact",
+      "publisher": "Sacred Heart Community Service",
+      "title": "Contact",
+      "checked_on": "2026-10-18"
+    },
+    {
+      "id": "sentinel-contact",
+      "url": "https://www.housing.org/contact",
+      "publisher": "Project Sentinel",
+      "title": "Contact",
+      "checked_on": "2026-10-18"
+    },
+    {
+      "id": "sentinel-disputes",
+      "url": "https://www.housing.org/dispute-resolution",
+      "publisher": "Project Sentinel",
+      "title": "Dispute Resolution",
+      "checked_on": "2026-10-18"
+    },
+    {
+      "id": "sccld-collections",
+      "url": "https://sccld.org/collections-by-language/",
+      "publisher": "Santa Clara County Library District",
+      "title": "Language Collections",
+      "checked_on": "2026-10-18"
+    },
+    {
+      "id": "sccld-reading-about",
+      "url": "https://sccld.org/reading-program/about/",
+      "publisher": "Santa Clara County Library District",
+      "title": "About the Reading Program",
+      "checked_on": "2026-10-18"
+    },
+    {
+      "id": "sccld-reading-learner",
+      "url": "https://sccld.org/reading-program/become-a-learner/",
+      "publisher": "Santa Clara County Library District",
+      "title": "Become a Learner",
+      "checked_on": "2026-10-18"
+    },
+    {
+      "id": "sjpl-adult-literacy",
+      "url": "https://www.sjpl.org/lls/adult-literacy/",
+      "publisher": "San Jose Public Library",
+      "title": "Adult Literacy",
+      "checked_on": "2026-10-18"
+    },
+    {
+      "id": "sjpl-literacy-faq",
+      "url": "https://www.sjpl.org/faq/adult-literacy/",
+      "publisher": "San Jose Public Library",
+      "title": "Adult Literacy & ESL FAQ",
+      "checked_on": "2026-10-18"
+    },
+    {
+      "id": "mv-communications",
+      "url": "https://www.mountainview.gov/our-city/departments/city-managers-office/communications-and-outreach",
+      "publisher": "City of Mountain View",
+      "title": "Communications and Outreach",
+      "checked_on": "2026-10-18"
+    },
+    {
+      "id": "mv-multicultural",
+      "url": "https://www.mountainview.gov/our-city/departments/city-managers-office/multicultural-engagement-program",
+      "publisher": "City of Mountain View",
+      "title": "Multicultural Engagement Program",
+      "checked_on": "2026-10-18"
+    },
+    {
+      "id": "vta-access",
+      "url": "https://www.vta.org/programs/access",
+      "publisher": "Santa Clara Valley Transportation Authority",
+      "title": "ACCESS",
+      "checked_on": "2026-10-18"
+    },
+    {
+      "id": "pars-home",
+      "url": "https://parsequalitycenter.org/",
+      "publisher": "Pars Equality Center",
+      "title": "Home",
+      "checked_on": "2026-10-18"
+    },
+    {
+      "id": "shcs-housing",
+      "url": "https://www.sacredheartcs.org/housing-assistance",
+      "publisher": "Sacred Heart Community Service",
+      "title": "Housing Assistance",
+      "checked_on": "2026-10-18"
+    },
+    {
+      "id": "aaci-health",
+      "url": "https://aaci.org/health/",
+      "publisher": "AACI",
+      "title": "Affordable Healthcare",
+      "checked_on": "2026-10-18"
+    },
+    {
+      "id": "wvcs-food",
+      "url": "https://www.wvcommunityservices.org/food",
+      "publisher": "West Valley Community Services",
+      "title": "Food Market",
+      "checked_on": "2026-10-18"
     }
   ],
   "services": [
@@ -92,7 +385,10 @@
       ],
       "remaining_checks": [
         "Verify coordinates and program-specific intake details."
-      ]
+      ],
+      "provider": "Day Worker Center of Mountain View",
+      "resource_kind": "service",
+      "map_status": "service_site_needs_coordinates"
     },
     {
       "service_area": "Santa Clara County, California",
@@ -137,7 +433,10 @@
       ],
       "remaining_checks": [
         "Verify coordinates, hours and appointment instructions."
-      ]
+      ],
+      "provider": "Asian Law Alliance",
+      "resource_kind": "service",
+      "map_status": "appointment_site_needs_coordinates"
     },
     {
       "service_area": "Santa Clara County, California",
@@ -186,7 +485,10 @@
       "remaining_checks": [
         "Establish whether the administrative address should appear as a map pin.",
         "Confirm program contact hours and language-request arrangements."
-      ]
+      ],
+      "provider": "Catholic Charities of Santa Clara County",
+      "resource_kind": "service",
+      "map_status": "program_location_to_confirm"
     },
     {
       "service_area": "Santa Clara County, California",
@@ -228,7 +530,10 @@
         "Keep plan-specific contact details separate.",
         "Do not present the administrative address as an interpreter drop-in center.",
         "Verify a selected language before claiming a confirmed language-specific match."
-      ]
+      ],
+      "provider": "Santa Clara Family Health Plan",
+      "resource_kind": "service",
+      "map_status": "administration_not_service_site"
     },
     {
       "service_area": "Santa Clara County, California",
@@ -279,7 +584,1303 @@
       "remaining_checks": [
         "Verify map coordinates.",
         "Check the linked translated pages and any program-specific language instructions."
+      ],
+      "provider": "County of Santa Clara Social Services Agency",
+      "resource_kind": "service",
+      "map_status": "service_site_needs_coordinates"
+    },
+    {
+      "latitude": null,
+      "longitude": null,
+      "source_checked_on": "2026-10-18",
+      "provider_contacted": false,
+      "publication_status": "research_draft",
+      "address": "1030 The Alameda, San Jose, CA 95126",
+      "address_role": "Published law-center office; clinics require appointments",
+      "map_status": "appointment_site_needs_coordinates",
+      "hours_text": "Appointment line: weekdays, 9:00 a.m.–4:30 p.m.; clinic times vary.",
+      "resource_kind": "service",
+      "id": "kgaclc-legal-clinics",
+      "name": "Santa Clara University — Community Law Center advice clinics",
+      "provider": "Katharine & George Alexander Community Law Center",
+      "category": "legal_advocacy",
+      "city": "San Jose",
+      "service_area": "Primarily low-income residents of Santa Clara County",
+      "phone": "408-288-7030",
+      "service_url": "https://law.scu.edu/centers/kgaclc/our-clients-and-services/",
+      "summary": "Appointment-based legal clinics covering employment, immigration, consumer issues and unhoused advocacy.",
+      "language_support": [
+        {
+          "languages": [
+            "en",
+            "es"
+          ],
+          "mode": "written_information",
+          "details": "Clinic information is published in English and Spanish; these pages alone do not establish a specific spoken-language arrangement.",
+          "source_ids": [
+            "kgaclc-english",
+            "kgaclc-spanish"
+          ]
+        }
+      ],
+      "access_steps": [
+        "Call the appointment line and describe the legal issue and requested language.",
+        "Ask for the current clinic schedule; the online pages include dated session listings."
+      ],
+      "eligibility_note": "Mainly low-income Santa Clara County residents; household income and size affect eligibility.",
+      "source_ids": [
+        "kgaclc-home",
+        "kgaclc-clients",
+        "kgaclc-english",
+        "kgaclc-spanish"
+      ],
+      "remaining_checks": [
+        "Confirm spoken-language availability for the appointment.",
+        "Verify the current clinic date and map coordinates."
       ]
+    },
+    {
+      "latitude": null,
+      "longitude": null,
+      "source_checked_on": "2026-10-18",
+      "provider_contacted": false,
+      "publication_status": "research_draft",
+      "address": null,
+      "address_role": "No single walk-in site established in reviewed sources",
+      "map_status": "location_to_confirm",
+      "hours_text": null,
+      "resource_kind": "service",
+      "id": "asian-inc-worker-outreach",
+      "name": "ASIAN, Inc. — worker and small-business outreach",
+      "provider": "ASIAN, Inc.",
+      "category": "work",
+      "city": "Phone / multiple locations",
+      "service_area": "Santa Clara County partner program",
+      "phone": "408-998-8058",
+      "service_url": "https://desj.santaclaracounty.gov/olse/partnerships",
+      "summary": "County-listed workplace education and small-business outreach.",
+      "language_support": [
+        {
+          "languages": [
+            "en",
+            "cmn",
+            "yue",
+            "vi",
+            "es"
+          ],
+          "mode": "listed_method_unspecified",
+          "details": "The county names these program languages without specifying the delivery method.",
+          "source_ids": [
+            "county-worker-partners"
+          ]
+        }
+      ],
+      "access_steps": [
+        "Call the county-listed program number and ask about assistance in your language."
+      ],
+      "eligibility_note": "Ask the program which worker or business service fits your situation.",
+      "source_ids": [
+        "county-worker-partners"
+      ],
+      "remaining_checks": [
+        "Confirm a current program location and hours.",
+        "The linked provider website could not be retrieved during this review; use the county partner page as the evidence link."
+      ]
+    },
+    {
+      "latitude": null,
+      "longitude": null,
+      "source_checked_on": "2026-10-18",
+      "provider_contacted": false,
+      "publication_status": "research_draft",
+      "address": null,
+      "address_role": "No single walk-in site established in reviewed sources",
+      "map_status": "location_to_confirm",
+      "hours_text": null,
+      "resource_kind": "service",
+      "id": "step-forward-labor-advice",
+      "name": "Step Forward Foundation — labor advice and case management",
+      "provider": "Step Forward Foundation",
+      "category": "work",
+      "city": "Phone / multiple locations",
+      "service_area": "Santa Clara County partner program",
+      "phone": "866-870-7725",
+      "phone_note": "County-listed labor-advice program number; the organization's main number is different.",
+      "service_url": "https://desj.santaclaracounty.gov/olse/partnerships",
+      "summary": "Free labor advice and individualized case management through a county-listed partner.",
+      "language_support": [
+        {
+          "languages": [
+            "en",
+            "es",
+            "vi",
+            "cmn",
+            "tl"
+          ],
+          "mode": "listed_method_unspecified",
+          "details": "County-listed program languages; the source also names Visayan without a narrower variety.",
+          "source_ids": [
+            "county-worker-partners"
+          ]
+        }
+      ],
+      "access_steps": [
+        "Call the county-listed labor-advice number and state your language and workplace question."
+      ],
+      "eligibility_note": "Program intake determines available assistance. Other Step Forward legal programs have separate eligibility.",
+      "source_ids": [
+        "county-worker-partners",
+        "step-forward-home"
+      ],
+      "remaining_checks": [
+        "Confirm current program hours and whether assistance is by phone or appointment.",
+        "Do not substitute the organization's general phone number for this program line without checking."
+      ]
+    },
+    {
+      "latitude": null,
+      "longitude": null,
+      "source_checked_on": "2026-10-18",
+      "provider_contacted": false,
+      "publication_status": "research_draft",
+      "address": "750 Curtner Avenue, San Jose, CA 95125",
+      "address_role": "Published organization facility; use the food locator for distribution sites",
+      "map_status": "not_a_food_pickup_destination",
+      "hours_text": null,
+      "resource_kind": "service",
+      "id": "shfb-food-connection",
+      "name": "Second Harvest — Food Connection",
+      "provider": "Second Harvest of Silicon Valley",
+      "category": "food_basic_needs",
+      "city": "Phone / multiple locations",
+      "service_area": "Santa Clara and San Mateo counties",
+      "phone": "800-984-3663",
+      "service_url": "https://www.shfb.org/get-food/",
+      "summary": "Find grocery distributions and meals, or request help locating food.",
+      "language_support": [
+        {
+          "languages": [
+            "en",
+            "es",
+            "vi",
+            "tl",
+            "zh"
+          ],
+          "mode": "listed_method_unspecified",
+          "details": "The provider offers callback requests in these preferred languages. Chinese is not identified as Mandarin or Cantonese.",
+          "source_ids": [
+            "shfb-food"
+          ]
+        }
+      ],
+      "access_steps": [
+        "Call Food Connection or use a preferred-language callback form.",
+        "Use the food locator to check the actual distribution site, schedule and registration requirements."
+      ],
+      "eligibility_note": "Requirements and pickup arrangements depend on the distribution program.",
+      "source_ids": [
+        "shfb-food",
+        "shfb-contact"
+      ],
+      "remaining_checks": [
+        "Confirm the spoken Chinese variety before a language-specific claim.",
+        "Do not use the organization facility as a grocery pickup pin."
+      ]
+    },
+    {
+      "latitude": null,
+      "longitude": null,
+      "source_checked_on": "2026-10-18",
+      "provider_contacted": false,
+      "publication_status": "research_draft",
+      "address": null,
+      "address_role": "No single walk-in site established in reviewed sources",
+      "map_status": "location_to_confirm",
+      "hours_text": null,
+      "resource_kind": "service",
+      "id": "shfb-calfresh-assistance",
+      "name": "Second Harvest — CalFresh application assistance",
+      "provider": "Second Harvest of Silicon Valley",
+      "category": "benefits_health_access",
+      "city": "Phone / multiple locations",
+      "service_area": "Santa Clara and San Mateo counties",
+      "phone": "800-984-3663",
+      "service_url": "https://www.shfb.org/get-food/calfresh/",
+      "summary": "Help understanding CalFresh and preparing an application.",
+      "language_support": [
+        {
+          "languages": [
+            "en",
+            "es",
+            "vi",
+            "tl",
+            "zh"
+          ],
+          "mode": "listed_method_unspecified",
+          "details": "Food Connection accepts these preferred-language callback requests; request CalFresh assistance. Chinese variety is unspecified.",
+          "source_ids": [
+            "shfb-food",
+            "shfb-calfresh"
+          ]
+        }
+      ],
+      "access_steps": [
+        "Contact Food Connection and ask for CalFresh application help in your language.",
+        "Ask the team to explain the applicable application requirements."
+      ],
+      "eligibility_note": "CalFresh eligibility depends on the household and program rules; the app does not determine eligibility.",
+      "source_ids": [
+        "shfb-calfresh",
+        "shfb-food"
+      ],
+      "remaining_checks": [
+        "Confirm availability for the requested language and appointment.",
+        "Keep CalFresh assistance distinct from grocery-distribution eligibility."
+      ]
+    },
+    {
+      "latitude": null,
+      "longitude": null,
+      "source_checked_on": "2026-10-18",
+      "provider_contacted": false,
+      "publication_status": "research_draft",
+      "address": null,
+      "address_role": "No single walk-in site established in reviewed sources",
+      "map_status": "location_to_confirm",
+      "hours_text": "Live helpline: weekdays, 9:00 a.m.–3:00 p.m. Other times use voicemail as described by the provider.",
+      "resource_kind": "service",
+      "id": "maitri-survivor-support",
+      "name": "Maitri — domestic abuse support",
+      "provider": "Maitri",
+      "category": "safety_support",
+      "city": "Phone / multiple locations",
+      "service_area": "San Francisco Bay Area",
+      "phone": "888-862-4874",
+      "service_url": "https://maitri.org/get-help-today",
+      "summary": "Confidential support, referrals and advocacy, primarily for South Asian survivors of domestic abuse.",
+      "language_support": [
+        {
+          "languages": [
+            "en",
+            "hi"
+          ],
+          "mode": "staff_or_volunteers",
+          "details": "A current consortium statement lists English- and Hindi-speaking advocates; Maitri also describes multilingual volunteers.",
+          "source_ids": [
+            "aaci-dvac",
+            "maitri-help"
+          ]
+        },
+        {
+          "languages": [
+            "fa"
+          ],
+          "mode": "listed_method_unspecified",
+          "details": "Maitri explicitly includes Persian among additional support languages; request availability.",
+          "source_ids": [
+            "maitri-home"
+          ]
+        }
+      ],
+      "access_steps": [
+        "Call the helpline and request the language you need.",
+        "If leaving a message, follow the provider's instructions for a safe callback number and time."
+      ],
+      "eligibility_note": "Primarily serves South Asian individuals and families experiencing domestic abuse or related family conflict.",
+      "source_ids": [
+        "maitri-help",
+        "maitri-home",
+        "maitri-contact",
+        "aaci-dvac"
+      ],
+      "remaining_checks": [
+        "Confirm current availability in the requested language.",
+        "A published mailing address is not a walk-in service location; do not map it."
+      ]
+    },
+    {
+      "latitude": null,
+      "longitude": null,
+      "source_checked_on": "2026-10-18",
+      "provider_contacted": false,
+      "publication_status": "research_draft",
+      "address": null,
+      "address_role": "Telephone access; confidential shelter location is not a public destination",
+      "map_status": "no_public_shelter_pin",
+      "hours_text": "Domestic violence hotline: 24 hours daily.",
+      "resource_kind": "service",
+      "id": "aaci-asian-womens-home",
+      "name": "AACI — Asian Women's Home",
+      "provider": "AACI",
+      "category": "safety_support",
+      "city": "San Jose",
+      "service_area": "Santa Clara County",
+      "phone": "408-975-2739",
+      "service_url": "https://aaci.org/wellness/womens-home/",
+      "summary": "Confidential domestic violence and trafficking survivor support, advocacy and shelter screening.",
+      "language_support": [
+        {
+          "languages": [
+            "en",
+            "es",
+            "zh",
+            "ko",
+            "vi"
+          ],
+          "mode": "staff_or_volunteers",
+          "details": "The current consortium statement names bilingual advocates in these languages. Chinese variety is unspecified.",
+          "source_ids": [
+            "aaci-dvac"
+          ]
+        }
+      ],
+      "access_steps": [
+        "Call the program hotline to discuss support and the language needed.",
+        "Ask about current appointments or shelter availability."
+      ],
+      "eligibility_note": "Welcomes survivors of all ethnic backgrounds; shelter and program access depend on availability and intake.",
+      "source_ids": [
+        "aaci-womens-home",
+        "aaci-dvac"
+      ],
+      "remaining_checks": [
+        "Confirm the requested language and Chinese variety when relevant.",
+        "Keep confidential shelter locations off the map."
+      ]
+    },
+    {
+      "latitude": null,
+      "longitude": null,
+      "source_checked_on": "2026-10-18",
+      "provider_contacted": false,
+      "publication_status": "research_draft",
+      "address": "10104 Vista Drive, Cupertino, CA 95014",
+      "address_role": "Organization office; mobile-market stops follow a separate calendar",
+      "map_status": "mobile_stops_to_verify",
+      "hours_text": null,
+      "resource_kind": "service",
+      "id": "wvcs-park-it-market",
+      "name": "West Valley Community Services — Park-It Market",
+      "provider": "West Valley Community Services",
+      "category": "food_basic_needs",
+      "city": "Phone / multiple locations",
+      "service_area": "Los Gatos, Saratoga and West San Jose",
+      "phone": "408-471-6123",
+      "service_url": "https://www.wvcommunityservices.org/mobile",
+      "summary": "Mobile grocery distributions for people facing transportation barriers.",
+      "language_support": [
+        {
+          "languages": [
+            "en",
+            "es",
+            "zh",
+            "vi",
+            "ko",
+            "ru"
+          ],
+          "mode": "written_information",
+          "details": "Intake forms are linked in these languages. The Chinese form is labeled Mandarin by the provider; this is not evidence of spoken support.",
+          "source_ids": [
+            "wvcs-mobile"
+          ]
+        }
+      ],
+      "access_steps": [
+        "Check the current mobile-market calendar and ask which stop serves your area.",
+        "Use a linked intake form or call about food access."
+      ],
+      "eligibility_note": "Serves clients in the listed West Valley areas who have transportation barriers; confirm enrollment requirements.",
+      "source_ids": [
+        "wvcs-mobile"
+      ],
+      "remaining_checks": [
+        "Verify individual distribution stops and current dates.",
+        "Confirm spoken-language assistance separately from intake-form languages."
+      ]
+    },
+    {
+      "latitude": null,
+      "longitude": null,
+      "source_checked_on": "2026-10-18",
+      "provider_contacted": false,
+      "publication_status": "research_draft",
+      "address": "1160 Kern Avenue, Sunnyvale, CA 94085",
+      "address_role": "Published service address; distribution and lobby schedules differ",
+      "map_status": "service_site_needs_coordinates",
+      "hours_text": "Lobby: weekdays, 9:00 a.m.–noon and 12:30–4:00 p.m.; check the separate food calendar.",
+      "resource_kind": "service",
+      "id": "sunnyvale-food-assistance",
+      "name": "Sunnyvale Community Services — food assistance",
+      "provider": "Sunnyvale Community Services",
+      "category": "food_basic_needs",
+      "city": "Sunnyvale",
+      "service_area": "Sunnyvale and program-specific North Santa Clara County populations",
+      "phone": "408-738-4321",
+      "service_url": "https://svcommunityservices.org/food-nutrition/",
+      "summary": "Grocery distributions, an unhoused self-select pantry and eligible home deliveries.",
+      "language_support": [
+        {
+          "languages": [
+            "en"
+          ],
+          "mode": "written_information",
+          "details": "The reviewed program information is in English; it does not establish which languages are spoken at intake.",
+          "source_ids": [
+            "scs-food"
+          ]
+        }
+      ],
+      "access_steps": [
+        "Call and ask to speak with a caseworker about food assistance and your language needs.",
+        "Check enrollment and the distribution schedule before traveling."
+      ],
+      "eligibility_note": "The food page lists Sunnyvale residency and low-income criteria; home delivery has additional access requirements.",
+      "source_ids": [
+        "scs-food",
+        "scs-contact"
+      ],
+      "remaining_checks": [
+        "Confirm current spoken-language support.",
+        "Use 1160 Kern Avenue; an older address remains in some website material.",
+        "Verify coordinates and program-specific pickup hours."
+      ]
+    },
+    {
+      "latitude": null,
+      "longitude": null,
+      "source_checked_on": "2026-10-18",
+      "provider_contacted": false,
+      "publication_status": "research_draft",
+      "address": "39055 Hastings Street, Suite 202, Fremont, CA 94538",
+      "address_role": "Published office; initial consultation is booked by phone",
+      "map_status": "appointment_site_needs_coordinates",
+      "hours_text": null,
+      "resource_kind": "service",
+      "id": "iiba-fremont-immigration",
+      "name": "Immigration Institute of the Bay Area — Fremont",
+      "provider": "Immigration Institute of the Bay Area",
+      "category": "legal_advocacy",
+      "city": "Fremont",
+      "service_area": "Alameda County office program",
+      "phone": "510-894-3639",
+      "service_url": "https://iibayarea.org/offices/fremont/",
+      "summary": "Immigration legal consultations, application assistance and workshops.",
+      "language_support": [
+        {
+          "languages": [
+            "en",
+            "es"
+          ],
+          "mode": "staff_or_volunteers",
+          "details": "The organization says every office provides services in English and Spanish.",
+          "source_ids": [
+            "iiba-faq"
+          ]
+        },
+        {
+          "languages": [
+            "fa",
+            "zh",
+            "de",
+            "ur"
+          ],
+          "mode": "organization_wide_staff_languages",
+          "details": "These staff languages are listed organization-wide, not specifically at Fremont; confirm office availability.",
+          "source_ids": [
+            "iiba-faq"
+          ]
+        },
+        {
+          "languages": [],
+          "mode": "interpreter_on_request_unenumerated",
+          "details": "The organization says interpreters can help with other languages; confirm arrangements for this office.",
+          "source_ids": [
+            "iiba-faq"
+          ]
+        }
+      ],
+      "access_steps": [
+        "Book an initial phone consultation through the office website or phone number.",
+        "State the requested language and ask about fees and available assistance."
+      ],
+      "eligibility_note": "Services are generally low-cost with fees based on income; ask this office about the case and current fee.",
+      "source_ids": [
+        "iiba-fremont",
+        "iiba-faq"
+      ],
+      "remaining_checks": [
+        "Verify availability at Fremont for organization-wide staff languages.",
+        "Confirm the current appointment fee and coordinates."
+      ]
+    },
+    {
+      "latitude": null,
+      "longitude": null,
+      "source_checked_on": "2026-10-18",
+      "provider_contacted": false,
+      "publication_status": "research_draft",
+      "address": "330 Twin Dolphin Drive, Suite 123, Redwood City, CA 94065",
+      "address_role": "Published office; call to arrange an appointment",
+      "map_status": "appointment_site_needs_coordinates",
+      "hours_text": "Weekdays, 9:00 a.m.–noon and 1:00–5:00 p.m.",
+      "resource_kind": "service",
+      "id": "legal-aid-san-mateo",
+      "name": "Legal Aid Society of San Mateo County — civil legal help",
+      "provider": "Legal Aid Society of San Mateo County",
+      "category": "legal_advocacy",
+      "city": "Redwood City",
+      "service_area": "San Mateo County",
+      "phone": "650-558-0915",
+      "service_url": "https://www.legalaidsmc.org/getting-help",
+      "summary": "Civil legal assistance involving housing, benefits, healthcare, education and other covered issues.",
+      "language_support": [
+        {
+          "languages": [],
+          "mode": "language_assistance_on_request_unenumerated",
+          "details": "The office offers free language communication assistance; tell reception the language needed. Exact languages are not listed.",
+          "source_ids": [
+            "lassmc-contact"
+          ]
+        }
+      ],
+      "access_steps": [
+        "Call the main office to discuss eligibility and request language assistance.",
+        "Arrange an appointment for the relevant legal program."
+      ],
+      "eligibility_note": "Primarily low-income San Mateo County residents. Traffic tickets and criminal cases are outside the listed service scope.",
+      "source_ids": [
+        "lassmc-contact",
+        "lassmc-help"
+      ],
+      "remaining_checks": [
+        "Confirm the requested language and appointment.",
+        "Verify coordinates and program-specific intake."
+      ]
+    },
+    {
+      "latitude": null,
+      "longitude": null,
+      "source_checked_on": "2026-10-18",
+      "provider_contacted": false,
+      "publication_status": "research_draft",
+      "address": "1400 Parkmoor Avenue, Suite 120, San Jose, CA 95126",
+      "address_role": "Public community office; shelter is separate",
+      "map_status": "public_office_needs_coordinates",
+      "hours_text": "Hotline: 24 hours daily. Community office: weekdays, 9:00 a.m.–5:00 p.m., except holidays.",
+      "resource_kind": "service",
+      "id": "next-door-survivor-support",
+      "name": "Next Door Solutions — domestic violence support",
+      "provider": "Next Door Solutions to Domestic Violence",
+      "category": "safety_support",
+      "city": "San Jose",
+      "service_area": "Santa Clara County",
+      "phone": "408-279-2962",
+      "service_url": "https://www.nextdoorsolutions.org/help",
+      "summary": "Survivor support, safety planning, housing screening and referrals.",
+      "language_support": [
+        {
+          "languages": [
+            "en",
+            "es"
+          ],
+          "mode": "listed_method_unspecified",
+          "details": "The program explicitly lists service access in English and Spanish.",
+          "source_ids": [
+            "next-door-help"
+          ]
+        },
+        {
+          "languages": [],
+          "mode": "interpreter_on_request_unenumerated",
+          "details": "Other-language interpretation can be arranged; request a specific language.",
+          "source_ids": [
+            "next-door-help"
+          ]
+        }
+      ],
+      "access_steps": [
+        "Call the hotline or contact the public community office to discuss support.",
+        "Request interpretation when needed."
+      ],
+      "eligibility_note": "Support is available while in a relationship, after leaving or while deciding what to do; specific programs use intake.",
+      "source_ids": [
+        "next-door-help"
+      ],
+      "remaining_checks": [
+        "Confirm interpretation arrangements and current program availability.",
+        "Map only the public community office, not a shelter."
+      ]
+    },
+    {
+      "latitude": null,
+      "longitude": null,
+      "source_checked_on": "2026-10-18",
+      "provider_contacted": false,
+      "publication_status": "research_draft",
+      "address": "2410 Senter Road, San Jose, CA 95111",
+      "address_role": "Service navigation requests at the first-floor lobby front desk",
+      "map_status": "service_site_needs_coordinates",
+      "hours_text": null,
+      "resource_kind": "service",
+      "id": "vasc-document-navigation",
+      "name": "Vietnamese American Service Center — navigation and document help",
+      "provider": "County of Santa Clara",
+      "category": "community_navigation",
+      "city": "San Jose",
+      "service_area": "Santa Clara County",
+      "phone": "408-518-6200",
+      "service_url": "https://vasc.santaclaracounty.gov/services/get-help-benefits-service-navigation-and-translation",
+      "summary": "Help navigating county services and understanding documents in Vietnamese or Spanish.",
+      "language_support": [
+        {
+          "languages": [
+            "vi",
+            "es"
+          ],
+          "mode": "listed_method_unspecified",
+          "details": "The page explicitly offers document translation and interpretation in Vietnamese and Spanish; confirm the language for any separate benefits appointment.",
+          "source_ids": [
+            "vasc-navigation"
+          ]
+        }
+      ],
+      "access_steps": [
+        "Check in at the front desk in the first-floor lobby or call about document help.",
+        "Confirm the service-navigation schedule before visiting."
+      ],
+      "eligibility_note": "For people seeking county-service navigation or document help; individual benefit programs have separate eligibility.",
+      "source_ids": [
+        "vasc-navigation",
+        "vasc-home"
+      ],
+      "remaining_checks": [
+        "The service-navigation page gives an ambiguous morning-hours end time; confirm directly instead of copying it.",
+        "Verify coordinates and the relevant service's current hours."
+      ]
+    },
+    {
+      "latitude": null,
+      "longitude": null,
+      "source_checked_on": "2026-10-18",
+      "provider_contacted": false,
+      "publication_status": "research_draft",
+      "address": "9015 Murray Avenue, Suite 100, Gilroy, CA 95020",
+      "address_role": "Published headquarters; arrange program access through the contact line",
+      "map_status": "program_office_needs_confirmation",
+      "hours_text": "Survivor-support line: 24 hours daily; office programs have separate schedules.",
+      "resource_kind": "service",
+      "id": "community-solutions-survivor-support",
+      "name": "Community Solutions — survivor support",
+      "provider": "Community Solutions",
+      "category": "safety_support",
+      "city": "Gilroy",
+      "service_area": "South Santa Clara County, including Gilroy, Morgan Hill and San Martin",
+      "phone": "877-363-7238",
+      "service_url": "https://www.communitysolutions.org/survivors-of-violence/",
+      "summary": "Support for survivors of domestic violence, sexual assault and human trafficking.",
+      "language_support": [
+        {
+          "languages": [
+            "en",
+            "es"
+          ],
+          "mode": "staff_or_volunteers",
+          "details": "A current consortium statement lists English- and Spanish-speaking advocates.",
+          "source_ids": [
+            "aaci-dvac"
+          ]
+        }
+      ],
+      "access_steps": [
+        "Call the survivor-support line and ask about the appropriate program and language.",
+        "Confirm a program location before visiting the headquarters."
+      ],
+      "eligibility_note": "Intake depends on the survivor-support program; the provider accepts self-referrals for listed services.",
+      "source_ids": [
+        "community-solutions-survivors",
+        "community-solutions-contact",
+        "aaci-dvac"
+      ],
+      "remaining_checks": [
+        "Confirm which office provides the requested program.",
+        "Do not treat the headquarters as a confidential shelter location."
+      ]
+    },
+    {
+      "latitude": null,
+      "longitude": null,
+      "source_checked_on": "2026-10-18",
+      "provider_contacted": false,
+      "publication_status": "research_draft",
+      "address": "1381 South First Street, San Jose, CA 95110",
+      "address_role": "Published service facility",
+      "map_status": "service_site_needs_coordinates",
+      "hours_text": "Published agency hours: Mon/Wed/Thu 9:00 a.m.–4:00 p.m.; Tue until 6:00 p.m.; Fri until noon. Check closures.",
+      "resource_kind": "service",
+      "id": "sacred-heart-food-clothing",
+      "name": "Sacred Heart — food and clothing",
+      "provider": "Sacred Heart Community Service",
+      "category": "food_basic_needs",
+      "city": "San Jose",
+      "service_area": "Santa Clara County; confirm current program access rules",
+      "phone": "408-278-2160",
+      "service_url": "https://www.sacredheartcs.org/programs-food-clothing",
+      "summary": "Supplemental groceries, ready-to-eat food options and clothing through membership programs.",
+      "language_support": [
+        {
+          "languages": [
+            "en",
+            "es"
+          ],
+          "mode": "written_information",
+          "details": "New-member registration forms are linked in English and Spanish; spoken-language access is not established by those forms.",
+          "source_ids": [
+            "shcs-food"
+          ]
+        }
+      ],
+      "access_steps": [
+        "Use an online new-member registration form or ask the service desk about joining.",
+        "Confirm the current food or clothing visit rules before traveling."
+      ],
+      "eligibility_note": "Membership and program-specific visit rules apply; ask about current service-area requirements.",
+      "source_ids": [
+        "shcs-food",
+        "shcs-contact"
+      ],
+      "remaining_checks": [
+        "The food page retains COVID-era wording; reconfirm current access and visit limits.",
+        "Confirm spoken-language help and map coordinates."
+      ]
+    },
+    {
+      "latitude": null,
+      "longitude": null,
+      "source_checked_on": "2026-10-18",
+      "provider_contacted": false,
+      "publication_status": "research_draft",
+      "address": "1490 El Camino Real, Santa Clara, CA 95050",
+      "address_role": "Published main office; appointments required",
+      "map_status": "appointment_site_needs_coordinates",
+      "hours_text": "Tenant-landlord office: weekdays, 9:00 a.m.–4:30 p.m.; by appointment.",
+      "resource_kind": "service",
+      "id": "project-sentinel-tenant-landlord",
+      "name": "Project Sentinel — tenant-landlord counseling",
+      "provider": "Project Sentinel",
+      "category": "housing",
+      "city": "Santa Clara",
+      "service_area": "Santa Clara County and other listed jurisdictions; coverage depends on program",
+      "phone": "800-339-6043",
+      "service_url": "https://www.housing.org/dispute-resolution",
+      "summary": "Free neutral housing counseling, mediation and dispute-resolution assistance.",
+      "language_support": [
+        {
+          "languages": [],
+          "mode": "language_assistance_on_request_unenumerated",
+          "details": "The provider offers help through Language Services Associates for people with limited English; request the language needed.",
+          "source_ids": [
+            "sentinel-contact"
+          ]
+        }
+      ],
+      "access_steps": [
+        "Call and describe the housing issue, location and language needed.",
+        "Ask for the tenant-landlord department and arrange an appointment."
+      ],
+      "eligibility_note": "Jurisdiction and program coverage apply. Neutral counseling and mediation do not provide legal representation.",
+      "source_ids": [
+        "sentinel-contact",
+        "sentinel-disputes"
+      ],
+      "remaining_checks": [
+        "Confirm requested-language arrangements and jurisdiction coverage.",
+        "Verify map coordinates."
+      ]
+    },
+    {
+      "latitude": null,
+      "longitude": null,
+      "source_checked_on": "2026-10-18",
+      "provider_contacted": false,
+      "publication_status": "research_draft",
+      "address": null,
+      "address_role": "No single walk-in site established in reviewed sources",
+      "map_status": "location_to_confirm",
+      "hours_text": null,
+      "resource_kind": "language_materials",
+      "id": "sccld-language-collections",
+      "name": "Santa Clara County Library District — language collections",
+      "provider": "Santa Clara County Library District",
+      "category": "education_library",
+      "city": "Phone / multiple locations",
+      "service_area": "Santa Clara County Library District branches and online catalog",
+      "phone": null,
+      "service_url": "https://sccld.org/collections-by-language/",
+      "summary": "Find books and media in multiple languages through the library catalog.",
+      "language_support": [
+        {
+          "languages": [
+            "zh",
+            "cmn",
+            "yue",
+            "de",
+            "es",
+            "fa",
+            "fr",
+            "hi",
+            "it",
+            "ja",
+            "ko",
+            "ru",
+            "vi"
+          ],
+          "mode": "language_materials",
+          "details": "The collections page lists language-specific books and media, including Mandarin and Cantonese DVDs. This does not establish staff language availability.",
+          "source_ids": [
+            "sccld-collections"
+          ]
+        }
+      ],
+      "access_steps": [
+        "Open the collections page and choose a language and format.",
+        "Check the item record, pickup branch and access requirements in the catalog."
+      ],
+      "eligibility_note": "Check borrowing, library-card and digital-access requirements for the selected material.",
+      "source_ids": [
+        "sccld-collections"
+      ],
+      "remaining_checks": [
+        "Choose a branch before offering directions.",
+        "Chinese script availability varies by item; do not promise both scripts for every resource.",
+        "The reviewed collections page does not list a Filipino collection; do not infer one from the website translation menu."
+      ]
+    },
+    {
+      "latitude": null,
+      "longitude": null,
+      "source_checked_on": "2026-10-18",
+      "provider_contacted": false,
+      "publication_status": "research_draft",
+      "address": "350 West Sixth Street, Gilroy, CA 95020",
+      "address_role": "Published South County Reading Program office; tutoring may occur elsewhere",
+      "map_status": "program_office_needs_confirmation",
+      "hours_text": null,
+      "resource_kind": "service",
+      "id": "sccld-reading-program",
+      "name": "Santa Clara County Library District — adult Reading Program",
+      "provider": "Santa Clara County Library District",
+      "category": "education_library",
+      "city": "Gilroy",
+      "service_area": "Santa Clara County Library District service area; multiple branch and online arrangements",
+      "phone": "408-848-5366",
+      "service_url": "https://sccld.org/reading-program/become-a-learner/",
+      "summary": "Free individual tutoring to develop adult reading, writing and English communication skills.",
+      "language_support": [
+        {
+          "languages": [
+            "en"
+          ],
+          "mode": "listed_method_unspecified",
+          "details": "English-learning program; learners must understand basic spoken English. This is not a claim of multilingual intake.",
+          "source_ids": [
+            "sccld-reading-learner"
+          ]
+        }
+      ],
+      "access_steps": [
+        "Contact the Reading Program for an interview and orientation.",
+        "For North County branches, use the separately published number 408-262-1349."
+      ],
+      "eligibility_note": "For adults in the district service area who understand basic spoken English and can usually commit to two hours weekly for six months.",
+      "source_ids": [
+        "sccld-reading-about",
+        "sccld-reading-learner"
+      ],
+      "remaining_checks": [
+        "Confirm learner criteria and tutor availability.",
+        "Confirm the appointment location; the Gilroy office is not the only tutoring site."
+      ]
+    },
+    {
+      "latitude": null,
+      "longitude": null,
+      "source_checked_on": "2026-10-18",
+      "provider_contacted": false,
+      "publication_status": "research_draft",
+      "address": null,
+      "address_role": "Classes and tutoring use library program locations; no single venue asserted",
+      "map_status": "class_location_to_select",
+      "hours_text": null,
+      "resource_kind": "service",
+      "id": "sjpl-adult-literacy",
+      "name": "San Jose Public Library — Adult Literacy",
+      "provider": "San Jose Public Library",
+      "category": "education_library",
+      "city": "San Jose",
+      "service_area": "San Jose Public Library programs",
+      "phone": "408-808-2000",
+      "service_url": "https://www.sjpl.org/lls/adult-literacy/",
+      "summary": "Free adult reading and writing support, classes and learning resources.",
+      "language_support": [
+        {
+          "languages": [
+            "en"
+          ],
+          "mode": "listed_method_unspecified",
+          "details": "The program supports adults who speak English and want stronger reading and writing skills; ask separately about beginner-English options.",
+          "source_ids": [
+            "sjpl-adult-literacy"
+          ]
+        }
+      ],
+      "access_steps": [
+        "Use the current Adult Literacy page to find a class or learning opportunity.",
+        "Contact the library to ask about enrollment, language needs and the class location."
+      ],
+      "eligibility_note": "Program and class requirements vary. The adult-literacy page describes support for adults who speak English.",
+      "source_ids": [
+        "sjpl-adult-literacy",
+        "sjpl-literacy-faq"
+      ],
+      "remaining_checks": [
+        "Confirm the specific class venue and enrollment requirements.",
+        "Do not send visitors to the former Partners in Reading office, which the FAQ says is closed."
+      ]
+    },
+    {
+      "latitude": null,
+      "longitude": null,
+      "source_checked_on": "2026-10-18",
+      "provider_contacted": false,
+      "publication_status": "research_draft",
+      "address": "500 Castro Street, Mountain View, CA 94041",
+      "address_role": "City Hall address; arrange access to the relevant program",
+      "map_status": "program_office_needs_confirmation",
+      "hours_text": null,
+      "resource_kind": "service",
+      "id": "mountain-view-multicultural",
+      "name": "Mountain View — Multicultural Engagement Program",
+      "provider": "City of Mountain View",
+      "category": "community_navigation",
+      "city": "Mountain View",
+      "service_area": "Mountain View city programs and residents",
+      "phone": "650-903-6145",
+      "service_url": "https://www.mountainview.gov/our-city/departments/city-managers-office/communications-and-outreach",
+      "summary": "Multilingual help understanding city services and taking part in local government.",
+      "language_support": [
+        {
+          "languages": [
+            "es",
+            "zh",
+            "ru"
+          ],
+          "mode": "listed_method_unspecified",
+          "details": "The division lists translation, interpretation and outreach in Spanish, Chinese and Russian. Confirm the Chinese variety and service arrangement.",
+          "source_ids": [
+            "mv-communications"
+          ]
+        }
+      ],
+      "access_steps": [
+        "Contact the Multicultural Engagement Program coordinator with the city-service question and language needed."
+      ],
+      "eligibility_note": "Focuses on Mountain View city information and participation; this is not a general-purpose interpreting service.",
+      "source_ids": [
+        "mv-communications",
+        "mv-multicultural"
+      ],
+      "remaining_checks": [
+        "Confirm the program's current contact arrangements and Chinese variety.",
+        "Some direct page requests failed; the city's current indexed page text was used.",
+        "Confirm a meeting location before mapping City Hall as the service destination."
+      ]
+    },
+    {
+      "latitude": null,
+      "longitude": null,
+      "source_checked_on": "2026-10-18",
+      "provider_contacted": false,
+      "publication_status": "research_draft",
+      "address": "3331 North First Street, San Jose, CA 95134",
+      "address_role": "Published ACCESS eligibility and administration address; not a bus stop or ride destination",
+      "map_status": "administration_not_ride_destination",
+      "hours_text": "Eligibility department: weekdays, 8:00 a.m.–5:00 p.m.",
+      "resource_kind": "service",
+      "id": "vta-access-eligibility",
+      "name": "VTA ACCESS — paratransit eligibility assistance",
+      "provider": "Santa Clara Valley Transportation Authority",
+      "category": "transport",
+      "city": "San Jose",
+      "service_area": "VTA ACCESS service area; approved eligibility and trip rules apply",
+      "phone": "408-321-2381",
+      "service_url": "https://www.vta.org/programs/access",
+      "summary": "Apply for disability-related paratransit eligibility and request accessible application assistance.",
+      "language_support": [
+        {
+          "languages": [
+            "en",
+            "es",
+            "vi",
+            "zh-Hans"
+          ],
+          "mode": "written_information",
+          "details": "Eligibility forms are available in these languages; the Chinese PDF is identified as Simplified Chinese.",
+          "source_ids": [
+            "vta-access"
+          ]
+        },
+        {
+          "languages": [],
+          "mode": "language_assistance_on_request_unenumerated",
+          "details": "The provider offers translation and language assistance; confirm the requested language and interview arrangements.",
+          "source_ids": [
+            "vta-access"
+          ]
+        }
+      ],
+      "access_steps": [
+        "Use the eligibility data card or call to request one and ask for language assistance.",
+        "Complete the provider's eligibility process, including the phone interview."
+      ],
+      "eligibility_note": "Eligibility concerns disability-related ability to use regular transit. Age or inability to drive alone does not establish eligibility.",
+      "source_ids": [
+        "vta-access"
+      ],
+      "remaining_checks": [
+        "Confirm requested-language assistance and application access options.",
+        "Keep the eligibility department separate from ride reservations and general customer service.",
+        "Do not map the administration address as a paratransit pickup point."
+      ]
+    },
+    {
+      "latitude": null,
+      "longitude": null,
+      "source_checked_on": "2026-10-18",
+      "provider_contacted": false,
+      "publication_status": "research_draft",
+      "address": "1635 The Alameda, San Jose, CA 95126",
+      "address_role": "Published San Jose center; confirm appointment and service location",
+      "map_status": "appointment_site_needs_coordinates",
+      "hours_text": null,
+      "resource_kind": "service",
+      "id": "pars-language-assistance",
+      "name": "Pars Equality Center — translation and interpretation assistance",
+      "provider": "Pars Equality Center",
+      "category": "community_navigation",
+      "city": "San Jose",
+      "service_area": "Bay Area centers; confirm arrangements through San Jose",
+      "phone": "408-261-6405",
+      "service_url": "https://parsequalitycenter.org/",
+      "summary": "Language assistance for understanding documents and accessing community resources.",
+      "language_support": [
+        {
+          "languages": [
+            "fa"
+          ],
+          "mode": "listed_method_unspecified",
+          "details": "The provider describes translation and interpretation services for Persian-speaking communities; confirm the specific appointment and task.",
+          "source_ids": [
+            "pars-home"
+          ]
+        }
+      ],
+      "access_steps": [
+        "Contact the San Jose center and ask about translation or interpretation for the task you need."
+      ],
+      "eligibility_note": "Serves immigrant and underrepresented communities; ask about service scope, fees and eligibility.",
+      "source_ids": [
+        "pars-home"
+      ],
+      "remaining_checks": [
+        "Confirm the exact language pair, appointment, cost and service scope.",
+        "The site's booking callout discusses immigration consultations; ask for language assistance specifically."
+      ]
+    },
+    {
+      "latitude": null,
+      "longitude": null,
+      "source_checked_on": "2026-10-18",
+      "provider_contacted": false,
+      "publication_status": "research_draft",
+      "address": "1381 South First Street, San Jose, CA 95110",
+      "address_role": "Organization facility; housing pre-screening is normally by phone",
+      "map_status": "phone_intake_before_visit",
+      "hours_text": "Housing inquiry calls are checked on weekdays; confirm the current callback schedule.",
+      "resource_kind": "service",
+      "id": "sacred-heart-housing",
+      "name": "Sacred Heart — emergency housing assistance",
+      "provider": "Sacred Heart Community Service",
+      "category": "housing",
+      "city": "San Jose",
+      "service_area": "Santa Clara County; ZIP-code coverage varies by funding program",
+      "phone": "408-709-2364",
+      "service_url": "https://www.sacredheartcs.org/housing-assistance",
+      "summary": "Screening for emergency rent and other housing-stability assistance.",
+      "language_support": [
+        {
+          "languages": [
+            "en"
+          ],
+          "mode": "written_information",
+          "details": "The reviewed housing instructions are in English; spoken-language arrangements need confirmation.",
+          "source_ids": [
+            "shcs-housing"
+          ]
+        }
+      ],
+      "access_steps": [
+        "Contact the housing program for a phone pre-screening.",
+        "Ask about requested-language support, funding coverage and required documents."
+      ],
+      "eligibility_note": "Income, county residency, housing circumstances and program-specific coverage rules apply; assistance depends on screening and funding.",
+      "source_ids": [
+        "shcs-housing",
+        "shcs-contact"
+      ],
+      "remaining_checks": [
+        "Confirm spoken-language access and current funding availability.",
+        "Keep general agency walk-in hours separate from housing intake."
+      ]
+    },
+    {
+      "latitude": null,
+      "longitude": null,
+      "source_checked_on": "2026-10-18",
+      "provider_contacted": false,
+      "publication_status": "research_draft",
+      "resource_kind": "service",
+      "id": "wvcs-food-market",
+      "name": "West Valley Community Services — Food Market",
+      "provider": "West Valley Community Services",
+      "category": "food_basic_needs",
+      "city": "Cupertino",
+      "service_area": "Cupertino, Los Gatos, Monte Sereno, Saratoga and specified West San Jose ZIP codes",
+      "address": "10104 Vista Drive, Cupertino, CA 95014",
+      "address_role": "Published Food Market facility; enroll before visiting",
+      "map_status": "service_site_needs_coordinates",
+      "phone": "408-255-8033",
+      "service_url": "https://www.wvcommunityservices.org/food",
+      "summary": "A no-cost grocery market for enrolled West Valley households.",
+      "language_support": [
+        {
+          "languages": [
+            "en"
+          ],
+          "mode": "written_information",
+          "details": "The reviewed market instructions are in English; spoken-language access must be confirmed.",
+          "source_ids": [
+            "wvcs-food"
+          ]
+        }
+      ],
+      "hours_text": "Check the provider's current Food Market calendar; some hours are published in an image.",
+      "access_steps": [
+        "Call for an enrollment appointment with a case manager and request language assistance.",
+        "Confirm the current market shift and required documents before traveling."
+      ],
+      "eligibility_note": "Program serves the West Valley cities and ZIP codes listed on the provider page. Enrollment and documentation requirements apply.",
+      "source_ids": [
+        "wvcs-food",
+        "wvcs-mobile"
+      ],
+      "remaining_checks": [
+        "Confirm spoken-language support and current enrollment requirements.",
+        "Verify map coordinates and the current market schedule."
+      ]
+    },
+    {
+      "latitude": null,
+      "longitude": null,
+      "source_checked_on": "2026-10-18",
+      "provider_contacted": false,
+      "publication_status": "research_draft",
+      "address": "2400 Moorpark Avenue, Suite 300, San Jose, CA 95128",
+      "address_role": "Published main address; confirm clinic entrance and appointment location",
+      "map_status": "clinic_location_to_confirm",
+      "hours_text": null,
+      "resource_kind": "service",
+      "id": "aaci-primary-care",
+      "name": "AACI Health Center — primary care and patient navigation",
+      "provider": "AACI",
+      "category": "benefits_health_access",
+      "city": "San Jose",
+      "service_area": "Santa Clara County patients served through AACI",
+      "phone": "408-975-2730",
+      "service_url": "https://aaci.org/health/",
+      "summary": "Primary and preventive healthcare with patient-navigation support.",
+      "language_support": [
+        {
+          "languages": [],
+          "mode": "multilingual_unenumerated",
+          "details": "The health page describes a multilingual care team and preferred-language care, but does not enumerate an exact list for clinic appointments.",
+          "source_ids": [
+            "aaci-health"
+          ]
+        }
+      ],
+      "access_steps": [
+        "Call to request an appointment and specify your language, clinic need and insurance situation.",
+        "Ask about language assistance and any sliding-scale payment arrangements."
+      ],
+      "eligibility_note": "The provider describes access regardless of immigration or insurance status or ability to pay, with income-based sliding-scale fees.",
+      "source_ids": [
+        "aaci-health"
+      ],
+      "remaining_checks": [
+        "Confirm the requested language at the specific clinic.",
+        "Confirm the visit address, clinic entrance and payment arrangements."
+      ]
+    }
+  ],
+  "dataset_updated_on": "2026-10-18",
+  "review_status": "Public-source research batch; not provider-confirmed; map coordinates still to verify",
+  "research_assistance": "AI-assisted public-source research and summaries. Student review and final selection required.",
+  "language_names": {
+    "en": "English",
+    "cmn": "Mandarin Chinese",
+    "yue": "Cantonese Chinese",
+    "tl": "Filipino / Tagalog",
+    "fr": "French",
+    "de": "German",
+    "hi": "Hindi",
+    "it": "Italian",
+    "ja": "Japanese",
+    "ko": "Korean",
+    "fa": "Persian / Farsi",
+    "ru": "Russian",
+    "es": "Spanish",
+    "vi": "Vietnamese",
+    "zh": "Chinese (spoken variety or written script not specified)",
+    "zh-Hans": "Chinese (Simplified)",
+    "zh-Hant": "Chinese (Traditional)",
+    "ur": "Urdu",
+    "pa": "Punjabi"
+  },
+  "language_support_modes": {
+    "staff_or_volunteers": "Named languages spoken by staff or volunteers",
+    "listed_method_unspecified": "Provider or government program lists these service languages; delivery arrangement unspecified",
+    "interpreter_on_request_unenumerated": "Interpreter help offered; requested language needs confirmation",
+    "language_assistance_on_request_unenumerated": "Language assistance offered on request; specific languages or method need confirmation",
+    "multilingual_unenumerated": "Multilingual service advertised without an exact language list",
+    "organization_wide_staff_languages": "Staff languages listed for the organization; availability at this office needs confirmation",
+    "written_information": "Written service information or forms in named languages; no spoken-support claim",
+    "language_materials": "Books or other media in the named languages; no spoken-support claim"
+  },
+  "data_notes": [
+    "Thirty distinct service/resource entries, including the five original starter entries. A language translation does not count as another service.",
+    "Source review checks public pages; no organization has been contacted. Confirm eligibility, scheduling and requested-language availability with the provider.",
+    "Specific-language spoken matching remains limited to staff_or_volunteers and listed_method_unspecified. Do not treat interpreter requests, written information or media collections as confirmed spoken matches.",
+    "Chinese without a stated variety is coded zh. It must not be silently converted to Mandarin or Cantonese. Script choices for the interface remain separate.",
+    "Phone / multiple locations is a location label, not a city. Library district collections and regional telephone services do not have a single walk-in destination.",
+    "No map coordinates are asserted in this batch. A mailing, administrative or warehouse address must not be shown as a walk-in service pin.",
+    "Some records contain translated forms or multilingual offers rather than a named spoken-language service. Their support modes and remaining checks must remain visible in the eventual interface."
+  ],
+  "excluded_leads": [
+    {
+      "name": "WVCS RYDE",
+      "source_url": "https://www.wvcommunityservices.org/ryde",
+      "checked_on": "2026-10-18",
+      "reason": "The provider page says it is no longer taking new clients. Kept out of the active resource list pending confirmation."
     }
   ]
 }
