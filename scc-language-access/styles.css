@@ -41,3 +41,77 @@ button {
   margin-top: 24px;
   cursor: pointer;
 }
+
+.resource-card {
+  background: white;
+  border: 1px solid #ccd8dc;
+  border-radius: 12px;
+  padding: 20px;
+  margin-top: 16px;
+}
+
+.resource-card h2 {
+  margin-top: 0;
+  font-size: 1.2rem;
+}
+
+.language-picker {
+  border: 0;
+  padding: 0;
+  margin: 0 0 24px;
+  min-width: 0;
+}
+
+.language-picker legend {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+.language-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.language-choice {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0;
+  padding: 12px;
+  border: 2px solid #ccd8dc;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.language-choice input {
+  margin: 0;
+  accent-color: #176660;
+}
+
+.language-choice b,
+.language-choice small {
+  display: block;
+}
+
+.language-choice small {
+  margin-top: 4px;
+  font-weight: normal;
+}
+
+.language-choice:has(input:checked) {
+  background: #e6f3f0;
+  border-color: #176660;
+}
+
+.language-choice:focus-within {
+  outline: 3px solid #176660;
+  outline-offset: 2px;
+}
+
+@media (min-width: 600px) {
+  .language-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}

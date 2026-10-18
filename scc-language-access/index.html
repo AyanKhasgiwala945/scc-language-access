@@ -13,46 +13,110 @@
     <p>Explore language support at services in Santa Clara County.</p>
 
     <form id="search-form">
-      <label for="service-language">Language you need help in</label>
-      <select id="service-language">
-        <option value="all">All languages</option>
-        <option value="en">English</option>
-        <option value="cmn">Mandarin Chinese (普通话 / 普通話)</option>
-        <option value="yue">Cantonese Chinese (粤语 / 粵語)</option>
-        <option value="tl">Filipino / Tagalog</option>
-        <option value="fr">French (Français)</option>
-        <option value="de">German (Deutsch)</option>
-        <option value="hi">Hindi (हिंदी)</option>
-        <option value="it">Italian (Italiano)</option>
-        <option value="ja">Japanese (日本語)</option>
-        <option value="ko">Korean (한국어)</option>
-        <option value="fa">Persian (فارسی)</option>
-        <option value="ru">Russian (Русский)</option>
-        <option value="es">Spanish (Español)</option>
-        <option value="vi">Vietnamese (Tiếng Việt)</option>
-      </select>
+      <fieldset class="language-picker">
+        <legend>Choose your language</legend>
+
+        <div class="language-grid">
+          <label class="language-choice">
+            <input type="radio" name="service-language" value="all" checked>
+            <span>All languages</span>
+          </label>
+
+          <label class="language-choice">
+            <input type="radio" name="service-language" value="en">
+            <span lang="en">English</span>
+          </label>
+
+          <label class="language-choice">
+            <input type="radio" name="service-language" value="cmn">
+            <span><b lang="zh">普通话 / 普通話</b><small>Mandarin Chinese</small></span>
+          </label>
+
+          <label class="language-choice">
+            <input type="radio" name="service-language" value="yue">
+            <span><b lang="yue">粤语 / 粵語</b><small>Cantonese Chinese</small></span>
+          </label>
+
+          <label class="language-choice">
+            <input type="radio" name="service-language" value="tl">
+            <span><b lang="fil">Filipino</b><small>Filipino / Tagalog</small></span>
+          </label>
+
+          <label class="language-choice">
+            <input type="radio" name="service-language" value="fr">
+            <span><b lang="fr">Français</b><small>French</small></span>
+          </label>
+
+          <label class="language-choice">
+            <input type="radio" name="service-language" value="de">
+            <span><b lang="de">Deutsch</b><small>German</small></span>
+          </label>
+
+          <label class="language-choice">
+            <input type="radio" name="service-language" value="hi">
+            <span><b lang="hi">हिंदी</b><small>Hindi</small></span>
+          </label>
+
+          <label class="language-choice">
+            <input type="radio" name="service-language" value="it">
+            <span><b lang="it">Italiano</b><small>Italian</small></span>
+          </label>
+
+          <label class="language-choice">
+            <input type="radio" name="service-language" value="ja">
+            <span><b lang="ja">日本語</b><small>Japanese</small></span>
+          </label>
+
+          <label class="language-choice">
+            <input type="radio" name="service-language" value="ko">
+            <span><b lang="ko">한국어</b><small>Korean</small></span>
+          </label>
+
+          <label class="language-choice">
+            <input type="radio" name="service-language" value="fa">
+            <span><b lang="fa" dir="rtl">فارسی</b><small>Persian</small></span>
+          </label>
+
+          <label class="language-choice">
+            <input type="radio" name="service-language" value="ru">
+            <span><b lang="ru">Русский</b><small>Russian</small></span>
+          </label>
+
+          <label class="language-choice">
+            <input type="radio" name="service-language" value="es">
+            <span><b lang="es">Español</b><small>Spanish</small></span>
+          </label>
+
+          <label class="language-choice">
+            <input type="radio" name="service-language" value="vi">
+            <span><b lang="vi">Tiếng Việt</b><small>Vietnamese</small></span>
+          </label>
+        </div>
+      </fieldset>
 
       <label for="category">Service type</label>
-      <select id="category">
-        <option value="all">All services</option>
-        <option value="work">Work support</option>
-        <option value="legal_advocacy">Legal and advocacy</option>
-        <option value="benefits_health_access">Benefits and health access</option>
-      </select>
+<select id="category">
+  <option value="all">All services</option>
+  <option value="work">Work support</option>
+  <option value="legal_advocacy">Legal and advocacy</option>
+  <option value="benefits_health_access">Benefits and health access</option>
+</select>
 
-      <label for="city">City</label>
-      <select id="city">
-        <option value="all">All cities</option>
-        <option value="San Jose">San Jose</option>
-        <option value="Mountain View">Mountain View</option>
-      </select>
+<label for="city">City</label>
+<select id="city">
+  <option value="all">All cities</option>
+  <option value="San Jose">San Jose</option>
+  <option value="Mountain View">Mountain View</option>
+</select>
 
-      <button type="submit">Show my selections</button>
+<button type="submit">Find resources</button>
     </form>
 
     <p id="selection-summary" role="status">
       Choose your preferences above.
     </p>
+
+    <section id="results" aria-label="Resources"></section>
   </main>
 </body>
 </html>
