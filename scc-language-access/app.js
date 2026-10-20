@@ -1,14 +1,20 @@
-/* AI-assisted integration update; the service filtering remains explicit for student review. */
+/* AI-assisted integration: data, language evidence, name search, cards and map. */
 const form = document.getElementById("search-form");
 const summary = document.getElementById("selection-summary");
+const nameInput = document.getElementById("resource-query");
+const clearNameButton = document.getElementById("clear-resource-query");
 let services = [];
 let serviceData;
 let searchRequest = 0;
 let loadProblem = false;
+let nameSearchTimer;
+let composingName = false;
 const loadProblemText = "Resources could not load. Refresh the page and check the data file.";
 
-addEventListener("submit", async function (event) {
+form.addEventListener("submit", async function (event) {
   event.preventDefault();
+  if (composingName) return;
+  clearTimeout(nameSearchTimer);
   const ticket = ++searchRequest;
   const chosenInterface = document.querySelector('input[name="service-language"]:checked').value;
   const chinesePicker = document.getElementById("chinese-support-filter");
@@ -19,14 +25,12 @@ addEventListener("submit", async function (event) {
   const chosenCategory = document.getElementById("category").value;
   const chosenCity = document.getElementById("city").value;
   const supportSelect = document.getElementById("support-type");
-
   supportSelect.disabled = chosenLanguage === "all";
-
-  if (supportSelect.disabled) {
-    supportSelect.value = "all";
-  }
-
+  if (supportSelect.disabled) supportSelect.value = "all";
   const chosenSupportType = supportSelect.value;
+  const chosenNameQuery = nameInput.value;
+  clearNameButton.disabled = chosenNameQuery.length === 0;
+
   if (window.AppI18n) {
     const applied = await AppI18n.setLanguage(chosenInterface);
     if (!applied || ticket !== searchRequest) return;
@@ -42,8 +46,8 @@ addEventListener("submit", async function (event) {
     const categoryMatches = chosenCategory === "all" || service.category === chosenCategory;
     const cityMatches = chosenCity === "all" || service.city === chosenCity;
     const supportMatches = matchesSupportType(service, chosenLanguage, chosenSupportType);
-
-    return languageMatches && categoryMatches && cityMatches && supportMatches;
+    const nameMatches = matchesResourceName(service, chosenNameQuery);
+    return languageMatches && categoryMatches && cityMatches && supportMatches && nameMatches;
   });
   const result = ResourceResults.render(matches, chosenLanguage);
   summary.textContent = result.summary;
@@ -55,15 +59,47 @@ addEventListener("submit", async function (event) {
 });
 
 form.addEventListener("change", function (event) {
-  if (
-    event.target.name === "service-language" ||
-    event.target.id === "category" ||
-    event.target.id === "city" ||
-    event.target.id === "spoken-chinese" ||
-    event.target.id === "support-type"
-  ) {
+  if (event.target.name === "service-language" ||
+      event.target.id === "category" || event.target.id === "city" ||
+      event.target.id === "spoken-chinese" || event.target.id === "support-type") {
     form.requestSubmit();
   }
+});
+
+function queueNameSearch() {
+  clearTimeout(nameSearchTimer);
+  nameSearchTimer = setTimeout(function () {
+    form.requestSubmit();
+  }, 200);
+}
+
+form.addEventListener("input", function (event) {
+  if (event.target !== nameInput) return;
+  clearNameButton.disabled = nameInput.value.length === 0;
+  if (event.isComposing || composingName) return;
+  queueNameSearch();
+});
+
+form.addEventListener("compositionstart", function (event) {
+  if (event.target !== nameInput) return;
+  composingName = true;
+  clearTimeout(nameSearchTimer);
+});
+
+form.addEventListener("compositionend", function (event) {
+  if (event.target !== nameInput) return;
+  composingName = false;
+  clearNameButton.disabled = nameInput.value.length === 0;
+  queueNameSearch();
+});
+
+clearNameButton.addEventListener("click", function () {
+  clearTimeout(nameSearchTimer);
+  composingName = false;
+  nameInput.value = "";
+  clearNameButton.disabled = true;
+  nameInput.focus();
+  return form.requestSubmit();
 });
 
 function populateFilters(data) {
@@ -96,6 +132,7 @@ async function loadServices() {
     services = data.services;
     serviceData = data;
     ResourceResults.setData(data);
+    if (window.ResourceSearch) ResourceSearch.setData(data);
     populateFilters(data);
     if (window.ResourceMap) ResourceMap.init();
     else document.getElementById("map-summary").textContent = "Map unavailable. Check resource-map.js.";
@@ -107,14 +144,27 @@ async function loadServices() {
   }
 }
 
-loadServices();
-
 function matchesSupportType(service, language, supportType) {
-  if (supportType === "all" || language === "all") {
-    return true;
-  }
-
-  const actualType = ResourceResults.classify(service, language);
-
-  return actualType === supportType;
+  if (supportType === "all" || language === "all") return true;
+  return ResourceResults.classify(service, language) === supportType;
 }
+
+function matchesResourceName(service, query) {
+  if (window.ResourceSearch) return ResourceSearch.matches(service, query);
+  const locale = window.AppI18n ? AppI18n.getLocale() : "en";
+  function normalizeName(value) {
+    return String(value == null ? "" : value)
+      .normalize("NFC")
+      .trim()
+      .replace(/\s+/gu, " ")
+      .toLocaleLowerCase(locale);
+  }
+  const wanted = normalizeName(query);
+  if (!wanted) return true;
+  const originalName = String(service.name || "");
+  const displayedName = window.AppI18n ? AppI18n.t(originalName) : originalName;
+  return normalizeName(originalName).includes(wanted) ||
+    normalizeName(displayedName).includes(wanted);
+}
+
+loadServices();

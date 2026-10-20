@@ -1,7 +1,7 @@
 {
   "locale": "it",
   "translation_status": "AI-assisted draft; fluent-speaker review pending",
-  "updated_on": "2026-10-18",
+  "updated_on": "2026-10-19",
   "coverage": "App interface and all resources currently matching this selected service language; official names and addresses retained for identification",
   "resource_count": 9,
   "mapped_contact_count": 5,
@@ -231,6 +231,16 @@
     "Starting point for directions:": "Punto di partenza degli itinerari:",
     "Your starting point is not saved by this app. It is included in the Google Maps links you open.": "Questa app non salva il punto di partenza. È incluso nei link di Google Maps che apri.",
     "Use 160 characters or fewer for the starting point.": "Usa al massimo 160 caratteri per il punto di partenza.",
-    "Directions are unavailable. Please check the map files.": "Gli itinerari non sono disponibili. Controlla i file della mappa."
+    "Directions are unavailable. Please check the map files.": "Gli itinerari non sono disponibili. Controlla i file della mappa.",
+    "Resource or organization name": "Nome della risorsa o dell’organizzazione",
+    "Search names in English or the selected language.": "Cerca i nomi in inglese o nella lingua selezionata.",
+    "Clear name search": "Cancella la ricerca per nome",
+    "No documented resources match these filters in this collection. Clear the name search or try different filters.": "Nessuna risorsa documentata di questa raccolta corrisponde ai filtri. Cancella la ricerca per nome o prova altri filtri.",
+    "No resources match these filters. Clear the name search or try different filters.": "Nessuna risorsa corrisponde ai filtri. Cancella la ricerca per nome o prova altri filtri.",
+    "Search resources": "Cerca risorse",
+    "Search by service, need, organization or location in your language.": "Cerca per servizio, necessità, organizzazione o luogo nella tua lingua.",
+    "Clear search": "Cancella la ricerca",
+    "No documented resources match these filters in this collection. Clear the search or try different filters.": "Nessuna risorsa documentata di questa raccolta corrisponde ai filtri. Cancella la ricerca o prova altri filtri.",
+    "No resources match these filters. Clear the search or try different filters.": "Nessuna risorsa corrisponde ai filtri. Cancella la ricerca o prova altri filtri."
   }
 }

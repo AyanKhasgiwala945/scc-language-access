@@ -1,7 +1,7 @@
 {
   "locale": "ru",
   "translation_status": "AI-assisted draft; fluent-speaker review pending",
-  "updated_on": "2026-10-18",
+  "updated_on": "2026-10-19",
   "coverage": "App interface and all resources currently matching this selected service language; official names and addresses retained for identification",
   "resource_count": 11,
   "mapped_contact_count": 5,
@@ -249,6 +249,16 @@
     "Starting point for directions:": "Отправная точка маршрутов:",
     "Your starting point is not saved by this app. It is included in the Google Maps links you open.": "Приложение не сохраняет отправную точку. Она включается в ссылки Google Maps, которые вы открываете.",
     "Use 160 characters or fewer for the starting point.": "Используйте не более 160 символов для отправной точки.",
-    "Directions are unavailable. Please check the map files.": "Маршруты недоступны. Проверьте файлы карты."
+    "Directions are unavailable. Please check the map files.": "Маршруты недоступны. Проверьте файлы карты.",
+    "Resource or organization name": "Название ресурса или организации",
+    "Search names in English or the selected language.": "Ищите названия на английском или выбранном языке.",
+    "Clear name search": "Очистить поиск по названию",
+    "No documented resources match these filters in this collection. Clear the name search or try different filters.": "В этой подборке нет документированных ресурсов, соответствующих фильтрам. Очистите поиск по названию или измените фильтры.",
+    "No resources match these filters. Clear the name search or try different filters.": "Нет ресурсов, соответствующих фильтрам. Очистите поиск по названию или измените фильтры.",
+    "Search resources": "Поиск ресурсов",
+    "Search by service, need, organization or location in your language.": "Ищите на своём языке по услуге, потребности, организации или месту.",
+    "Clear search": "Очистить поиск",
+    "No documented resources match these filters in this collection. Clear the search or try different filters.": "В этой подборке нет документированных ресурсов, соответствующих фильтрам. Очистите поиск или измените фильтры.",
+    "No resources match these filters. Clear the search or try different filters.": "Нет ресурсов, соответствующих фильтрам. Очистите поиск или измените фильтры."
   }
 }

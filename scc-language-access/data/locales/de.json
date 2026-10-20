@@ -1,7 +1,7 @@
 {
   "locale": "de",
   "translation_status": "AI-assisted draft; fluent-speaker review pending",
-  "updated_on": "2026-10-18",
+  "updated_on": "2026-10-19",
   "coverage": "App interface and all resources currently matching this selected service language; official names and addresses retained for identification",
   "resource_count": 9,
   "mapped_contact_count": 5,
@@ -231,6 +231,16 @@
     "Starting point for directions:": "Startpunkt für die Routen:",
     "Your starting point is not saved by this app. It is included in the Google Maps links you open.": "Diese App speichert Ihren Startpunkt nicht. Er ist in den Google-Maps-Links enthalten, die Sie öffnen.",
     "Use 160 characters or fewer for the starting point.": "Verwenden Sie höchstens 160 Zeichen für den Startpunkt.",
-    "Directions are unavailable. Please check the map files.": "Routen sind nicht verfügbar. Bitte prüfen Sie die Kartendateien."
+    "Directions are unavailable. Please check the map files.": "Routen sind nicht verfügbar. Bitte prüfen Sie die Kartendateien.",
+    "Resource or organization name": "Name des Angebots oder der Organisation",
+    "Search names in English or the selected language.": "Suchen Sie Namen auf Englisch oder in der ausgewählten Sprache.",
+    "Clear name search": "Namenssuche löschen",
+    "No documented resources match these filters in this collection. Clear the name search or try different filters.": "In dieser Sammlung entsprechen keine dokumentierten Angebote diesen Filtern. Löschen Sie die Namenssuche oder versuchen Sie andere Filter.",
+    "No resources match these filters. Clear the name search or try different filters.": "Keine Angebote entsprechen diesen Filtern. Löschen Sie die Namenssuche oder versuchen Sie andere Filter.",
+    "Search resources": "Angebote suchen",
+    "Search by service, need, organization or location in your language.": "Suchen Sie in Ihrer Sprache nach einem Angebot, Bedarf, einer Organisation oder einem Ort.",
+    "Clear search": "Suche löschen",
+    "No documented resources match these filters in this collection. Clear the search or try different filters.": "In dieser Sammlung entsprechen keine dokumentierten Angebote diesen Filtern. Löschen Sie die Suche oder versuchen Sie andere Filter.",
+    "No resources match these filters. Clear the search or try different filters.": "Keine Angebote entsprechen diesen Filtern. Löschen Sie die Suche oder versuchen Sie andere Filter."
   }
 }

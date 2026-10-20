@@ -1,7 +1,7 @@
 {
   "locale": "ko",
   "translation_status": "AI-assisted draft; fluent-speaker review pending",
-  "updated_on": "2026-10-18",
+  "updated_on": "2026-10-19",
   "coverage": "App interface and all resources currently matching this selected service language; official names and addresses retained for identification",
   "resource_count": 12,
   "mapped_contact_count": 6,
@@ -258,6 +258,16 @@
     "Starting point for directions:": "길찾기 출발지:",
     "Your starting point is not saved by this app. It is included in the Google Maps links you open.": "이 앱은 출발지를 저장하지 않습니다. 여는 Google Maps 링크에는 출발지가 포함됩니다.",
     "Use 160 characters or fewer for the starting point.": "출발지는 160자 이내로 입력하세요.",
-    "Directions are unavailable. Please check the map files.": "길찾기를 이용할 수 없습니다. 지도 파일을 확인하세요."
+    "Directions are unavailable. Please check the map files.": "길찾기를 이용할 수 없습니다. 지도 파일을 확인하세요.",
+    "Resource or organization name": "지원 서비스 또는 기관 이름",
+    "Search names in English or the selected language.": "영어 또는 선택한 언어로 이름을 검색하세요.",
+    "Clear name search": "이름 검색 지우기",
+    "No documented resources match these filters in this collection. Clear the name search or try different filters.": "이 목록에는 현재 필터와 일치하는 문서에 기록된 지원 서비스가 없습니다. 이름 검색을 지우거나 다른 필터를 사용해 보세요.",
+    "No resources match these filters. Clear the name search or try different filters.": "필터와 일치하는 지원 서비스가 없습니다. 이름 검색을 지우거나 다른 필터를 사용해 보세요.",
+    "Search resources": "지원 서비스 검색",
+    "Search by service, need, organization or location in your language.": "사용하는 언어로 서비스, 필요한 도움, 기관 또는 지역을 검색하세요.",
+    "Clear search": "검색 지우기",
+    "No documented resources match these filters in this collection. Clear the search or try different filters.": "이 목록에는 현재 필터와 일치하는 문서에 기록된 지원 서비스가 없습니다. 검색을 지우거나 다른 필터를 사용해 보세요.",
+    "No resources match these filters. Clear the search or try different filters.": "필터와 일치하는 지원 서비스가 없습니다. 검색을 지우거나 다른 필터를 사용해 보세요."
   }
 }

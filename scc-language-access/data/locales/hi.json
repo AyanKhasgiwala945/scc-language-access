@@ -1,7 +1,7 @@
 {
   "locale": "hi",
   "translation_status": "AI-assisted draft; fluent-speaker review pending",
-  "updated_on": "2026-10-18",
+  "updated_on": "2026-10-19",
   "coverage": "Application interface and all resources currently matching this selected service language; official names and addresses retained for identification",
   "texts": {
     "Santa Clara County Resources": "सांता क्लारा काउंटी के संसाधन",
@@ -249,6 +249,16 @@
     "Starting point for directions:": "रास्तों के लिए शुरुआती स्थान:",
     "Your starting point is not saved by this app. It is included in the Google Maps links you open.": "यह ऐप आपका शुरुआती स्थान सहेजता नहीं है। आपके खोले जाने वाले Google Maps लिंक में वह शामिल होता है।",
     "Use 160 characters or fewer for the starting point.": "शुरुआती स्थान के लिए अधिकतम 160 अक्षरों का उपयोग करें।",
-    "Directions are unavailable. Please check the map files.": "रास्ते उपलब्ध नहीं हैं। कृपया नक्शे की फ़ाइलें जाँचें।"
+    "Directions are unavailable. Please check the map files.": "रास्ते उपलब्ध नहीं हैं। कृपया नक्शे की फ़ाइलें जाँचें।",
+    "Resource or organization name": "संसाधन या संगठन का नाम",
+    "Search names in English or the selected language.": "अंग्रेज़ी या चुनी गई भाषा में नाम खोजें।",
+    "Clear name search": "नाम की खोज साफ़ करें",
+    "No documented resources match these filters in this collection. Clear the name search or try different filters.": "इस संग्रह में इन फ़िल्टर से मेल खाने वाले दस्तावेज़ित संसाधन नहीं मिले। नाम की खोज साफ़ करें या दूसरे फ़िल्टर आज़माएँ।",
+    "No resources match these filters. Clear the name search or try different filters.": "इन फ़िल्टर से कोई संसाधन मेल नहीं खाता। नाम की खोज साफ़ करें या दूसरे फ़िल्टर आज़माएँ।",
+    "Search resources": "संसाधन खोजें",
+    "Search by service, need, organization or location in your language.": "अपनी भाषा में सेवा, ज़रूरत, संगठन या स्थान के आधार पर खोजें।",
+    "Clear search": "खोज साफ़ करें",
+    "No documented resources match these filters in this collection. Clear the search or try different filters.": "इस संग्रह में इन फ़िल्टर से मेल खाने वाले दस्तावेज़ित संसाधन नहीं मिले। खोज साफ़ करें या दूसरे फ़िल्टर आज़माएँ।",
+    "No resources match these filters. Clear the search or try different filters.": "इन फ़िल्टर से कोई संसाधन मेल नहीं खाता। खोज साफ़ करें या दूसरे फ़िल्टर आज़माएँ।"
   }
 }

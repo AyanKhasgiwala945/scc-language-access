@@ -1,7 +1,7 @@
 {
   "locale": "vi",
   "translation_status": "AI-assisted draft; fluent-speaker review pending",
-  "updated_on": "2026-10-18",
+  "updated_on": "2026-10-19",
   "coverage": "App interface and all resources currently matching this selected service language; official names and addresses retained for identification",
   "resource_count": 17,
   "mapped_contact_count": 7,
@@ -298,6 +298,16 @@
     "Starting point for directions:": "Điểm xuất phát để chỉ đường:",
     "Your starting point is not saved by this app. It is included in the Google Maps links you open.": "Ứng dụng này không lưu điểm xuất phát của quý vị. Địa điểm đó được đưa vào các liên kết Google Maps mà quý vị mở.",
     "Use 160 characters or fewer for the starting point.": "Dùng tối đa 160 ký tự cho điểm xuất phát.",
-    "Directions are unavailable. Please check the map files.": "Không thể xem chỉ đường. Hãy kiểm tra các tệp bản đồ."
+    "Directions are unavailable. Please check the map files.": "Không thể xem chỉ đường. Hãy kiểm tra các tệp bản đồ.",
+    "Resource or organization name": "Tên nguồn hỗ trợ hoặc tổ chức",
+    "Search names in English or the selected language.": "Tìm tên bằng tiếng Anh hoặc ngôn ngữ đã chọn.",
+    "Clear name search": "Xóa tìm kiếm theo tên",
+    "No documented resources match these filters in this collection. Clear the name search or try different filters.": "Không có nguồn hỗ trợ đã được ghi nhận trong bộ sưu tập này phù hợp với các bộ lọc. Hãy xóa tìm kiếm theo tên hoặc thử bộ lọc khác.",
+    "No resources match these filters. Clear the name search or try different filters.": "Không có nguồn hỗ trợ phù hợp với các bộ lọc. Hãy xóa tìm kiếm theo tên hoặc thử bộ lọc khác.",
+    "Search resources": "Tìm nguồn hỗ trợ",
+    "Search by service, need, organization or location in your language.": "Tìm theo dịch vụ, nhu cầu, tổ chức hoặc địa điểm bằng ngôn ngữ của quý vị.",
+    "Clear search": "Xóa tìm kiếm",
+    "No documented resources match these filters in this collection. Clear the search or try different filters.": "Không có nguồn hỗ trợ đã được ghi nhận trong bộ sưu tập này phù hợp với các bộ lọc. Hãy xóa tìm kiếm hoặc thử bộ lọc khác.",
+    "No resources match these filters. Clear the search or try different filters.": "Không có nguồn hỗ trợ phù hợp với các bộ lọc. Hãy xóa tìm kiếm hoặc thử bộ lọc khác."
   }
 }

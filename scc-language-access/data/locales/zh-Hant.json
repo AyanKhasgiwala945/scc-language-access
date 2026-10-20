@@ -1,7 +1,7 @@
 {
   "locale": "zh-Hant",
   "translation_status": "AI-assisted draft; fluent-speaker review pending",
-  "updated_on": "2026-10-18",
+  "updated_on": "2026-10-19",
   "coverage": "App interface and all resources currently matching this selected service language; official names and addresses retained for identification",
   "resource_count": 18,
   "mapped_contact_count": 6,
@@ -304,6 +304,16 @@
     "Starting point for directions:": "路線的出發地點：",
     "Your starting point is not saved by this app. It is included in the Google Maps links you open.": "本應用程式不會儲存您的出發地點。您開啟的 Google Maps 連結中會包含該地點。",
     "Use 160 characters or fewer for the starting point.": "出發地點請使用不超過 160 個字元。",
-    "Directions are unavailable. Please check the map files.": "路線暫時無法使用。請檢查地圖檔案。"
+    "Directions are unavailable. Please check the map files.": "路線暫時無法使用。請檢查地圖檔案。",
+    "Resource or organization name": "資源或機構名稱",
+    "Search names in English or the selected language.": "可用英語或所選語言搜尋名稱。",
+    "Clear name search": "清除名稱搜尋",
+    "No documented resources match these filters in this collection. Clear the name search or try different filters.": "此資料集中沒有符合這些篩選條件的已記錄資源。請清除名稱搜尋或嘗試其他篩選條件。",
+    "No resources match these filters. Clear the name search or try different filters.": "沒有符合這些篩選條件的資源。請清除名稱搜尋或嘗試其他篩選條件。",
+    "Search resources": "搜尋資源",
+    "Search by service, need, organization or location in your language.": "用您的語言按服務、需求、機構或地點搜尋。",
+    "Clear search": "清除搜尋",
+    "No documented resources match these filters in this collection. Clear the search or try different filters.": "此資料集中沒有符合這些篩選條件的已記錄資源。請清除搜尋或嘗試其他篩選條件。",
+    "No resources match these filters. Clear the search or try different filters.": "沒有符合這些篩選條件的資源。請清除搜尋或嘗試其他篩選條件。"
   }
 }

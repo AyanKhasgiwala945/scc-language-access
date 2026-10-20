@@ -1,7 +1,7 @@
 {
   "locale": "fr",
   "translation_status": "AI-assisted draft; fluent-speaker review pending",
-  "updated_on": "2026-10-18",
+  "updated_on": "2026-10-19",
   "coverage": "Application interface and all resources currently matching this selected service language; official names and addresses retained for identification",
   "texts": {
     "Santa Clara County Resources": "Ressources du comté de Santa Clara",
@@ -230,6 +230,16 @@
     "Starting point for directions:": "Point de départ des itinéraires :",
     "Your starting point is not saved by this app. It is included in the Google Maps links you open.": "Cette application n’enregistre pas votre point de départ. Il est inclus dans les liens Google Maps que vous ouvrez.",
     "Use 160 characters or fewer for the starting point.": "Utilisez au maximum 160 caractères pour le point de départ.",
-    "Directions are unavailable. Please check the map files.": "Les itinéraires sont indisponibles. Vérifiez les fichiers de la carte."
+    "Directions are unavailable. Please check the map files.": "Les itinéraires sont indisponibles. Vérifiez les fichiers de la carte.",
+    "Resource or organization name": "Nom de la ressource ou de l’organisme",
+    "Search names in English or the selected language.": "Recherchez les noms en anglais ou dans la langue sélectionnée.",
+    "Clear name search": "Effacer la recherche par nom",
+    "No documented resources match these filters in this collection. Clear the name search or try different filters.": "Aucune ressource documentée de cette collection ne correspond à ces filtres. Effacez la recherche par nom ou essayez d’autres filtres.",
+    "No resources match these filters. Clear the name search or try different filters.": "Aucune ressource ne correspond à ces filtres. Effacez la recherche par nom ou essayez d’autres filtres.",
+    "Search resources": "Rechercher des ressources",
+    "Search by service, need, organization or location in your language.": "Recherchez un service, un besoin, un organisme ou un lieu dans votre langue.",
+    "Clear search": "Effacer la recherche",
+    "No documented resources match these filters in this collection. Clear the search or try different filters.": "Aucune ressource documentée de cette collection ne correspond à ces filtres. Effacez la recherche ou essayez d’autres filtres.",
+    "No resources match these filters. Clear the search or try different filters.": "Aucune ressource ne correspond à ces filtres. Effacez la recherche ou essayez d’autres filtres."
   }
 }

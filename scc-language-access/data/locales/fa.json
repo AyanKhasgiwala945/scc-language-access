@@ -1,7 +1,7 @@
 {
   "locale": "fa",
   "translation_status": "AI-assisted draft; fluent-speaker review pending",
-  "updated_on": "2026-10-18",
+  "updated_on": "2026-10-19",
   "coverage": "App interface and all resources currently matching this selected service language; official names and addresses retained for identification",
   "resource_count": 12,
   "mapped_contact_count": 5,
@@ -258,6 +258,16 @@
     "Starting point for directions:": "محل شروع مسیرها:",
     "Your starting point is not saved by this app. It is included in the Google Maps links you open.": "این برنامه محل شروع شما را ذخیره نمی‌کند. این محل در پیوندهای Google Maps که باز می‌کنید گنجانده می‌شود.",
     "Use 160 characters or fewer for the starting point.": "برای محل شروع، حداکثر ۱۶۰ نویسه وارد کنید.",
-    "Directions are unavailable. Please check the map files.": "مسیریابی در دسترس نیست. فایل‌های نقشه را بررسی کنید."
+    "Directions are unavailable. Please check the map files.": "مسیریابی در دسترس نیست. فایل‌های نقشه را بررسی کنید.",
+    "Resource or organization name": "نام منبع یا سازمان",
+    "Search names in English or the selected language.": "نام‌ها را به انگلیسی یا زبان انتخاب‌شده جست‌وجو کنید.",
+    "Clear name search": "پاک کردن جست‌وجوی نام",
+    "No documented resources match these filters in this collection. Clear the name search or try different filters.": "در این مجموعه، منبع مستندی مطابق این فیلترها یافت نشد. جست‌وجوی نام را پاک کنید یا فیلترهای دیگری را امتحان کنید.",
+    "No resources match these filters. Clear the name search or try different filters.": "هیچ منبعی با این فیلترها مطابقت ندارد. جست‌وجوی نام را پاک کنید یا فیلترهای دیگری را امتحان کنید.",
+    "Search resources": "جست‌وجوی منابع",
+    "Search by service, need, organization or location in your language.": "خدمت، نیاز، سازمان یا محل را به زبان خود جست‌وجو کنید.",
+    "Clear search": "پاک کردن جست‌وجو",
+    "No documented resources match these filters in this collection. Clear the search or try different filters.": "در این مجموعه، منبع مستندی مطابق این فیلترها یافت نشد. جست‌وجو را پاک کنید یا فیلترهای دیگری را امتحان کنید.",
+    "No resources match these filters. Clear the search or try different filters.": "هیچ منبعی با این فیلترها مطابقت ندارد. جست‌وجو را پاک کنید یا فیلترهای دیگری را امتحان کنید."
   }
 }

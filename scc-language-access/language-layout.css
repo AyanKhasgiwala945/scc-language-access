@@ -10,5 +10,7 @@ html[dir="rtl"] .resource-card ol { padding-inline-start: 1.5rem; padding-inline
 #resource-map { direction: ltr; }
 .resource-map-popup { text-align: start; }
 .leaflet-control-attribution { direction: ltr; }
-#journey-origin { box-sizing: border-box; inline-size: 100%; max-inline-size: 100%; font: inherit; }
+#resource-query, #journey-origin { box-sizing: border-box; inline-size: 100%; max-inline-size: 100%; font: inherit; }
 #journey-status bdi { unicode-bidi: isolate; }
+
+#resource-query { padding: 12px; margin-block: 6px; }

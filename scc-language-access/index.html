@@ -4,16 +4,17 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Santa Clara County Resources</title>
-  <link rel="stylesheet" href="styles.css">
-  <link rel="stylesheet" href="vendor/leaflet/leaflet.css">
-  <link rel="stylesheet" href="resource-map.css">
-  <link rel="stylesheet" href="language-layout.css">
-  <script src="vendor/leaflet/leaflet.js" defer></script>
-  <script src="i18n.js" defer></script>
-  <script src="resource-results.js" defer></script>
-  <script src="resource-map.js" defer></script>
-  <script src="resource-journey.js" defer></script>
-  <script src="app.js" defer></script>
+  <link rel="stylesheet" href="styles.css?v=20261019-2">
+  <link rel="stylesheet" href="vendor/leaflet/leaflet.css?v=20261019-2">
+  <link rel="stylesheet" href="resource-map.css?v=20261019-2">
+  <link rel="stylesheet" href="language-layout.css?v=20261019-2">
+  <script src="vendor/leaflet/leaflet.js?v=20261019-2" defer></script>
+  <script src="resource-search.js?v=20261019-2" defer></script>
+  <script src="i18n.js?v=20261019-2" defer></script>
+  <script src="resource-results.js?v=20261019-2" defer></script>
+  <script src="resource-map.js?v=20261019-2" defer></script>
+  <script src="resource-journey.js?v=20261019-2" defer></script>
+  <script src="app.js?v=20261019-2" defer></script>
 </head>
 <body>
   <main>
@@ -96,14 +97,16 @@
         </select>
         <p data-i18n="Choose spoken support separately from the writing system used on this page.">Choose spoken support separately from the writing system used on this page.</p>
       </fieldset>
+      <label for="resource-query" data-i18n="Search resources">Search resources</label>
+      <input id="resource-query" type="search" dir="auto" maxlength="160" autocomplete="off"
+             aria-describedby="resource-query-help">
+      <p id="resource-query-help" data-i18n="Search by service, need, organization or location in your language.">Search by service, need, organization or location in your language.</p>
+      <button id="clear-resource-query" type="button" data-i18n="Clear search" disabled>Clear search</button>
       <label for="category" data-i18n="Service type">Service type</label>
       <select id="category"><option value="all" data-i18n="All services">All services</option></select>
       <label for="city" data-i18n="Service location">Service location</label>
       <select id="city"><option value="all" data-i18n="All locations">All locations</option></select>
-      <label for="support-type" data-i18n="Language support">
-        Language support
-      </label>
-
+      <label for="support-type" data-i18n="Language support">Language support</label>
       <select id="support-type">
         <option value="all" data-i18n="All resources">All resources</option>
         <option value="listed" data-i18n="Language listed">Language listed</option>

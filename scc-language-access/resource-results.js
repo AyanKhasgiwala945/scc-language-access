@@ -274,7 +274,7 @@
       : counts.listed + counts.request + counts.information;
     let summary;
     if (!total) {
-      summary = t("No documented resources match these filters in this collection. Try All services or All locations.");
+      summary = t("No documented resources match these filters in this collection. Clear the search or try different filters.");
       results.append(element("p", summary));
     } else if (language === "all") {
       summary = t("{total} resources. Choose a language to see support types.", { total: number(total) });

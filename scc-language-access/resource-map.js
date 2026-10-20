@@ -211,7 +211,7 @@
     else map.setView(defaultCenter, 9);
 
     if (!total) {
-      summaryText = t("No resources match these filters. Try another language, service type or location.");
+      summaryText = t("No resources match these filters. Clear the search or try different filters.");
     } else if (!points.length) {
       summaryText = t("None of the {total} matching resources has a mapped public location yet. Use the resource details below for phone, online or other access options.", { total: number(total) });
     } else {

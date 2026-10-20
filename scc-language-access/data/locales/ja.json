@@ -1,7 +1,7 @@
 {
   "locale": "ja",
   "translation_status": "AI-assisted draft; fluent-speaker review pending",
-  "updated_on": "2026-10-18",
+  "updated_on": "2026-10-19",
   "coverage": "App interface and all resources currently matching this selected service language; official names and addresses retained for identification",
   "resource_count": 10,
   "mapped_contact_count": 5,
@@ -238,6 +238,16 @@
     "Starting point for directions:": "経路の出発地：",
     "Your starting point is not saved by this app. It is included in the Google Maps links you open.": "このアプリは出発地を保存しません。開く Google Maps のリンクには出発地が含まれます。",
     "Use 160 characters or fewer for the starting point.": "出発地は 160 文字以内で入力してください。",
-    "Directions are unavailable. Please check the map files.": "経路を利用できません。地図のファイルを確認してください。"
+    "Directions are unavailable. Please check the map files.": "経路を利用できません。地図のファイルを確認してください。",
+    "Resource or organization name": "サービスや団体の名前",
+    "Search names in English or the selected language.": "英語または選択した言語で名前を検索できます。",
+    "Clear name search": "名前の検索をクリア",
+    "No documented resources match these filters in this collection. Clear the name search or try different filters.": "この一覧には、条件に一致する情報が確認されたサービスはありません。名前の検索をクリアするか、条件を変更してください。",
+    "No resources match these filters. Clear the name search or try different filters.": "条件に一致するサービスはありません。名前の検索をクリアするか、条件を変更してください。",
+    "Search resources": "サービスを検索",
+    "Search by service, need, organization or location in your language.": "お使いの言語で、サービス、困りごと、団体、場所から検索できます。",
+    "Clear search": "検索をクリア",
+    "No documented resources match these filters in this collection. Clear the search or try different filters.": "この一覧には、条件に一致する情報が確認されたサービスはありません。検索をクリアするか、条件を変更してください。",
+    "No resources match these filters. Clear the search or try different filters.": "条件に一致するサービスはありません。検索をクリアするか、条件を変更してください。"
   }
 }

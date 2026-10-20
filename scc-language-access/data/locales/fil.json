@@ -1,7 +1,7 @@
 {
   "locale": "fil",
   "translation_status": "AI-assisted draft; fluent-speaker review pending",
-  "updated_on": "2026-10-18",
+  "updated_on": "2026-10-19",
   "coverage": "App interface and all resources currently matching this selected service language; official names and addresses retained for identification",
   "resource_count": 13,
   "mapped_contact_count": 6,
@@ -263,6 +263,16 @@
     "Starting point for directions:": "Pinanggagalingan para sa direksiyon:",
     "Your starting point is not saved by this app. It is included in the Google Maps links you open.": "Hindi iniimbak ng app ang inyong pinanggagalingan. Kasama ito sa mga link sa Google Maps na bubuksan ninyo.",
     "Use 160 characters or fewer for the starting point.": "Gumamit ng 160 karakter o mas kaunti para sa pinanggagalingan.",
-    "Directions are unavailable. Please check the map files.": "Hindi magamit ang direksiyon. Suriin ang mga file ng mapa."
+    "Directions are unavailable. Please check the map files.": "Hindi magamit ang direksiyon. Suriin ang mga file ng mapa.",
+    "Resource or organization name": "Pangalan ng mapagkukunan o organisasyon",
+    "Search names in English or the selected language.": "Maghanap ng mga pangalan sa Ingles o sa napiling wika.",
+    "Clear name search": "Burahin ang paghahanap ayon sa pangalan",
+    "No documented resources match these filters in this collection. Clear the name search or try different filters.": "Walang dokumentadong mapagkukunan sa koleksiyong ito na tumutugma sa mga filter. Burahin ang paghahanap ayon sa pangalan o subukan ang ibang mga filter.",
+    "No resources match these filters. Clear the name search or try different filters.": "Walang mapagkukunang tumutugma sa mga filter. Burahin ang paghahanap ayon sa pangalan o subukan ang ibang mga filter.",
+    "Search resources": "Maghanap ng mga mapagkukunan",
+    "Search by service, need, organization or location in your language.": "Maghanap ayon sa serbisyo, pangangailangan, organisasyon o lokasyon sa iyong wika.",
+    "Clear search": "Burahin ang paghahanap",
+    "No documented resources match these filters in this collection. Clear the search or try different filters.": "Walang dokumentadong mapagkukunan sa koleksiyong ito na tumutugma sa mga filter. Burahin ang paghahanap o subukan ang ibang mga filter.",
+    "No resources match these filters. Clear the search or try different filters.": "Walang mapagkukunang tumutugma sa mga filter. Burahin ang paghahanap o subukan ang ibang mga filter."
   }
 }

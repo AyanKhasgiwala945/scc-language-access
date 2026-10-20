@@ -47,7 +47,8 @@
   function t(text, values = {}) {
     if (text === undefined || text === null) return "";
     const key = String(text);
-    const translated = dictionary[key] || key;
+    const extra = window.ResourceSearch ? ResourceSearch.translation(key, locale) : "";
+    const translated = dictionary[key] || extra || key;
     return translated.replace(/\{([A-Za-z_]+)\}/g, (match, name) =>
       Object.prototype.hasOwnProperty.call(values, name)
         ? (locale === "fa" && name === "phone" ? "\u2066" + String(values[name]) + "\u2069" : String(values[name]))
@@ -120,7 +121,7 @@
     if (available.has(code)) {
       try {
         if (!cache.has(code)) {
-          const loading = fetch("data/locales/" + code + ".json").then(async response => {
+          const loading = fetch("data/locales/" + code + ".json?v=20261019-2", { cache: "no-cache" }).then(async response => {
             if (!response.ok) throw new Error("Translation file HTTP " + response.status);
             const data = await response.json();
             if (data.locale !== code || !data.texts || typeof data.texts !== "object") {
