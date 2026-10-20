@@ -7,7 +7,7 @@ let searchRequest = 0;
 let loadProblem = false;
 const loadProblemText = "Resources could not load. Refresh the page and check the data file.";
 
-form.addEventListener("submit", async function (event) {
+addEventListener("submit", async function (event) {
   event.preventDefault();
   const ticket = ++searchRequest;
   const chosenInterface = document.querySelector('input[name="service-language"]:checked').value;
@@ -18,7 +18,15 @@ form.addEventListener("submit", async function (event) {
     : chosenInterface === "fil" ? "tl" : chosenInterface === "zh-Hans" || chosenInterface === "zh-Hant" ? "zh" : chosenInterface;
   const chosenCategory = document.getElementById("category").value;
   const chosenCity = document.getElementById("city").value;
+  const supportSelect = document.getElementById("support-type");
 
+  supportSelect.disabled = chosenLanguage === "all";
+
+  if (supportSelect.disabled) {
+    supportSelect.value = "all";
+  }
+
+  const chosenSupportType = supportSelect.value;
   if (window.AppI18n) {
     const applied = await AppI18n.setLanguage(chosenInterface);
     if (!applied || ticket !== searchRequest) return;
@@ -33,7 +41,9 @@ form.addEventListener("submit", async function (event) {
     const languageMatches = ResourceResults.canShow(service, chosenLanguage);
     const categoryMatches = chosenCategory === "all" || service.category === chosenCategory;
     const cityMatches = chosenCity === "all" || service.city === chosenCity;
-    return languageMatches && categoryMatches && cityMatches;
+    const supportMatches = matchesSupportType(service, chosenLanguage, chosenSupportType);
+
+    return languageMatches && categoryMatches && cityMatches && supportMatches;
   });
   const result = ResourceResults.render(matches, chosenLanguage);
   summary.textContent = result.summary;
@@ -45,9 +55,13 @@ form.addEventListener("submit", async function (event) {
 });
 
 form.addEventListener("change", function (event) {
-  if (event.target.name === "service-language" ||
-      event.target.id === "category" || event.target.id === "city" ||
-      event.target.id === "spoken-chinese") {
+  if (
+    event.target.name === "service-language" ||
+    event.target.id === "category" ||
+    event.target.id === "city" ||
+    event.target.id === "spoken-chinese" ||
+    event.target.id === "support-type"
+  ) {
     form.requestSubmit();
   }
 });
@@ -94,3 +108,13 @@ async function loadServices() {
 }
 
 loadServices();
+
+function matchesSupportType(service, language, supportType) {
+  if (supportType === "all" || language === "all") {
+    return true;
+  }
+
+  const actualType = ResourceResults.classify(service, language);
+
+  return actualType === supportType;
+}
