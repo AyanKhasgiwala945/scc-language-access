@@ -1,9 +1,9 @@
 {
   "locale": "de",
   "translation_status": "AI-assisted draft; fluent-speaker review pending",
-  "updated_on": "2026-10-19",
+  "updated_on": "2026-10-20",
   "coverage": "App interface and all resources currently matching this selected service language; official names and addresses retained for identification",
-  "resource_count": 9,
+  "resource_count": 10,
   "mapped_contact_count": 5,
   "texts": {
     "Santa Clara County Resources": "Hilfsangebote im Santa Clara County",
@@ -241,6 +241,19 @@
     "Search by service, need, organization or location in your language.": "Suchen Sie in Ihrer Sprache nach einem Angebot, Bedarf, einer Organisation oder einem Ort.",
     "Clear search": "Suche löschen",
     "No documented resources match these filters in this collection. Clear the search or try different filters.": "In dieser Sammlung entsprechen keine dokumentierten Angebote diesen Filtern. Löschen Sie die Suche oder versuchen Sie andere Filter.",
-    "No resources match these filters. Clear the search or try different filters.": "Keine Angebote entsprechen diesen Filtern. Löschen Sie die Suche oder versuchen Sie andere Filter."
+    "No resources match these filters. Clear the search or try different filters.": "Keine Angebote entsprechen diesen Filtern. Löschen Sie die Suche oder versuchen Sie andere Filter.",
+    "VTA — bus and light rail trip planning": "VTA — Fahrten mit Bus und Stadtbahn planen",
+    "Customer service help with routes, fares and planning bus or light rail trips.": "Der Kundendienst hilft bei Linien, Fahrpreisen und der Planung von Bus- und Stadtbahnfahrten.",
+    "General transit information; ACCESS paratransit has a separate application process.": "Allgemeine Verkehrsinformationen; für den Fahrdienst ACCESS gilt ein gesondertes Antragsverfahren.",
+    "VTA documents interpreter access through customer service. Ask about your requested language; availability has not been confirmed for this listing.": "VTA beschreibt den Zugang zu Dolmetschdiensten über den Kundendienst. Fragen Sie nach Ihrer Sprache; die Verfügbarkeit wurde für diesen Eintrag nicht bestätigt.",
+    "Call customer service during phone hours and state your language.": "Rufen Sie während der telefonischen Servicezeiten an und nennen Sie Ihre Sprache.",
+    "Ask for an interpreter if needed.": "Bitten Sie bei Bedarf um eine Dolmetscherin oder einen Dolmetscher.",
+    "Describe your starting point and destination; ask about routes, transfers and fares.": "Nennen Sie Ihren Startpunkt und Ihr Ziel; fragen Sie nach Linien, Umstiegen und Fahrpreisen.",
+    "Phone agents: Monday–Friday, 6:00 a.m.–7:00 p.m.; Saturday, 7:30 a.m.–4:00 p.m. Closed Sundays and listed holidays. Check VTA for updates.": "Telefonischer Kundendienst: Montag–Freitag 6:00–19:00 Uhr; Samstag 7:30–16:00 Uhr. Sonntags und an den angegebenen Feiertagen geschlossen. Aktuelle Angaben finden Sie bei VTA.",
+    "Telephone assistance; no single boarding or service location.": "Telefonische Hilfe; kein einzelner Einstiegs- oder Beratungsort.",
+    "Help and Contacts": "Hilfe und Kontakte",
+    "How do I start riding VTA?": "Wie beginne ich, VTA zu nutzen?",
+    "Public Participation Plan — Executive Summary (2022)": "Plan zur Öffentlichkeitsbeteiligung — Zusammenfassung (2022)",
+    "Transportation": "Verkehr und Mobilität"
   }
 }

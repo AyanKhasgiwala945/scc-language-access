@@ -1,9 +1,9 @@
 {
   "locale": "fil",
   "translation_status": "AI-assisted draft; fluent-speaker review pending",
-  "updated_on": "2026-10-19",
+  "updated_on": "2026-10-20",
   "coverage": "App interface and all resources currently matching this selected service language; official names and addresses retained for identification",
-  "resource_count": 13,
+  "resource_count": 14,
   "mapped_contact_count": 6,
   "texts": {
     "Santa Clara County Resources": "Mga mapagkukunan ng tulong sa Santa Clara County",
@@ -273,6 +273,19 @@
     "Search by service, need, organization or location in your language.": "Maghanap ayon sa serbisyo, pangangailangan, organisasyon o lokasyon sa iyong wika.",
     "Clear search": "Burahin ang paghahanap",
     "No documented resources match these filters in this collection. Clear the search or try different filters.": "Walang dokumentadong mapagkukunan sa koleksiyong ito na tumutugma sa mga filter. Burahin ang paghahanap o subukan ang ibang mga filter.",
-    "No resources match these filters. Clear the search or try different filters.": "Walang mapagkukunang tumutugma sa mga filter. Burahin ang paghahanap o subukan ang ibang mga filter."
+    "No resources match these filters. Clear the search or try different filters.": "Walang mapagkukunang tumutugma sa mga filter. Burahin ang paghahanap o subukan ang ibang mga filter.",
+    "VTA — bus and light rail trip planning": "VTA — pagpaplano ng biyahe sa bus at light rail",
+    "Customer service help with routes, fares and planning bus or light rail trips.": "Tulong mula sa serbisyo sa customer tungkol sa mga ruta, pamasahe at pagpaplano ng biyahe sa bus o light rail.",
+    "General transit information; ACCESS paratransit has a separate application process.": "Pangkalahatang impormasyon sa pampublikong transportasyon; hiwalay ang proseso ng aplikasyon para sa ACCESS paratransit.",
+    "VTA documents interpreter access through customer service. Ask about your requested language; availability has not been confirmed for this listing.": "Ayon sa VTA, maaaring humingi ng interpreter sa pamamagitan ng serbisyo sa customer. Itanong ang iyong wika; hindi pa nakukumpirma ang pagiging available nito para sa talaang ito.",
+    "Call customer service during phone hours and state your language.": "Tumawag sa serbisyo sa customer sa oras ng teleponong serbisyo at sabihin ang iyong wika.",
+    "Ask for an interpreter if needed.": "Humingi ng interpreter kung kailangan.",
+    "Describe your starting point and destination; ask about routes, transfers and fares.": "Sabihin ang iyong pinanggagalingan at destinasyon; magtanong tungkol sa mga ruta, paglipat ng sasakyan at pamasahe.",
+    "Phone agents: Monday–Friday, 6:00 a.m.–7:00 p.m.; Saturday, 7:30 a.m.–4:00 p.m. Closed Sundays and listed holidays. Check VTA for updates.": "Serbisyo sa telepono: Lunes–Biyernes, 6:00 n.u.–7:00 n.g.; Sabado, 7:30 n.u.–4:00 n.h. Sarado tuwing Linggo at sa mga nakalistang holiday. Tingnan ang mga pagbabago sa VTA.",
+    "Telephone assistance; no single boarding or service location.": "Tulong sa telepono; walang iisang lugar ng pagsakay o serbisyo.",
+    "Help and Contacts": "Tulong at mga contact",
+    "How do I start riding VTA?": "Paano magsimulang sumakay sa VTA?",
+    "Public Participation Plan — Executive Summary (2022)": "Plano sa pakikilahok ng publiko — buod (2022)",
+    "Transportation": "Transportasyon"
   }
 }

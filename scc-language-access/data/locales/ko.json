@@ -1,9 +1,9 @@
 {
   "locale": "ko",
   "translation_status": "AI-assisted draft; fluent-speaker review pending",
-  "updated_on": "2026-10-19",
+  "updated_on": "2026-10-20",
   "coverage": "App interface and all resources currently matching this selected service language; official names and addresses retained for identification",
-  "resource_count": 12,
+  "resource_count": 13,
   "mapped_contact_count": 6,
   "texts": {
     "Santa Clara County Resources": "Santa Clara 카운티 지원 정보",
@@ -268,6 +268,19 @@
     "Search by service, need, organization or location in your language.": "사용하는 언어로 서비스, 필요한 도움, 기관 또는 지역을 검색하세요.",
     "Clear search": "검색 지우기",
     "No documented resources match these filters in this collection. Clear the search or try different filters.": "이 목록에는 현재 필터와 일치하는 문서에 기록된 지원 서비스가 없습니다. 검색을 지우거나 다른 필터를 사용해 보세요.",
-    "No resources match these filters. Clear the search or try different filters.": "필터와 일치하는 지원 서비스가 없습니다. 검색을 지우거나 다른 필터를 사용해 보세요."
+    "No resources match these filters. Clear the search or try different filters.": "필터와 일치하는 지원 서비스가 없습니다. 검색을 지우거나 다른 필터를 사용해 보세요.",
+    "VTA — bus and light rail trip planning": "VTA — 버스·경전철 이용 경로 상담",
+    "Customer service help with routes, fares and planning bus or light rail trips.": "고객 서비스를 통해 버스나 경전철 노선, 요금 및 이동 계획에 대한 도움을 받을 수 있습니다.",
+    "General transit information; ACCESS paratransit has a separate application process.": "일반 대중교통 안내이며, ACCESS 장애인 교통 서비스는 별도의 신청 절차가 있습니다.",
+    "VTA documents interpreter access through customer service. Ask about your requested language; availability has not been confirmed for this listing.": "VTA는 고객 서비스를 통한 통역 이용을 안내합니다. 원하는 언어를 문의하세요. 이 목록에서는 해당 언어의 실제 이용 가능 여부를 확인하지 않았습니다.",
+    "Call customer service during phone hours and state your language.": "전화 상담 시간에 고객 서비스로 전화하여 원하는 언어를 알려 주세요.",
+    "Ask for an interpreter if needed.": "필요하면 통역사를 요청하세요.",
+    "Describe your starting point and destination; ask about routes, transfers and fares.": "출발지와 목적지를 설명하고 노선, 환승 및 요금을 문의하세요.",
+    "Phone agents: Monday–Friday, 6:00 a.m.–7:00 p.m.; Saturday, 7:30 a.m.–4:00 p.m. Closed Sundays and listed holidays. Check VTA for updates.": "전화 상담: 월요일~금요일 6:00~19:00, 토요일 7:30~16:00. 일요일과 명시된 공휴일은 휴무입니다. 최신 안내는 VTA에서 확인하세요.",
+    "Telephone assistance; no single boarding or service location.": "전화 상담이며, 특정 승차 장소나 서비스 장소를 안내하는 것은 아닙니다.",
+    "Help and Contacts": "도움말 및 연락처",
+    "How do I start riding VTA?": "VTA 이용을 시작하려면 어떻게 하나요?",
+    "Public Participation Plan — Executive Summary (2022)": "주민 참여 계획 — 요약(2022년)",
+    "Transportation": "교통"
   }
 }

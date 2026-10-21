@@ -1,9 +1,9 @@
 {
   "locale": "zh-Hant",
   "translation_status": "AI-assisted draft; fluent-speaker review pending",
-  "updated_on": "2026-10-19",
+  "updated_on": "2026-10-20",
   "coverage": "App interface and all resources currently matching this selected service language; official names and addresses retained for identification",
-  "resource_count": 18,
+  "resource_count": 19,
   "mapped_contact_count": 6,
   "texts": {
     "Santa Clara County Resources": "聖克拉拉縣社區資源",
@@ -314,6 +314,19 @@
     "Search by service, need, organization or location in your language.": "用您的語言按服務、需求、機構或地點搜尋。",
     "Clear search": "清除搜尋",
     "No documented resources match these filters in this collection. Clear the search or try different filters.": "此資料集中沒有符合這些篩選條件的已記錄資源。請清除搜尋或嘗試其他篩選條件。",
-    "No resources match these filters. Clear the search or try different filters.": "沒有符合這些篩選條件的資源。請清除搜尋或嘗試其他篩選條件。"
+    "No resources match these filters. Clear the search or try different filters.": "沒有符合這些篩選條件的資源。請清除搜尋或嘗試其他篩選條件。",
+    "VTA — bus and light rail trip planning": "VTA — 公車和輕軌出行規劃",
+    "Customer service help with routes, fares and planning bus or light rail trips.": "客服可協助查詢路線、票價，以及規劃公車或輕軌行程。",
+    "General transit information; ACCESS paratransit has a separate application process.": "一般公共交通資訊；ACCESS 輔助交通服務有獨立的申請流程。",
+    "VTA documents interpreter access through customer service. Ask about your requested language; availability has not been confirmed for this listing.": "VTA 說明可透過客服取得口譯協助。請詢問您所需的語言；本條目尚未確認該語言的實際可用情況。",
+    "Call customer service during phone hours and state your language.": "在電話服務時間致電客服，並說明您的語言。",
+    "Ask for an interpreter if needed.": "如有需要，請要求口譯協助。",
+    "Describe your starting point and destination; ask about routes, transfers and fares.": "說明您的出發地和目的地；詢問路線、轉乘和票價。",
+    "Phone agents: Monday–Friday, 6:00 a.m.–7:00 p.m.; Saturday, 7:30 a.m.–4:00 p.m. Closed Sundays and listed holidays. Check VTA for updates.": "電話客服：週一至週五 6:00–19:00；週六 7:30–16:00。週日及列明的假日不提供服務。請向 VTA 查詢最新安排。",
+    "Telephone assistance; no single boarding or service location.": "電話協助；沒有單一的上車地點或服務地點。",
+    "Help and Contacts": "協助與聯絡方式",
+    "How do I start riding VTA?": "如何開始搭乘 VTA？",
+    "Public Participation Plan — Executive Summary (2022)": "公眾參與計畫 — 執行摘要（2022）",
+    "Transportation": "交通"
   }
 }

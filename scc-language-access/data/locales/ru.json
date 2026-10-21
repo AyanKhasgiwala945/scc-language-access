@@ -1,9 +1,9 @@
 {
   "locale": "ru",
   "translation_status": "AI-assisted draft; fluent-speaker review pending",
-  "updated_on": "2026-10-19",
+  "updated_on": "2026-10-20",
   "coverage": "App interface and all resources currently matching this selected service language; official names and addresses retained for identification",
-  "resource_count": 11,
+  "resource_count": 12,
   "mapped_contact_count": 5,
   "texts": {
     "Santa Clara County Resources": "Ресурсы помощи округа Санта-Клара",
@@ -259,6 +259,19 @@
     "Search by service, need, organization or location in your language.": "Ищите на своём языке по услуге, потребности, организации или месту.",
     "Clear search": "Очистить поиск",
     "No documented resources match these filters in this collection. Clear the search or try different filters.": "В этой подборке нет документированных ресурсов, соответствующих фильтрам. Очистите поиск или измените фильтры.",
-    "No resources match these filters. Clear the search or try different filters.": "Нет ресурсов, соответствующих фильтрам. Очистите поиск или измените фильтры."
+    "No resources match these filters. Clear the search or try different filters.": "Нет ресурсов, соответствующих фильтрам. Очистите поиск или измените фильтры.",
+    "VTA — bus and light rail trip planning": "VTA — планирование поездок на автобусе и легкорельсовом транспорте",
+    "Customer service help with routes, fares and planning bus or light rail trips.": "Служба поддержки помогает с маршрутами, тарифами и планированием поездок на автобусе или легкорельсовом транспорте.",
+    "General transit information; ACCESS paratransit has a separate application process.": "Общая информация об общественном транспорте; для специализированных перевозок ACCESS предусмотрена отдельная процедура подачи заявления.",
+    "VTA documents interpreter access through customer service. Ask about your requested language; availability has not been confirmed for this listing.": "VTA сообщает о доступе к устным переводчикам через службу поддержки. Уточните нужный язык; его доступность для этой записи не подтверждена.",
+    "Call customer service during phone hours and state your language.": "Позвоните в службу поддержки в часы телефонного обслуживания и назовите свой язык.",
+    "Ask for an interpreter if needed.": "При необходимости попросите устного переводчика.",
+    "Describe your starting point and destination; ask about routes, transfers and fares.": "Назовите пункт отправления и назначения; спросите о маршрутах, пересадках и тарифах.",
+    "Phone agents: Monday–Friday, 6:00 a.m.–7:00 p.m.; Saturday, 7:30 a.m.–4:00 p.m. Closed Sundays and listed holidays. Check VTA for updates.": "Телефонная поддержка: понедельник–пятница 6:00–19:00; суббота 7:30–16:00. Закрыто по воскресеньям и в указанные праздничные дни. Проверяйте изменения у VTA.",
+    "Telephone assistance; no single boarding or service location.": "Помощь по телефону; единого места посадки или обслуживания нет.",
+    "Help and Contacts": "Помощь и контакты",
+    "How do I start riding VTA?": "Как начать пользоваться VTA?",
+    "Public Participation Plan — Executive Summary (2022)": "План участия общественности — краткое изложение (2022)",
+    "Transportation": "Транспорт"
   }
 }

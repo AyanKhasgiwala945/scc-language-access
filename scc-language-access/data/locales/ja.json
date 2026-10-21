@@ -1,9 +1,9 @@
 {
   "locale": "ja",
   "translation_status": "AI-assisted draft; fluent-speaker review pending",
-  "updated_on": "2026-10-19",
+  "updated_on": "2026-10-20",
   "coverage": "App interface and all resources currently matching this selected service language; official names and addresses retained for identification",
-  "resource_count": 10,
+  "resource_count": 11,
   "mapped_contact_count": 5,
   "texts": {
     "Santa Clara County Resources": "Santa Clara 郡の支援情報",
@@ -248,6 +248,19 @@
     "Search by service, need, organization or location in your language.": "お使いの言語で、サービス、困りごと、団体、場所から検索できます。",
     "Clear search": "検索をクリア",
     "No documented resources match these filters in this collection. Clear the search or try different filters.": "この一覧には、条件に一致する情報が確認されたサービスはありません。検索をクリアするか、条件を変更してください。",
-    "No resources match these filters. Clear the search or try different filters.": "条件に一致するサービスはありません。検索をクリアするか、条件を変更してください。"
+    "No resources match these filters. Clear the search or try different filters.": "条件に一致するサービスはありません。検索をクリアするか、条件を変更してください。",
+    "VTA — bus and light rail trip planning": "VTA — バス・ライトレールの経路相談",
+    "Customer service help with routes, fares and planning bus or light rail trips.": "バスやライトレールの路線、運賃、移動計画についてカスタマーサービスに相談できます。",
+    "General transit information; ACCESS paratransit has a separate application process.": "一般的な公共交通の案内です。ACCESS のパラトランジットは別の申請手続きが必要です。",
+    "VTA documents interpreter access through customer service. Ask about your requested language; availability has not been confirmed for this listing.": "VTA はカスタマーサービスを通じた通訳の利用を案内しています。希望する言語について確認してください。この掲載にあたり、その言語での対応可否は確認されていません。",
+    "Call customer service during phone hours and state your language.": "電話受付時間内にカスタマーサービスへ電話し、希望する言語を伝えてください。",
+    "Ask for an interpreter if needed.": "必要な場合は通訳を依頼してください。",
+    "Describe your starting point and destination; ask about routes, transfers and fares.": "出発地と目的地を伝え、路線、乗り換え、運賃について尋ねてください。",
+    "Phone agents: Monday–Friday, 6:00 a.m.–7:00 p.m.; Saturday, 7:30 a.m.–4:00 p.m. Closed Sundays and listed holidays. Check VTA for updates.": "電話受付：月曜～金曜 6:00～19:00、土曜 7:30～16:00。日曜および指定の祝日は休業です。最新情報は VTA で確認してください。",
+    "Telephone assistance; no single boarding or service location.": "電話での案内です。特定の乗車場所や窓口を示すものではありません。",
+    "Help and Contacts": "ヘルプと問い合わせ先",
+    "How do I start riding VTA?": "VTA の利用を始めるには？",
+    "Public Participation Plan — Executive Summary (2022)": "市民参加計画 — 概要（2022年）",
+    "Transportation": "交通"
   }
 }

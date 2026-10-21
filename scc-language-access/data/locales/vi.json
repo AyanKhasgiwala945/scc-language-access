@@ -1,9 +1,9 @@
 {
   "locale": "vi",
   "translation_status": "AI-assisted draft; fluent-speaker review pending",
-  "updated_on": "2026-10-19",
+  "updated_on": "2026-10-20",
   "coverage": "App interface and all resources currently matching this selected service language; official names and addresses retained for identification",
-  "resource_count": 17,
+  "resource_count": 18,
   "mapped_contact_count": 7,
   "texts": {
     "Santa Clara County Resources": "Nguồn hỗ trợ tại Quận Santa Clara",
@@ -308,6 +308,19 @@
     "Search by service, need, organization or location in your language.": "Tìm theo dịch vụ, nhu cầu, tổ chức hoặc địa điểm bằng ngôn ngữ của quý vị.",
     "Clear search": "Xóa tìm kiếm",
     "No documented resources match these filters in this collection. Clear the search or try different filters.": "Không có nguồn hỗ trợ đã được ghi nhận trong bộ sưu tập này phù hợp với các bộ lọc. Hãy xóa tìm kiếm hoặc thử bộ lọc khác.",
-    "No resources match these filters. Clear the search or try different filters.": "Không có nguồn hỗ trợ phù hợp với các bộ lọc. Hãy xóa tìm kiếm hoặc thử bộ lọc khác."
+    "No resources match these filters. Clear the search or try different filters.": "Không có nguồn hỗ trợ phù hợp với các bộ lọc. Hãy xóa tìm kiếm hoặc thử bộ lọc khác.",
+    "VTA — bus and light rail trip planning": "VTA — lập kế hoạch đi xe buýt và tàu điện nhẹ",
+    "Customer service help with routes, fares and planning bus or light rail trips.": "Bộ phận dịch vụ khách hàng hỗ trợ về tuyến đường, giá vé và kế hoạch đi xe buýt hoặc tàu điện nhẹ.",
+    "General transit information; ACCESS paratransit has a separate application process.": "Thông tin chung về giao thông công cộng; dịch vụ vận chuyển dành cho người khuyết tật ACCESS có quy trình đăng ký riêng.",
+    "VTA documents interpreter access through customer service. Ask about your requested language; availability has not been confirmed for this listing.": "VTA cho biết có thể tiếp cận phiên dịch viên qua dịch vụ khách hàng. Hãy hỏi về ngôn ngữ cần dùng; khả năng phục vụ bằng ngôn ngữ đó chưa được xác nhận cho mục này.",
+    "Call customer service during phone hours and state your language.": "Gọi dịch vụ khách hàng trong giờ hỗ trợ qua điện thoại và cho biết ngôn ngữ của quý vị.",
+    "Ask for an interpreter if needed.": "Yêu cầu phiên dịch viên nếu cần.",
+    "Describe your starting point and destination; ask about routes, transfers and fares.": "Cho biết điểm xuất phát và điểm đến; hỏi về tuyến đường, chuyển tuyến và giá vé.",
+    "Phone agents: Monday–Friday, 6:00 a.m.–7:00 p.m.; Saturday, 7:30 a.m.–4:00 p.m. Closed Sundays and listed holidays. Check VTA for updates.": "Hỗ trợ qua điện thoại: thứ Hai–thứ Sáu, 6:00–19:00; thứ Bảy, 7:30–16:00. Đóng cửa vào Chủ nhật và các ngày lễ được liệt kê. Kiểm tra thông tin cập nhật từ VTA.",
+    "Telephone assistance; no single boarding or service location.": "Hỗ trợ qua điện thoại; không có một địa điểm lên xe hay cung cấp dịch vụ cố định.",
+    "Help and Contacts": "Trợ giúp và liên hệ",
+    "How do I start riding VTA?": "Làm thế nào để bắt đầu đi VTA?",
+    "Public Participation Plan — Executive Summary (2022)": "Kế hoạch tham gia của công chúng — tóm tắt điều hành (2022)",
+    "Transportation": "Giao thông công cộng"
   }
 }

@@ -1,7 +1,7 @@
 {
   "locale": "hi",
   "translation_status": "AI-assisted draft; fluent-speaker review pending",
-  "updated_on": "2026-10-19",
+  "updated_on": "2026-10-20",
   "coverage": "Application interface and all resources currently matching this selected service language; official names and addresses retained for identification",
   "texts": {
     "Santa Clara County Resources": "सांता क्लारा काउंटी के संसाधन",
@@ -259,6 +259,20 @@
     "Search by service, need, organization or location in your language.": "अपनी भाषा में सेवा, ज़रूरत, संगठन या स्थान के आधार पर खोजें।",
     "Clear search": "खोज साफ़ करें",
     "No documented resources match these filters in this collection. Clear the search or try different filters.": "इस संग्रह में इन फ़िल्टर से मेल खाने वाले दस्तावेज़ित संसाधन नहीं मिले। खोज साफ़ करें या दूसरे फ़िल्टर आज़माएँ।",
-    "No resources match these filters. Clear the search or try different filters.": "इन फ़िल्टर से कोई संसाधन मेल नहीं खाता। खोज साफ़ करें या दूसरे फ़िल्टर आज़माएँ।"
-  }
+    "No resources match these filters. Clear the search or try different filters.": "इन फ़िल्टर से कोई संसाधन मेल नहीं खाता। खोज साफ़ करें या दूसरे फ़िल्टर आज़माएँ।",
+    "VTA — bus and light rail trip planning": "VTA — बस और लाइट रेल यात्रा की योजना",
+    "Customer service help with routes, fares and planning bus or light rail trips.": "बस या लाइट रेल के मार्ग, किराए और यात्रा की योजना के लिए ग्राहक सेवा से सहायता।",
+    "General transit information; ACCESS paratransit has a separate application process.": "सामान्य सार्वजनिक परिवहन की जानकारी; ACCESS पैराट्रांज़िट के लिए अलग आवेदन प्रक्रिया है।",
+    "VTA documents interpreter access through customer service. Ask about your requested language; availability has not been confirmed for this listing.": "VTA की जानकारी के अनुसार ग्राहक सेवा के ज़रिए दुभाषिए की मदद मिल सकती है। अपनी भाषा के बारे में पूछें; इस सूची के लिए उसकी उपलब्धता की पुष्टि नहीं की गई है।",
+    "Call customer service during phone hours and state your language.": "फ़ोन सेवा के समय ग्राहक सेवा को कॉल करें और अपनी भाषा बताएँ।",
+    "Ask for an interpreter if needed.": "ज़रूरत होने पर दुभाषिए की मदद माँगें।",
+    "Describe your starting point and destination; ask about routes, transfers and fares.": "अपना शुरुआती स्थान और गंतव्य बताएँ; मार्गों, बस या रेल बदलने और किराए के बारे में पूछें।",
+    "Phone agents: Monday–Friday, 6:00 a.m.–7:00 p.m.; Saturday, 7:30 a.m.–4:00 p.m. Closed Sundays and listed holidays. Check VTA for updates.": "फ़ोन सेवा: सोमवार–शुक्रवार सुबह 6:00 से शाम 7:00 बजे तक; शनिवार सुबह 7:30 से शाम 4:00 बजे तक। रविवार और बताई गई छुट्टियों पर बंद। ताज़ा जानकारी VTA से जाँचें।",
+    "Telephone assistance; no single boarding or service location.": "फ़ोन पर सहायता; चढ़ने या सेवा लेने का कोई एक निश्चित स्थान नहीं है।",
+    "Help and Contacts": "सहायता और संपर्क",
+    "How do I start riding VTA?": "VTA से यात्रा करना कैसे शुरू करें?",
+    "Public Participation Plan — Executive Summary (2022)": "जन सहभागिता योजना — कार्यकारी सारांश (2022)",
+    "Transportation": "परिवहन"
+  },
+  "resource_count": 12
 }

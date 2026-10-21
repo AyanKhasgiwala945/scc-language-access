@@ -1,9 +1,9 @@
 {
   "locale": "fa",
   "translation_status": "AI-assisted draft; fluent-speaker review pending",
-  "updated_on": "2026-10-19",
+  "updated_on": "2026-10-20",
   "coverage": "App interface and all resources currently matching this selected service language; official names and addresses retained for identification",
-  "resource_count": 12,
+  "resource_count": 13,
   "mapped_contact_count": 5,
   "texts": {
     "Santa Clara County Resources": "منابع حمایتی شهرستان سانتا کلارا",
@@ -268,6 +268,19 @@
     "Search by service, need, organization or location in your language.": "خدمت، نیاز، سازمان یا محل را به زبان خود جست‌وجو کنید.",
     "Clear search": "پاک کردن جست‌وجو",
     "No documented resources match these filters in this collection. Clear the search or try different filters.": "در این مجموعه، منبع مستندی مطابق این فیلترها یافت نشد. جست‌وجو را پاک کنید یا فیلترهای دیگری را امتحان کنید.",
-    "No resources match these filters. Clear the search or try different filters.": "هیچ منبعی با این فیلترها مطابقت ندارد. جست‌وجو را پاک کنید یا فیلترهای دیگری را امتحان کنید."
+    "No resources match these filters. Clear the search or try different filters.": "هیچ منبعی با این فیلترها مطابقت ندارد. جست‌وجو را پاک کنید یا فیلترهای دیگری را امتحان کنید.",
+    "VTA — bus and light rail trip planning": "VTA — برنامه‌ریزی سفر با اتوبوس و قطار سبک شهری",
+    "Customer service help with routes, fares and planning bus or light rail trips.": "کمک خدمات مشتریان برای مسیرها، کرایه‌ها و برنامه‌ریزی سفر با اتوبوس یا قطار سبک شهری.",
+    "General transit information; ACCESS paratransit has a separate application process.": "اطلاعات عمومی حمل‌ونقل؛ خدمات حمل‌ونقل ویژهٔ ACCESS فرایند درخواست جداگانه دارد.",
+    "VTA documents interpreter access through customer service. Ask about your requested language; availability has not been confirmed for this listing.": "VTA دسترسی به مترجم شفاهی از طریق خدمات مشتریان را توضیح داده است. دربارهٔ زبان درخواستی خود بپرسید؛ در دسترس بودن آن برای این فهرست تأیید نشده است.",
+    "Call customer service during phone hours and state your language.": "در ساعات پاسخ‌گویی تلفنی با خدمات مشتریان تماس بگیرید و زبان خود را بگویید.",
+    "Ask for an interpreter if needed.": "در صورت نیاز مترجم شفاهی درخواست کنید.",
+    "Describe your starting point and destination; ask about routes, transfers and fares.": "مبدأ و مقصد خود را بگویید و دربارهٔ مسیرها، تعویض خط و کرایه‌ها بپرسید.",
+    "Phone agents: Monday–Friday, 6:00 a.m.–7:00 p.m.; Saturday, 7:30 a.m.–4:00 p.m. Closed Sundays and listed holidays. Check VTA for updates.": "پاسخ‌گویی تلفنی: دوشنبه تا جمعه، ۶ صبح تا ۷ عصر؛ شنبه، ۷:۳۰ صبح تا ۴ عصر. یکشنبه‌ها و تعطیلات اعلام‌شده بسته است. اطلاعات تازه را از VTA بررسی کنید.",
+    "Telephone assistance; no single boarding or service location.": "کمک تلفنی؛ محل مشخصی برای سوار شدن یا دریافت حضوری خدمات تعیین نشده است.",
+    "Help and Contacts": "راهنما و اطلاعات تماس",
+    "How do I start riding VTA?": "چگونه استفاده از VTA را شروع کنم؟",
+    "Public Participation Plan — Executive Summary (2022)": "برنامهٔ مشارکت عمومی — خلاصهٔ اجرایی (۲۰۲۲)",
+    "Transportation": "حمل‌ونقل"
   }
 }

@@ -11,7 +11,7 @@
     "safety_support": "Domestic violence and survivor support",
     "education_library": "Learning and library resources",
     "community_navigation": "Community and language assistance",
-    "transport": "Accessible transportation"
+    "transport": "Transportation"
   },
   "sources": [
     {
@@ -342,6 +342,27 @@
       "publisher": "West Valley Community Services",
       "title": "Food Market",
       "checked_on": "2026-10-18"
+    },
+    {
+      "id": "vta-customer-contacts",
+      "url": "https://www.vta.org/about/contact",
+      "publisher": "Santa Clara Valley Transportation Authority",
+      "title": "Help and Contacts",
+      "checked_on": "2026-10-20"
+    },
+    {
+      "id": "vta-start-riding",
+      "url": "https://www.vta.org/faq/how-do-i-start-riding-vta",
+      "publisher": "Santa Clara Valley Transportation Authority",
+      "title": "How do I start riding VTA?",
+      "checked_on": "2026-10-20"
+    },
+    {
+      "id": "vta-ppp-language-line",
+      "url": "https://www.vta.org/sites/default/files/2023-05/Executive-Summary-PPP_ADA.pdf",
+      "publisher": "Santa Clara Valley Transportation Authority",
+      "title": "Public Participation Plan — Executive Summary (2022)",
+      "checked_on": "2026-10-20"
     }
   ],
   "services": [
@@ -1830,9 +1851,56 @@
         "Confirm the requested language at the specific clinic.",
         "Confirm the visit address, clinic entrance and payment arrangements."
       ]
+    },
+    {
+      "id": "vta-regular-transit-help",
+      "name": "VTA — bus and light rail trip planning",
+      "provider": "Santa Clara Valley Transportation Authority",
+      "category": "transport",
+      "city": "Phone / multiple locations",
+      "service_area": "Santa Clara County, California",
+      "address": null,
+      "address_role": "Telephone assistance; no single boarding or service location.",
+      "latitude": null,
+      "longitude": null,
+      "map_status": "phone_service_no_single_destination",
+      "phone": "408-321-2300",
+      "service_url": "https://www.vta.org/about/contact",
+      "summary": "Customer service help with routes, fares and planning bus or light rail trips.",
+      "eligibility_note": "General transit information; ACCESS paratransit has a separate application process.",
+      "hours_text": "Phone agents: Monday–Friday, 6:00 a.m.–7:00 p.m.; Saturday, 7:30 a.m.–4:00 p.m. Closed Sundays and listed holidays. Check VTA for updates.",
+      "language_support": [
+        {
+          "mode": "interpreter_on_request_unenumerated",
+          "languages": [],
+          "details": "VTA documents interpreter access through customer service. Ask about your requested language; availability has not been confirmed for this listing.",
+          "source_ids": [
+            "vta-ppp-language-line"
+          ]
+        }
+      ],
+      "access_steps": [
+        "Call customer service during phone hours and state your language.",
+        "Ask for an interpreter if needed.",
+        "Describe your starting point and destination; ask about routes, transfers and fares."
+      ],
+      "source_ids": [
+        "vta-customer-contacts",
+        "vta-start-riding",
+        "vta-ppp-language-line"
+      ],
+      "source_checked_on": "2026-10-20",
+      "provider_contacted": false,
+      "publication_status": "research_draft",
+      "resource_kind": "service",
+      "remaining_checks": [
+        "Confirm the requested language and current interpreter arrangements with VTA.",
+        "Recheck phone hours and holiday closures before relying on a time-specific trip.",
+        "Telephone assistance has no single boarding destination; do not create an office or pickup pin."
+      ]
     }
   ],
-  "dataset_updated_on": "2026-10-18",
+  "dataset_updated_on": "2026-10-20",
   "review_status": "Public-source research batch; not provider-confirmed; map coordinates still to verify",
   "research_assistance": "AI-assisted public-source research and summaries. Student review and final selection required.",
   "language_names": {
@@ -1867,13 +1935,14 @@
     "language_materials": "Books or other media in the named languages; no spoken-support claim"
   },
   "data_notes": [
-    "Thirty distinct service/resource entries, including the five original starter entries. A language translation does not count as another service.",
+    "Thirty-one distinct service/resource entries, including the five original starter entries. A language translation does not count as another service.",
     "Source review checks public pages; no organization has been contacted. Confirm eligibility, scheduling and requested-language availability with the provider.",
     "Specific-language spoken matching remains limited to staff_or_volunteers and listed_method_unspecified. Do not treat interpreter requests, written information or media collections as confirmed spoken matches.",
     "Chinese without a stated variety is coded zh. It must not be silently converted to Mandarin or Cantonese. Script choices for the interface remain separate.",
     "Phone / multiple locations is a location label, not a city. Library district collections and regional telephone services do not have a single walk-in destination.",
     "No map coordinates are asserted in this batch. A mailing, administrative or warehouse address must not be shown as a walk-in service pin.",
-    "Some records contain translated forms or multilingual offers rather than a named spoken-language service. Their support modes and remaining checks must remain visible in the eventual interface."
+    "Some records contain translated forms or multilingual offers rather than a named spoken-language service. Their support modes and remaining checks must remain visible in the eventual interface.",
+    "The 2026-10-20 addition is VTA general bus/light rail customer service, distinct from ACCESS paratransit eligibility. Interpreter support is request-based and does not establish a confirmed language-specific match."
   ],
   "excluded_leads": [
     {
