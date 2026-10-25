@@ -2,29 +2,30 @@
 (function () {
   "use strict";
 
-  function parts(service) {
+  function parts(service, options = {}) {
     const originalTitle = String(service.name || "");
     const originalName = originalTitle.split(" — ", 1)[0];
     const i18n = window.AppI18n;
     const locale = i18n ? i18n.getLocale() : "en";
     const translatedTitle = i18n ? i18n.t(originalTitle) : originalTitle;
-    const localName = i18n && i18n.organizationName
-      ? i18n.organizationName(originalName) : originalName;
-    // Existing, fully localized titles take precedence. Replace the published
-    // name only when it is still the exact prefix of the translated title.
-    const title = locale !== "en" && translatedTitle.startsWith(originalName)
-      ? localName + translatedTitle.slice(originalName.length)
-      : translatedTitle;
+    // Locale packs contain complete, explicit resource headings. Do not try
+    // to infer whether part of a translated sentence is still an English name.
+    const title = translatedTitle;
+    // Keep program names as well as provider names recognizable in the
+    // published-language row (e.g. AACI — Asian Women's Home).
+    const originalLabel = locale === "en" ? originalName : originalTitle;
     return {
       title,
       originalName,
+      originalTitle,
+      originalLabel,
       locale,
-      showOriginal: locale !== "en" && !title.includes(originalName)
+      showOriginal: Boolean(options.alwaysOriginal) || (locale !== "en" && title !== originalTitle)
     };
   }
 
-  function heading(tag, service) {
-    const label = parts(service);
+  function heading(tag, service, options = {}) {
+    const label = parts(service, options);
     const node = document.createElement(tag);
     const local = document.createElement("span");
     local.className = "resource-name-local";
@@ -35,7 +36,7 @@
     if (label.showOriginal) {
       const original = document.createElement("small");
       original.className = "resource-name-original";
-      original.textContent = label.originalName;
+      original.textContent = label.originalLabel;
       original.lang = "en";
       original.dir = "ltr";
       original.setAttribute("translate", "no");
@@ -46,7 +47,7 @@
 
   function accessibleTitle(service) {
     const label = parts(service);
-    return label.title + (label.showOriginal ? " (" + label.originalName + ")" : "");
+    return label.title + (label.showOriginal ? " (" + label.originalLabel + ")" : "");
   }
 
   window.ResourceNames = Object.freeze({ parts, heading, accessibleTitle });

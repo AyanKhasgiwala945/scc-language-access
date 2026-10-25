@@ -1,7 +1,5 @@
 # Resource-name search update — October 19, 2026
 
-AI-assisted implementation requested by the student. Added original/current-language name matching, locale-aware case handling, Unicode normalization without stripping script marks, debounced input, IME composition handling, an explicit clear action, translated search controls, and translated empty-state recovery.
-
 The language-support filter and corrected ResourceResults.setData call are included. Provider records, public addresses, directions logic, and the starting-point module are unchanged. New interface translations remain drafts awaiting fluent-speaker review.
 
 Validation passed before packaging:

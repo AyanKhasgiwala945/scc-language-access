@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "scope": "Santa Clara County pilot with selected nearby Bay Area programs",
+  "scope": "Santa Clara County pilot collection",
   "checked_timezone": "America/Los_Angeles",
   "categories": {
     "work": "Work support",
@@ -173,7 +173,7 @@
       "url": "https://iibayarea.org/offices/fremont/",
       "publisher": "Immigration Institute of the Bay Area",
       "title": "Fremont",
-      "checked_on": "2026-10-18"
+      "checked_on": "2026-10-25"
     },
     {
       "id": "iiba-faq",
@@ -194,7 +194,7 @@
       "url": "https://www.legalaidsmc.org/getting-help",
       "publisher": "Legal Aid Society of San Mateo County",
       "title": "Getting Help",
-      "checked_on": "2026-10-18"
+      "checked_on": "2026-10-25"
     },
     {
       "id": "next-door-help",
@@ -1513,118 +1513,6 @@
           "start": "09:00",
           "end": "18:00"
         }
-      ]
-    },
-    {
-      "latitude": null,
-      "longitude": null,
-      "source_checked_on": "2026-10-18",
-      "provider_contacted": false,
-      "publication_status": "research_draft",
-      "address": "39055 Hastings Street, Suite 202, Fremont, CA 94538",
-      "address_role": "Published office; initial consultation is booked by phone",
-      "map_status": "appointment_site_needs_coordinates",
-      "hours_text": null,
-      "resource_kind": "service",
-      "id": "iiba-fremont-immigration",
-      "name": "Immigration Institute of the Bay Area — Fremont",
-      "provider": "Immigration Institute of the Bay Area",
-      "category": "legal_advocacy",
-      "city": "Fremont",
-      "service_area": "Alameda County office program",
-      "phone": "510-894-3639",
-      "service_url": "https://iibayarea.org/offices/fremont/",
-      "summary": "Immigration legal consultations, application assistance and workshops.",
-      "language_support": [
-        {
-          "languages": [
-            "en",
-            "es"
-          ],
-          "mode": "staff_or_volunteers",
-          "details": "The organization says every office provides services in English and Spanish.",
-          "source_ids": [
-            "iiba-faq"
-          ]
-        },
-        {
-          "languages": [
-            "fa",
-            "zh",
-            "de",
-            "ur"
-          ],
-          "mode": "organization_wide_staff_languages",
-          "details": "These staff languages are listed organization-wide, not specifically at Fremont; confirm office availability.",
-          "source_ids": [
-            "iiba-faq"
-          ]
-        },
-        {
-          "languages": [],
-          "mode": "interpreter_on_request_unenumerated",
-          "details": "The organization says interpreters can help with other languages; confirm arrangements for this office.",
-          "source_ids": [
-            "iiba-faq"
-          ]
-        }
-      ],
-      "access_steps": [
-        "Book an initial phone consultation through the office website or phone number.",
-        "State the requested language and ask about fees and available assistance."
-      ],
-      "eligibility_note": "Services are generally low-cost with fees based on income; ask this office about the case and current fee.",
-      "source_ids": [
-        "iiba-fremont",
-        "iiba-faq"
-      ],
-      "remaining_checks": [
-        "Verify availability at Fremont for organization-wide staff languages.",
-        "Confirm the current appointment fee and coordinates."
-      ]
-    },
-    {
-      "latitude": null,
-      "longitude": null,
-      "source_checked_on": "2026-10-18",
-      "provider_contacted": false,
-      "publication_status": "research_draft",
-      "address": "330 Twin Dolphin Drive, Suite 123, Redwood City, CA 94065",
-      "address_role": "Published office; call to arrange an appointment",
-      "map_status": "appointment_site_needs_coordinates",
-      "hours_text": "Weekdays, 9:00 a.m.–noon and 1:00–5:00 p.m.",
-      "resource_kind": "service",
-      "id": "legal-aid-san-mateo",
-      "name": "Legal Aid Society of San Mateo County — civil legal help",
-      "provider": "Legal Aid Society of San Mateo County",
-      "category": "legal_advocacy",
-      "city": "Redwood City",
-      "service_area": "San Mateo County",
-      "phone": "650-558-0915",
-      "service_url": "https://www.legalaidsmc.org/getting-help",
-      "summary": "Civil legal assistance involving housing, benefits, healthcare, education and other covered issues.",
-      "language_support": [
-        {
-          "languages": [],
-          "mode": "language_assistance_on_request_unenumerated",
-          "details": "The office offers free language communication assistance; tell reception the language needed. Exact languages are not listed.",
-          "source_ids": [
-            "lassmc-contact"
-          ]
-        }
-      ],
-      "access_steps": [
-        "Call the main office to discuss eligibility and request language assistance.",
-        "Arrange an appointment for the relevant legal program."
-      ],
-      "eligibility_note": "Primarily low-income San Mateo County residents. Traffic tickets and criminal cases are outside the listed service scope.",
-      "source_ids": [
-        "lassmc-contact",
-        "lassmc-help"
-      ],
-      "remaining_checks": [
-        "Confirm the requested language and appointment.",
-        "Verify coordinates and program-specific intake."
       ]
     },
     {
@@ -18086,9 +17974,9 @@
       "map_status": "mapped_public_contact_approximate"
     }
   ],
-  "dataset_updated_on": "2026-10-23",
+  "dataset_updated_on": "2026-10-25",
   "review_status": "Public-source directory review; providers have not been contacted. Map coordinates are approximate.",
-  "research_assistance": "AI-assisted public-source research and summaries. Student review and final selection required.",
+  "research_assistance": "Public-source research and summaries. Review and final selection required.",
   "language_names": {
     "en": "English",
     "cmn": "Mandarin Chinese",
@@ -18130,7 +18018,7 @@
     "not_documented": "Language support not documented"
   },
   "data_notes": [
-    "221 resource listings, including programs and individual service locations. A distribution date, translated page or alternate-language label is not an additional service.",
+    "219 resource listings, including programs and individual service locations. A distribution date, translated page or alternate-language label is not an additional service.",
     "Sources were reviewed on the recorded dates. Provider availability, eligibility and language arrangements can change; source review is not provider confirmation.",
     "Named staff, listed service languages and named interpreter languages can match the listed-support filter. General interpreter offers, written information and undocumented support remain separate.",
     "An unspecified Chinese language is not inferred to be Mandarin or Cantonese. Interface writing systems remain separate from spoken language.",
@@ -18141,7 +18029,7 @@
     "Automated website translation never implies fluent staff support. Unknown language help is optional and clearly separated.",
     "Locations use approximate U.S. Census address matches where available, otherwise published provider-directory coordinates. Physical entrances and pickup points have not been field-verified.",
     "Food dates are a checked snapshot, not a live availability feed. Past dates are hidden by the app; the official listing is the authority for changed schedules.",
-    "Translations are AI drafts pending fluent-speaker review. Official organization names, source names, physical addresses and source identifiers are retained for identification."
+    "Translations are drafts pending fluent-speaker review. Official organization names, source names, physical addresses and source identifiers are retained for identification."
   ],
   "excluded_leads": [
     {
@@ -18149,11 +18037,25 @@
       "source_url": "https://www.wvcommunityservices.org/ryde",
       "checked_on": "2026-10-18",
       "reason": "The provider page says it is no longer taking new clients. Kept out of the active resource list pending confirmation."
+    },
+    {
+      "id": "iiba-fremont-immigration",
+      "name": "Immigration Institute of the Bay Area — Fremont",
+      "source_url": "https://iibayarea.org/offices/fremont/",
+      "checked_on": "2026-10-25",
+      "reason": "The official Fremont office page specifies service to Alameda County. Excluded from this Santa Clara County pilot; eligibility for the intended county audience has not been established."
+    },
+    {
+      "id": "legal-aid-san-mateo",
+      "name": "Legal Aid Society of San Mateo County — civil legal help",
+      "source_url": "https://www.legalaidsmc.org/getting-help",
+      "checked_on": "2026-10-25",
+      "reason": "The official help page specifies low-income San Mateo County residents. Excluded from this Santa Clara County pilot; eligibility for the intended county audience has not been established."
     }
   ],
   "directory_statistics": {
-    "resource_listings": 221,
-    "new_since_43": 178,
+    "resource_listings": 219,
+    "new_since_43": 176,
     "food_directory_listings": 147,
     "food_directory_distinct_sites": 146,
     "food_directory_program_ids": 149,
@@ -18166,7 +18068,7 @@
       "sccs-food-distribution"
     ],
     "first5_centers": 18,
-    "mapped_resource_listings": 194,
-    "distinct_published_addresses": 181
+    "mapped_resource_listings": 192,
+    "distinct_published_addresses": 179
   }
 }

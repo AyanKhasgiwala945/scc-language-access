@@ -1,4 +1,3 @@
-/* AI-assisted map helper. Review it and record this assistance in your project log. */
 (function () {
   "use strict";
 
@@ -64,6 +63,11 @@
   function directionsURL(location, transit) {
     const url = new URL("https://www.google.com/maps/dir/");
     url.searchParams.set("api", "1");
+    const locale = window.AppI18n ? AppI18n.getLocale() : "en";
+    const mapsLocale = ({ "zh-Hans": "zh-CN", "zh-Hant": "zh-TW" })[locale] || locale;
+    // Request the chosen language on the Maps website. A native Maps app may
+    // follow its own language settings when it handles this external link.
+    url.searchParams.set("hl", mapsLocale);
     // Use the published address, including the suite, instead of an approximate map pin.
     // Omitting travelmode lets the user choose walking, transit, driving or another mode.
     url.searchParams.set("destination", location.published_address);
@@ -72,11 +76,18 @@
     return url.href;
   }
 
-  function directions(location, transit = false) {
+  function directions(location, transit = false, service) {
     const link = element("a", transit ? "Transit options on Google Maps" : "Get directions", "resource-map-link");
     link.href = directionsURL(location, transit);
     link.target = "_blank";
     link.rel = "noopener noreferrer";
+    link.addEventListener("click", event => {
+      // Preserve normal new-tab shortcuts and the key-free external fallback.
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey ||
+          (event.button !== undefined && event.button !== 0)) return;
+      if (window.ResourceDirections && ResourceDirections.available() &&
+          ResourceDirections.open(location, service, origin, link)) event.preventDefault();
+    });
     directionLinks.set(link, { location, transit });
     return link;
   }
@@ -100,7 +111,7 @@
   }
 
   function revealCard(id) {
-    let card = findCard(id);
+    let card = window.ResourceResults.openResource ? ResourceResults.openResource(id) : findCard(id);
     if (!card && window.ResourceResults.revealResource) card = ResourceResults.revealResource(id);
     if (!card) return;
     for (const other of document.querySelectorAll("#results .resource-card")) {
@@ -109,9 +120,10 @@
     card.classList.add("resource-map-active");
     const details = card.querySelector("details");
     if (details) details.open = true;
-    card.tabIndex = -1;
+    const focusTarget = card.querySelector(".resource-toggle") || card;
+    if (focusTarget === card) card.tabIndex = -1;
     map.closePopup();
-    card.focus({ preventScroll: true });
+    focusTarget.focus({ preventScroll: true });
     scrollTo(card);
   }
 
@@ -132,7 +144,7 @@
     const details = element("button", "View resource details", "resource-map-button");
     details.type = "button";
     details.addEventListener("click", () => revealCard(service.id));
-    actions.append(details, directions(location), directions(location, true));
+    actions.append(details, directions(location, false, service), directions(location, true, service));
     node.append(actions);
     return node;
   }
@@ -150,8 +162,9 @@
       container.focus({ preventScroll: true });
       scrollTo(container);
     });
-    actions.append(show, directions(location), directions(location, true));
-    card.append(actions);
+    actions.append(show, directions(location, false, service), directions(location, true, service));
+    const content = card.querySelector(".resource-card-content") || card;
+    content.append(actions);
   }
 
   function attachCardActions(service) {
@@ -241,7 +254,7 @@
     }
     if (!window.L) throw new Error("Leaflet did not load; check the vendor/leaflet folder and script order.");
     if (!window.ResourceResults) throw new Error("resource-results.js must load before resource-map.js.");
-    const response = await fetch("data/locations.json?v=20261024-2", { cache: "no-cache" });
+    const response = await fetch("data/locations.json?v=20261024-5", { cache: "no-cache" });
     if (!response.ok) throw new Error("Could not open data/locations.json (" + response.status + ").");
     const data = await response.json();
     if (!Array.isArray(data.locations)) throw new Error("locations.json needs a locations array.");

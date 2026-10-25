@@ -1,3 +1,5 @@
+> For the latest complete app update, use INSTALL_RESOURCE_ACCORDION.md.
+
 # Install the bilingual name update
 
 This complete app folder includes the prior 221-listing directory and translation completion. You can install it directly without installing the previous ZIP first. No API key or additional software package is required.

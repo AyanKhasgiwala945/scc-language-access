@@ -1,4 +1,3 @@
-/* AI-assisted integration: data, language evidence, name search, cards and map. */
 const form = document.getElementById("search-form");
 const summary = document.getElementById("selection-summary");
 const nameInput = document.getElementById("resource-query");
@@ -58,6 +57,16 @@ form.addEventListener("submit", async function (event) {
   else {
     const text = "Map unavailable. Resource results still work. Please check the map files.";
     document.getElementById("map-summary").textContent = window.AppI18n ? AppI18n.t(text) : text;
+  }
+  // A deliberate Find resources action moves to the list. Automatic updates
+  // while typing or choosing a language keep the user's place in the controls.
+  if (event.submitter && event.submitter.id === "find-resources") {
+    const resultsRegion = document.getElementById("resource-list");
+    if (resultsRegion) {
+      resultsRegion.focus({ preventScroll: true });
+      const reduced = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      resultsRegion.scrollIntoView({ behavior: reduced ? "auto" : "smooth", block: "start" });
+    }
   }
 });
 
@@ -128,7 +137,7 @@ function populateFilters(data) {
 
 async function loadServices() {
   try {
-    const response = await fetch("data/services.json?v=20261024-2", { cache: "no-cache" });
+    const response = await fetch("data/services.json?v=20261024-5", { cache: "no-cache" });
     if (!response.ok) throw new Error("Could not open services.json (" + response.status + ").");
     const data = await response.json();
     if (!Array.isArray(data.services) || !data.categories) throw new Error("Invalid service data.");

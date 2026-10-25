@@ -1,4 +1,3 @@
-/* AI-assisted integration: data, language evidence, name search, cards and map. */
 const form = document.getElementById("search-form");
 const summary = document.getElementById("selection-summary");
 const nameInput = document.getElementById("resource-query");

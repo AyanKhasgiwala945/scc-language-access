@@ -1,4 +1,3 @@
-/* AI-assisted resource display helper. Document this assistance in your project log. */
 (function () {
   "use strict";
 
@@ -149,17 +148,37 @@
   function createCard(service, language) {
     const card = element("article", undefined, "resource-card");
     card.dataset.serviceId = service.id;
-    card.append(window.ResourceNames ? ResourceNames.heading("h3", service) : element("h3", service.name));
-    if (service.summary) card.append(element("p", service.summary));
-    if (service.availability_note) card.append(element("p", service.availability_note));
+    const heading = element("h3", undefined, "resource-card-heading");
+    const toggle = element("button", undefined, "resource-toggle");
+    toggle.type = "button";
+    toggle.id = "resource-toggle-" + service.id;
+    toggle.setAttribute("aria-expanded", "false");
+    const content = element("div", undefined, "resource-card-content");
+    content.id = "resource-panel-" + service.id;
+    content.hidden = true;
+    toggle.setAttribute("aria-controls", content.id);
+    const title = window.ResourceNames
+      ? ResourceNames.heading("span", service, { alwaysOriginal: true })
+      : element("span", service.name);
+    title.className = "resource-card-title";
+    const arrow = element("span", undefined, "resource-card-arrow");
+    arrow.textContent = "▾";
+    arrow.setAttribute("aria-hidden", "true");
+    toggle.append(title, arrow);
+    toggle.addEventListener("click", () => setCardExpanded(card, content.hidden));
+    heading.append(toggle);
+    card.append(heading, content);
+
+    if (service.summary) content.append(element("p", service.summary));
+    if (service.availability_note) content.append(element("p", service.availability_note));
     if (service.service_area) {
-      card.append(paragraph("Service area", service.service_area));
+      content.append(paragraph("Service area", service.service_area));
     }
     if (service.eligibility_note) {
-      card.append(paragraph("Who this is for", service.eligibility_note));
+      content.append(paragraph("Who this is for", service.eligibility_note));
     }
 
-    card.append(element("h4", "Language support"));
+    content.append(element("h4", "Language support"));
     const supportList = element("ul");
     const records = relevantSupport(service, language);
     for (const support of records) {
@@ -174,11 +193,11 @@
       if (support.details) item.append(element("p", support.details));
       supportList.append(item);
     }
-    if (records.length) card.append(supportList);
-    else card.append(element("p", "Ask the provider about language access."));
+    if (records.length) content.append(supportList);
+    else content.append(element("p", "Ask the provider about language access."));
 
-    const access = element("details");
-    access.append(element("summary", "How to get help, location and sources"));
+    const access = element("section", undefined, "resource-access");
+    access.append(element("h4", "How to get help, location and sources"));
     if (Array.isArray(service.access_steps) && service.access_steps.length) {
       const steps = element("ol");
       for (const step of service.access_steps) steps.append(element("li", step));
@@ -208,7 +227,7 @@
     if (evidence.children.length) {
       access.append(element("h4", "Official sources"), evidence);
     }
-    card.append(access);
+    content.append(access);
 
     const actions = element("p");
     const digits = String(service.phone || "").replace(/\D/g, "");
@@ -223,12 +242,28 @@
       actions.append(official);
     }
     if (service.phone_role === "food_connection_referral") {
-      card.append(element("p", "Call Second Harvest Food Connection about this listing; this is not the site's direct phone number."));
+      content.append(element("p", "Call Second Harvest Food Connection about this listing; this is not the site's direct phone number."));
     }
-    if (actions.childNodes.length) card.append(actions);
+    if (actions.childNodes.length) content.append(actions);
     if (service.source_checked_on) {
-      card.append(element("p", t("Public source checked: {date}", { date: window.AppI18n ? window.AppI18n.date(service.source_checked_on) : service.source_checked_on })));
+      content.append(element("p", t("Public source checked: {date}", { date: window.AppI18n ? window.AppI18n.date(service.source_checked_on) : service.source_checked_on })));
     }
+    return card;
+  }
+
+  function setCardExpanded(card, expanded) {
+    const toggle = card.querySelector(".resource-toggle");
+    const content = card.querySelector(".resource-card-content");
+    if (!toggle || !content) return;
+    toggle.setAttribute("aria-expanded", expanded ? "true" : "false");
+    content.hidden = !expanded;
+    const arrow = toggle.querySelector(".resource-card-arrow");
+    if (arrow) arrow.textContent = expanded ? "▴" : "▾";
+  }
+
+  function openResource(id) {
+    const card = revealResource(id);
+    if (card) setCardExpanded(card, true);
     return card;
   }
 
@@ -371,6 +406,6 @@
     return { total, ...counts, summary };
   }
 
-  window.ResourceResults = Object.freeze({ setData, classify, resultKind, canShow, render, revealResource });
+  window.ResourceResults = Object.freeze({ setData, classify, resultKind, canShow, render, revealResource, openResource });
 })();
 

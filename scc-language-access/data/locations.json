@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_on": "2026-10-23",
+  "updated_on": "2026-10-25",
   "scope": "Public contact locations for the expanded Santa Clara County resource directory",
   "notes": [
     "Public-source address research and Census exact address matches; not provider or field verification.",
@@ -78,42 +78,6 @@
       }
     },
     {
-      "service_id": "iiba-fremont-immigration",
-      "published_address": "39055 Hastings Street, Suite 202, Fremont, CA 94538",
-      "latitude": 37.55281868021,
-      "longitude": -121.984193505494,
-      "location_role": "Published office; initial consultation is booked by phone",
-      "visit_note": "Fremont office, Suite 202. Book the initial phone consultation and confirm any in-person appointment and language arrangements.",
-      "address_sources": [
-        {
-          "id": "iiba-fremont",
-          "url": "https://iibayarea.org/offices/fremont/",
-          "publisher": "Immigration Institute of the Bay Area",
-          "title": "Fremont",
-          "checked_on": "2026-10-18"
-        },
-        {
-          "id": "iiba-faq",
-          "url": "https://iibayarea.org/services/faqs/",
-          "publisher": "Immigration Institute of the Bay Area",
-          "title": "Frequently Asked Questions",
-          "checked_on": "2026-10-18"
-        }
-      ],
-      "coordinate_source": {
-        "provider": "U.S. Census Bureau Geocoder",
-        "endpoint": "https://geocoding.geo.census.gov/geocoder/locations/addressbatch",
-        "benchmark": "Public_AR_Current (4)",
-        "checked_on": "2026-10-18",
-        "match": "Match",
-        "match_type": "Exact",
-        "matched_address": "39055 HASTINGS ST, FREMONT, CA, 94538",
-        "tiger_line_id": "606293784",
-        "side": "R",
-        "accuracy_note": "Coordinate interpolated along a street address range; entrance and building position have not been field-verified."
-      }
-    },
-    {
       "service_id": "kgaclc-legal-clinics",
       "published_address": "1030 The Alameda, San Jose, CA 95126",
       "latitude": 37.331550783628,
@@ -159,42 +123,6 @@
         "match_type": "Exact",
         "matched_address": "1030 THE ALAMEDA, SAN JOSE, CA, 95126",
         "tiger_line_id": "638207787",
-        "side": "R",
-        "accuracy_note": "Coordinate interpolated along a street address range; entrance and building position have not been field-verified."
-      }
-    },
-    {
-      "service_id": "legal-aid-san-mateo",
-      "published_address": "330 Twin Dolphin Drive, Suite 123, Redwood City, CA 94065",
-      "latitude": 37.521386329287,
-      "longitude": -122.2583861336,
-      "location_role": "Published office; call to arrange an appointment",
-      "visit_note": "Public office, Suite 123. Call to arrange an appointment and ask about the entrance on the opposite side from the 330 front entrance.",
-      "address_sources": [
-        {
-          "id": "lassmc-contact",
-          "url": "https://www.legalaidsmc.org/contact",
-          "publisher": "Legal Aid Society of San Mateo County",
-          "title": "Contact",
-          "checked_on": "2026-10-18"
-        },
-        {
-          "id": "lassmc-help",
-          "url": "https://www.legalaidsmc.org/getting-help",
-          "publisher": "Legal Aid Society of San Mateo County",
-          "title": "Getting Help",
-          "checked_on": "2026-10-18"
-        }
-      ],
-      "coordinate_source": {
-        "provider": "U.S. Census Bureau Geocoder",
-        "endpoint": "https://geocoding.geo.census.gov/geocoder/locations/addressbatch",
-        "benchmark": "Public_AR_Current (4)",
-        "checked_on": "2026-10-18",
-        "match": "Match",
-        "match_type": "Exact",
-        "matched_address": "330 TWIN DOLPHIN DR, REDWOOD CITY, CA, 94065",
-        "tiger_line_id": "657640973",
         "side": "R",
         "accuracy_note": "Coordinate interpolated along a street address range; entrance and building position have not been field-verified."
       }

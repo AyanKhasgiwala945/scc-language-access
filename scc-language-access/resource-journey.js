@@ -1,4 +1,3 @@
-/* AI-assisted starting-point controller. Record assistance in the project log. */
 (function () {
   "use strict";
   const form = document.getElementById("journey-form");

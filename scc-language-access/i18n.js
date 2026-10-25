@@ -1,4 +1,3 @@
-/* AI-assisted localization foundation. Record assistance and translation review in the project log. */
 (function () {
   "use strict";
   const available = new Set([
@@ -73,7 +72,9 @@
   function apply() {
     document.documentElement.lang = locale;
     document.documentElement.dir = locale === "fa" ? "rtl" : "ltr";
-    document.title = t("Santa Clara County Resources");
+    document.title = "Lingua Link — " + t("Find help in your language");
+    const description = document.getElementById("site-description");
+    if (description) description.setAttribute("content", t("Explore language support at services in Santa Clara County."));
     for (const node of document.querySelectorAll("[data-i18n]")) {
       node.textContent = t(node.dataset.i18n);
     }
@@ -129,7 +130,7 @@
     if (available.has(code)) {
       try {
         if (!cache.has(code)) {
-          const loading = fetch("data/locales/" + code + ".json?v=20261024-2", { cache: "no-cache" }).then(async response => {
+          const loading = fetch("data/locales/" + code + ".json?v=20261024-5", { cache: "no-cache" }).then(async response => {
             if (!response.ok) throw new Error("Translation file HTTP " + response.status);
             const data = await response.json();
             if (data.locale !== code || !data.texts || typeof data.texts !== "object") {

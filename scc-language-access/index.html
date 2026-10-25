@@ -3,28 +3,66 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Santa Clara County Resources</title>
-  <link rel="stylesheet" href="styles.css?v=20261024-2">
-  <link rel="stylesheet" href="vendor/leaflet/leaflet.css?v=20261024-2">
-  <link rel="stylesheet" href="resource-map.css?v=20261024-2">
-  <link rel="stylesheet" href="language-layout.css?v=20261024-2">
-  <link rel="stylesheet" href="resource-names.css?v=20261024-2">
-  <script src="vendor/leaflet/leaflet.js?v=20261024-2" defer></script>
-  <script src="resource-search.js?v=20261024-2" defer></script>
-  <script src="i18n.js?v=20261024-2" defer></script>
-  <script src="resource-names.js?v=20261024-2" defer></script>
-  <script src="resource-results.js?v=20261024-2" defer></script>
-  <script src="resource-map.js?v=20261024-2" defer></script>
-  <script src="resource-journey.js?v=20261024-2" defer></script>
-  <script src="app.js?v=20261024-2" defer></script>
+  <title>Lingua Link — Find help in your language</title>
+  <meta id="site-description" name="description" content="Explore language support at services in Santa Clara County.">
+  <meta name="application-name" content="Lingua Link">
+  <meta name="theme-color" content="#5046a8">
+  <link rel="icon" type="image/svg+xml" href="lingua-link.svg?v=20261025-1">
+  <link rel="stylesheet" href="styles.css?v=20261024-5">
+  <link rel="stylesheet" href="vendor/leaflet/leaflet.css?v=20261024-5">
+  <link rel="stylesheet" href="resource-map.css?v=20261024-5">
+  <link rel="stylesheet" href="language-layout.css?v=20261024-5">
+  <link rel="stylesheet" href="resource-names.css?v=20261024-5">
+  <link rel="stylesheet" href="resource-accordion.css?v=20261024-5">
+  <link rel="stylesheet" href="ui-theme.css?v=20261025-1">
+  <script src="app-config.js?v=20261024-5" defer></script>
+  <script src="vendor/leaflet/leaflet.js?v=20261024-5" defer></script>
+  <script src="resource-search.js?v=20261024-5" defer></script>
+  <script src="i18n.js?v=20261025-1" defer></script>
+  <script src="resource-names.js?v=20261024-5" defer></script>
+  <script src="resource-results.js?v=20261024-5" defer></script>
+  <script src="resource-directions.js?v=20261025-2" defer></script>
+  <script src="resource-map.js?v=20261025-2" defer></script>
+  <script src="resource-journey.js?v=20261024-5" defer></script>
+  <script src="app.js?v=20261024-5" defer></script>
 </head>
 <body>
-  <main>
-    <h1 data-i18n="Find help in your language">Find help in your language</h1>
-    <p data-i18n="Explore language support at services in Santa Clara County.">Explore language support at services in Santa Clara County.</p>
-    <form id="search-form">
-      <fieldset class="language-picker">
-        <legend data-i18n="Choose your language">Choose your language</legend>
+  <a class="skip-link" href="#resource-query" data-i18n="Search resources">Search resources</a>
+  <header class="site-header">
+    <a class="site-brand" href="#top" dir="ltr" lang="en" translate="no">
+      <img class="brand-icon" src="lingua-link.svg?v=20261025-1" width="44" height="44" alt="">
+      <span class="brand-wordmark">Lingua <strong>Link</strong></span>
+    </a>
+    <a class="header-link" href="#resource-list"><span data-i18n="Resources">Resources</span><svg viewBox="0 0 20 20" width="18" height="18" fill="none" aria-hidden="true" focusable="false"><path d="M4 10h12m-5-5 5 5-5 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+  </header>
+  <main id="top">
+    <section class="site-intro" aria-labelledby="page-heading">
+      <div class="intro-copy">
+        <p class="intro-eyebrow"><svg viewBox="0 0 18 18" width="16" height="16" fill="none" aria-hidden="true" focusable="false"><path d="M9 16s5-5.1 5-9A5 5 0 0 0 4 7c0 3.9 5 9 5 9Z" stroke="currentColor" stroke-width="1.5"/><circle cx="9" cy="7" r="1.7" fill="currentColor"/></svg><span data-i18n="Santa Clara County Resources">Santa Clara County Resources</span></p>
+        <h1 id="page-heading" data-i18n="Find help in your language">Find help in your language</h1>
+        <p data-i18n="Explore language support at services in Santa Clara County.">Explore language support at services in Santa Clara County.</p>
+      </div>
+      <svg class="intro-illustration" viewBox="0 0 360 214" fill="none" aria-hidden="true" focusable="false">
+        <rect x="25" y="20" width="310" height="174" rx="44" fill="#eeecf9"/>
+        <path d="M47 146c55 0 51-84 106-84 60 0 42 93 100 93 19 0 37-11 54-27" stroke="#b5aedc" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 7"/>
+        <circle cx="48" cy="146" r="6" fill="#c77c6b" stroke="#fff" stroke-width="3"/>
+        <rect x="56" y="34" width="110" height="80" rx="22" fill="#5046a8"/>
+        <path d="m77 108-7 22 31-16" fill="#5046a8"/>
+        <path d="m92 88 17-35h4l17 35m-30-13h22" stroke="#fff" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+        <rect x="171" y="84" width="125" height="83" rx="22" fill="#fff" stroke="#d9d5ec" stroke-width="1.5"/>
+        <path d="m272 161 8 21-32-15" fill="#fff"/>
+        <path d="m272 161 8 21-32-15" stroke="#d9d5ec" stroke-width="1.5" stroke-linejoin="round"/>
+        <path d="M234 103v9m-20 0h40m-9 0c-3 20-14 29-31 36m10-28c6 15 15 23 30 28" stroke="#5046a8" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="295" cy="43" r="23" fill="#f2d5c9"/>
+        <path d="M295 58s10-9.7 10-17a10 10 0 1 0-20 0c0 7.3 10 17 10 17Z" fill="#ad5d4d"/>
+        <circle cx="295" cy="41" r="3.5" fill="#f2d5c9"/>
+        <rect x="100" y="164" width="58" height="8" rx="4" fill="#d1ccec"/>
+        <rect x="117" y="180" width="24" height="5" rx="2.5" fill="#ddd8ef"/>
+      </svg>
+    </section>
+    <form id="search-form" class="discovery-form">
+      <fieldset class="language-picker ui-panel">
+        <legend><span class="step-badge" aria-hidden="true">01</span><span data-i18n="Choose your language">Choose your language</span></legend>
         <div class="language-grid">
           <label class="language-choice">
             <input type="radio" name="service-language" value="all" checked>
@@ -89,6 +127,8 @@
         </div>
       </fieldset>
       <p id="translation-status" role="status" hidden></p>
+      <section class="search-panel ui-panel" aria-labelledby="search-heading">
+        <div class="panel-heading"><span class="step-badge" aria-hidden="true">02</span><h2 id="search-heading" data-i18n="Find resources">Find resources</h2></div>
       <fieldset id="chinese-support-filter" hidden>
         <legend data-i18n="Spoken Chinese support">Spoken Chinese support</legend>
         <label for="spoken-chinese" data-i18n="Spoken language">Spoken language</label>
@@ -99,43 +139,36 @@
         </select>
         <p data-i18n="Choose spoken support separately from the writing system used on this page.">Choose spoken support separately from the writing system used on this page.</p>
       </fieldset>
-      <label for="resource-query" data-i18n="Search resources">Search resources</label>
-      <input id="resource-query" type="search" dir="auto" maxlength="160" autocomplete="off"
-             aria-describedby="resource-query-help">
-      <p id="resource-query-help" data-i18n="Search by service, need, organization or location in your language.">Search by service, need, organization or location in your language.</p>
-      <button id="clear-resource-query" type="button" data-i18n="Clear search" disabled>Clear search</button>
-      <label for="category" data-i18n="Service type">Service type</label>
-      <select id="category"><option value="all" data-i18n="All services">All services</option></select>
-      <label for="city" data-i18n="Service location">Service location</label>
-      <select id="city"><option value="all" data-i18n="All locations">All locations</option></select>
-      <label for="support-type" data-i18n="Language support">Language support</label>
-      <select id="support-type">
-        <option value="all" data-i18n="All resources">All resources</option>
-        <option value="listed" data-i18n="Language listed">Language listed</option>
-        <option value="request" data-i18n="Ask about language help">Ask about language help</option>
-        <option value="information" data-i18n="Information or materials">Information or materials</option>
-      </select>
-      <label class="directory-unknown-choice">
-        <input id="include-undocumented" type="checkbox">
-        <span data-i18n="Include resources without documented help in this language">Include resources without documented help in this language</span>
-      </label>
-      <button type="submit" data-i18n="Find resources">Find resources</button>
+        <div class="search-row">
+          <div class="form-field">
+            <label for="resource-query" data-i18n="Search resources">Search resources</label>
+            <div class="search-input-wrap">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5" stroke="currentColor" stroke-width="1.8"/><path d="m16 16 4 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+              <input id="resource-query" type="search" dir="auto" maxlength="160" autocomplete="off" aria-describedby="resource-query-help">
+            </div>
+          </div>
+          <button id="clear-resource-query" type="button" class="button-secondary" data-i18n="Clear search" disabled>Clear search</button>
+        </div>
+        <p id="resource-query-help" class="field-help" data-i18n="Search by service, need, organization or location in your language.">Search by service, need, organization or location in your language.</p>
+        <div class="filter-grid">
+          <div class="form-field"><label for="category" data-i18n="Service type">Service type</label><select id="category"><option value="all" data-i18n="All services">All services</option></select></div>
+          <div class="form-field"><label for="city" data-i18n="Service location">Service location</label><select id="city"><option value="all" data-i18n="All locations">All locations</option></select></div>
+          <div class="form-field"><label for="support-type" data-i18n="Language support">Language support</label><select id="support-type">
+            <option value="all" data-i18n="All resources">All resources</option>
+            <option value="listed" data-i18n="Language listed">Language listed</option>
+            <option value="request" data-i18n="Ask about language help">Ask about language help</option>
+            <option value="information" data-i18n="Information or materials">Information or materials</option>
+          </select></div>
+        </div>
+        <div class="search-footer">
+          <label class="directory-unknown-choice"><input id="include-undocumented" type="checkbox"><span data-i18n="Include resources without documented help in this language">Include resources without documented help in this language</span></label>
+          <button id="find-resources" type="submit" class="button-primary" data-i18n="Find resources">Find resources</button>
+        </div>
+      </section>
     </form>
-    <p id="selection-summary" role="status" data-i18n-initial="Choose your preferences above.">Choose your preferences above.</p>
-    <form id="journey-form">
-      <fieldset>
-        <legend data-i18n="Plan your journey">Plan your journey</legend>
-        <label for="journey-origin" data-i18n="Starting point">Starting point</label>
-        <input id="journey-origin" type="text" dir="auto" maxlength="160" autocomplete="off"
-               aria-describedby="journey-help journey-privacy">
-        <p id="journey-help" data-i18n="Enter an address, neighborhood or station. Check it in Google Maps before travelling.">Enter an address, neighborhood or station. Check it in Google Maps before travelling.</p>
-        <button type="submit" data-i18n="Update directions">Update directions</button>
-        <button id="journey-clear" type="button" data-i18n="Clear starting point">Clear starting point</button>
-        <p id="journey-status" role="status"></p>
-        <p id="journey-privacy" data-i18n="Your starting point is not saved by this app. It is included in the Google Maps links you open.">Your starting point is not saved by this app. It is included in the Google Maps links you open.</p>
-      </fieldset>
-    </form>
-    <section class="resource-map-section" aria-labelledby="map-heading">
+    <div class="resource-workspace">
+      <aside class="map-column" aria-labelledby="map-heading">
+    <section class="resource-map-section ui-panel" aria-labelledby="map-heading">
       <h2 id="map-heading" data-i18n="Resource locations">Resource locations</h2>
       <p id="map-summary" role="status">Loading public service locations…</p>
       <div id="resource-map" tabindex="0" dir="ltr" aria-label="Map of matching public resource locations"
@@ -148,9 +181,51 @@
         <li><span class="resource-map-symbol resource-map-marker-undocumented" aria-hidden="true">–</span><span data-i18n="Language support not documented">Language support not documented</span></li>
       </ul>
       <p data-i18n="Pins mark approximate public contact addresses. Check the resource details before visiting.">Pins mark approximate public contact addresses. Check the resource details before visiting.</p>
-      <p data-i18n="Directions open in Google Maps. Its language follows your Google Maps settings.">Directions open in Google Maps. Its language follows your Google Maps settings.</p>
+      <p data-i18n="Choose a resource to view directions. Check your route and arrival location before travelling.">Choose a resource to view directions. Check your route and arrival location before travelling.</p>
     </section>
-    <section id="results" aria-label="Resources" data-i18n-aria-label="Resources"></section>
+        <details class="journey-panel ui-panel">
+          <summary data-i18n="Plan your journey">Plan your journey</summary>
+    <form id="journey-form">
+      <fieldset>
+        <legend data-i18n="Plan your journey">Plan your journey</legend>
+        <label for="journey-origin" data-i18n="Starting point">Starting point</label>
+        <input id="journey-origin" type="text" dir="auto" maxlength="160" autocomplete="off"
+               aria-describedby="journey-help journey-privacy">
+        <p id="journey-help" data-i18n="Enter an address, neighborhood or station. Check it in Google Maps before travelling.">Enter an address, neighborhood or station. Check it in Google Maps before travelling.</p>
+        <button type="submit" data-i18n="Update directions">Update directions</button>
+        <button id="journey-clear" type="button" data-i18n="Clear starting point">Clear starting point</button>
+        <p id="journey-status" role="status"></p>
+        <p id="journey-privacy" data-i18n="Your starting point stays in this tab until you open directions. Opening directions shares it with Google Maps.">Your starting point stays in this tab until you open directions. Opening directions shares it with Google Maps.</p>
+      </fieldset>
+    </form>
+        </details>
+      </aside>
+      <section class="result-column" id="resource-list" aria-labelledby="results-heading" tabindex="-1">
+        <div class="results-heading"><h2 id="results-heading" data-i18n="Resources">Resources</h2><p id="selection-summary" role="status" data-i18n-initial="Choose your preferences above.">Choose your preferences above.</p></div>
+        <section id="results" aria-label="Resources" data-i18n-aria-label="Resources"></section>
+      </section>
+    </div>
   </main>
+  <footer class="site-footer">
+    <span class="footer-brand" dir="ltr" lang="en" translate="no">Lingua Link</span>
+    <span data-i18n="Explore language support at services in Santa Clara County.">Explore language support at services in Santa Clara County.</span>
+  </footer>
+  <dialog id="resource-directions" class="directions-dialog" aria-labelledby="directions-heading" aria-describedby="directions-privacy">
+    <div class="directions-dialog-heading"><h2 id="directions-heading" data-i18n="Get directions">Get directions</h2><button id="directions-close" type="button" class="button-secondary" data-i18n="Close directions">Close directions</button></div>
+    <div id="directions-resource-name"></div>
+    <p id="directions-destination" class="resource-contact-value" dir="ltr" lang="en" translate="no"></p>
+    <form id="directions-form">
+      <div class="directions-fields">
+        <div class="form-field"><label for="directions-origin" data-i18n="Starting point">Starting point</label><input id="directions-origin" type="text" dir="auto" maxlength="160" autocomplete="off" aria-describedby="directions-hint directions-privacy"></div>
+        <div class="form-field"><label for="directions-mode" data-i18n="Travel mode">Travel mode</label><select id="directions-mode"><option value="transit" data-i18n="Public transit">Public transit</option><option value="walking" data-i18n="Walking">Walking</option><option value="driving" data-i18n="Driving">Driving</option><option value="bicycling" data-i18n="Cycling">Cycling</option></select></div>
+        <button type="submit" class="button-primary" data-i18n="Update directions">Update directions</button>
+      </div>
+      <p id="directions-hint" class="field-help" data-i18n="Enter a starting point to view directions here.">Enter a starting point to view directions here.</p>
+      <p id="directions-error" role="status"></p>
+    </form>
+    <p id="directions-privacy" class="privacy-note" data-i18n="Your starting point stays in this tab until you open directions. Opening directions shares it with Google Maps.">Your starting point stays in this tab until you open directions. Opening directions shares it with Google Maps.</p>
+    <iframe id="directions-frame" title="Get directions" width="900" height="430" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen hidden></iframe>
+    <div class="directions-footer"><p data-i18n="Choose a resource to view directions. Check your route and arrival location before travelling.">Choose a resource to view directions. Check your route and arrival location before travelling.</p><a id="directions-external" class="button-link" href="https://www.google.com/maps/" target="_blank" rel="noopener noreferrer" data-i18n="Open Google Maps">Open Google Maps</a></div>
+  </dialog>
 </body>
 </html>
