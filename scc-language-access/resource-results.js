@@ -14,10 +14,12 @@
 
   let languageNames = {};
   let sourceIndex = new Map();
+  let revealers = new Map();
 
   const spokenModes = new Set([
     "staff_or_volunteers",
-    "listed_method_unspecified"
+    "listed_method_unspecified",
+    "interpreter_languages_listed"
   ]);
   const requestModes = new Set([
     "interpreter_on_request_unenumerated",
@@ -32,6 +34,8 @@
   const chineseWrittenCodes = new Set(["zh", "zh-Hans", "zh-Hant"]);
 
   const modeLabels = {
+    interpreter_languages_listed: "Interpreter languages listed",
+    not_documented: "Language support not documented",
     staff_or_volunteers: "Staff or volunteer languages",
     listed_method_unspecified: "Service languages listed; arrangement unspecified",
     interpreter_on_request_unenumerated: "Interpreter on request; confirm your language",
@@ -89,8 +93,12 @@
     return null;
   }
 
-  function canShow(service, language) {
-    return classify(service, language) !== null;
+  function resultKind(service, language, includeUndocumented = false) {
+    return classify(service, language) || (includeUndocumented ? "undocumented" : null);
+  }
+
+  function canShow(service, language, includeUndocumented = false) {
+    return resultKind(service, language, includeUndocumented) !== null;
   }
 
   function relevantSupport(service, language) {
@@ -143,6 +151,7 @@
     card.dataset.serviceId = service.id;
     card.append(element("h3", service.name));
     if (service.summary) card.append(element("p", service.summary));
+    if (service.availability_note) card.append(element("p", service.availability_note));
     if (service.service_area) {
       card.append(paragraph("Service area", service.service_area));
     }
@@ -176,6 +185,7 @@
       access.append(steps);
     }
     if (service.hours_text) access.append(paragraph("Hours", service.hours_text));
+    if (Array.isArray(service.distribution_events)) appendDistributionDates(access, service.distribution_events);
     if (service.city) access.append(paragraph("Contact location", service.city));
     if (service.address) access.append(paragraph("Published address", service.address));
     if (service.address_role) access.append(element("p", service.address_role));
@@ -212,6 +222,9 @@
       if (actions.childNodes.length) actions.append(document.createTextNode(" · "));
       actions.append(official);
     }
+    if (service.phone_role === "food_connection_referral") {
+      card.append(element("p", "Call Second Harvest Food Connection about this listing; this is not the site's direct phone number."));
+    }
     if (actions.childNodes.length) card.append(actions);
     if (service.source_checked_on) {
       card.append(element("p", t("Public source checked: {date}", { date: window.AppI18n ? window.AppI18n.date(service.source_checked_on) : service.source_checked_on })));
@@ -219,20 +232,57 @@
     return card;
   }
 
-  function render(items, language) {
+  function appendDistributionDates(container, events) {
+    const locale = window.AppI18n ? AppI18n.getLocale() : "en";
+    // The source's date and HH:mm fields represent local California wall time.
+    // Format that wall time without shifting it into the visitor's timezone.
+    const parts = new Intl.DateTimeFormat("en-US", {
+      timeZone: "America/Los_Angeles", year: "numeric", month: "2-digit", day: "2-digit",
+      hour: "2-digit", minute: "2-digit", hourCycle: "h23"
+    }).formatToParts(new Date());
+    const current = Object.fromEntries(parts.map(p => [p.type, p.value]));
+    const now = current.year + "-" + current.month + "-" + current.day + "T" + current.hour + ":" + current.minute;
+    const valid = events.filter(e => e && /^\d{4}-\d{2}-\d{2}$/.test(e.date) &&
+      /^\d{2}:\d{2}$/.test(e.start) && /^\d{2}:\d{2}$/.test(e.end) &&
+      e.date + "T" + e.end >= now).slice(0, 3);
+    container.append(element("h4", "Upcoming distributions"));
+    if (!valid.length) {
+      container.append(element("p", "No upcoming dates remain in this snapshot. Check the official listing."));
+      return;
+    }
+    const list = element("ul");
+    const dateFormat = new Intl.DateTimeFormat(locale, { timeZone: "UTC", weekday: "short", year: "numeric", month: "short", day: "numeric" });
+    const timeFormat = new Intl.DateTimeFormat(locale, { timeZone: "UTC", hour: "numeric", minute: "2-digit" });
+    for (const e of valid) {
+      const [year, month, day] = e.date.split("-").map(Number);
+      const clock = text => { const [hour, minute] = text.split(":").map(Number); return timeFormat.format(new Date(Date.UTC(2000, 0, 1, hour, minute))); };
+      const text = dateFormat.format(new Date(Date.UTC(year, month - 1, day, 12))) + " · " + clock(e.start) + "–" + clock(e.end);
+      list.append(element("li", text));
+    }
+    container.append(list);
+  }
+
+  function revealResource(id) {
+    const reveal = revealers.get(id);
+    return reveal ? reveal() : null;
+  }
+
+  function render(items, language, includeUndocumented = false) {
     const results = document.getElementById("results");
     if (!results) throw new Error('Missing the results section in index.html.');
     results.replaceChildren();
+    revealers = new Map();
 
-    const groups = { all: [], listed: [], request: [], information: [] };
+    const groups = { all: [], listed: [], request: [], information: [], undocumented: [] };
     for (const service of items) {
-      const kind = classify(service, language);
+      const kind = resultKind(service, language, includeUndocumented);
       if (kind) groups[kind].push(service);
     }
 
     const name = languageName(language);
     const chinese = chineseChoices.has(language);
     const descriptions = {
+      undocumented: ["Language support not documented", "Help in your selected language has not been documented for these resources."],
       all: ["All resources", "Choose a language to see how language support is documented."],
       listed: [
         "Services listing {language} support",
@@ -249,7 +299,7 @@
           : "These are written information, forms, books or media. They do not establish spoken help in this language."
       ]
     };
-    const order = language === "all" ? ["all"] : ["listed", "request", "information"];
+    const order = language === "all" ? ["all"] : ["listed", "request", "information", "undocumented"];
     for (const key of order) {
       const services = groups[key];
       if (!services.length) continue;
@@ -260,18 +310,51 @@
       const heading = element("h2", t(descriptions[key][0], { language: name }) + " (" + number(services.length) + ")");
       heading.id = headingId;
       section.append(heading, element("p", descriptions[key][1]));
-      for (const service of services) section.append(createCard(service, language));
+      const cards = element("div");
+      cards.id = "resource-cards-" + key;
+      const progress = element("p");
+      progress.setAttribute("role", "status");
+      const more = element("button", "Show more resources");
+      more.type = "button";
+      more.setAttribute("aria-controls", cards.id);
+      let next = 0;
+      const rendered = new Map();
+      function updateProgress() {
+        progress.textContent = t("Showing {shown} of {total} in this group.", { shown: number(rendered.size), total: number(services.length) });
+        more.hidden = rendered.size === services.length;
+        progress.hidden = services.length <= 50;
+      }
+      function appendCard(service) {
+        if (!rendered.has(service.id)) {
+          const card = createCard(service, language);
+          cards.append(card);
+          rendered.set(service.id, card);
+          if (window.ResourceMap && ResourceMap.attachCardActions) ResourceMap.attachCardActions(service);
+          updateProgress();
+        }
+        return rendered.get(service.id);
+      }
+      function showPage() {
+        const stop = Math.min(next + 50, services.length);
+        while (next < stop) appendCard(services[next++]);
+        updateProgress();
+      }
+      for (const service of services) revealers.set(service.id, () => appendCard(service));
+      more.addEventListener("click", showPage);
+      showPage();
+      section.append(cards, progress, more);
       results.append(section);
     }
 
     const counts = {
       listed: groups.listed.length,
       request: groups.request.length,
-      information: groups.information.length
+      information: groups.information.length,
+      undocumented: groups.undocumented.length
     };
     const total = language === "all"
       ? groups.all.length
-      : counts.listed + counts.request + counts.information;
+      : counts.listed + counts.request + counts.information + counts.undocumented;
     let summary;
     if (!total) {
       summary = t("No documented resources match these filters in this collection. Clear the search or try different filters.");
@@ -283,10 +366,11 @@
         language: name, listed: number(counts.listed), request: number(counts.request),
         information: number(counts.information)
       });
+      if (counts.undocumented) summary += " " + t("{count} additional resources have no documented help in this language.", { count: number(counts.undocumented) });
     }
     return { total, ...counts, summary };
   }
 
-  window.ResourceResults = Object.freeze({ setData, classify, canShow, render });
+  window.ResourceResults = Object.freeze({ setData, classify, resultKind, canShow, render, revealResource });
 })();
 

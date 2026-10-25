@@ -16,15 +16,18 @@
     all: "Choose a language to see its support type",
     listed: "Selected language listed; check the service details",
     request: "Ask about assistance in your selected language",
-    information: "Information or materials; spoken help not established"
+    information: "Information or materials; spoken help not established",
+    undocumented: "Language support not documented"
   };
-  const symbols = { all: "•", listed: "✓", request: "?", information: "i" };
+  const symbols = { all: "•", listed: "✓", request: "?", information: "i", undocumented: "–" };
   const defaultCenter = [37.31, -121.95];
   let map;
   let markerLayer;
   let initialization;
   let latestItems = [];
   let latestLanguage = "all";
+  let latestIncludeUndocumented = false;
+  let markersById = new Map();
   let locations = new Map();
   let tileProblem = false;
   let summaryText = "";
@@ -97,7 +100,8 @@
   }
 
   function revealCard(id) {
-    const card = findCard(id);
+    let card = findCard(id);
+    if (!card && window.ResourceResults.revealResource) card = ResourceResults.revealResource(id);
     if (!card) return;
     for (const other of document.querySelectorAll("#results .resource-card")) {
       other.classList.remove("resource-map-active");
@@ -135,7 +139,7 @@
 
   function addCardActions(service, location, marker) {
     const card = findCard(service.id);
-    if (!card) return;
+    if (!card || card.querySelector(".resource-map-actions")) return;
     const actions = element("div", undefined, "resource-map-actions");
     const show = element("button", "Show on map", "resource-map-button");
     show.type = "button";
@@ -148,6 +152,12 @@
     });
     actions.append(show, directions(location), directions(location, true));
     card.append(actions);
+  }
+
+  function attachCardActions(service) {
+    const marker = markersById.get(service.id);
+    const location = locations.get(service.id);
+    if (marker && location) addCardActions(service, location, marker);
   }
 
 
@@ -180,6 +190,7 @@
     localizeMapControls();
     directionLinks.clear();
     markerLayer.clearLayers();
+    markersById = new Map();
     for (const actions of document.querySelectorAll("#results .resource-map-actions")) actions.remove();
     const points = [];
     const seen = new Set();
@@ -187,7 +198,7 @@
     for (const service of latestItems) {
       if (seen.has(service.id)) continue;
       seen.add(service.id);
-      const kind = window.ResourceResults.classify(service, latestLanguage);
+      const kind = window.ResourceResults.resultKind(service, latestLanguage, latestIncludeUndocumented);
       if (!kind) continue;
       total++;
       const location = locations.get(service.id);
@@ -203,6 +214,7 @@
         title: t(service.name) + ". " + t(labels[kind]),
         alt: t(service.name)
       }).bindPopup(popup(service, location, kind), { maxWidth: 300 }).addTo(markerLayer);
+      markersById.set(service.id, marker);
       points.push(point);
       addCardActions(service, location, marker);
     }
@@ -229,7 +241,7 @@
     }
     if (!window.L) throw new Error("Leaflet did not load; check the vendor/leaflet folder and script order.");
     if (!window.ResourceResults) throw new Error("resource-results.js must load before resource-map.js.");
-    const response = await fetch("data/locations.json");
+    const response = await fetch("data/locations.json?v=20261023-1", { cache: "no-cache" });
     if (!response.ok) throw new Error("Could not open data/locations.json (" + response.status + ").");
     const data = await response.json();
     if (!Array.isArray(data.locations)) throw new Error("locations.json needs a locations array.");
@@ -263,11 +275,12 @@
     return initialization;
   }
 
-  function update(items, language) {
+  function update(items, language, includeUndocumented = false) {
     latestItems = Array.isArray(items) ? items.slice() : [];
     latestLanguage = language || "all";
+    latestIncludeUndocumented = Boolean(includeUndocumented);
     render();
   }
 
-  window.ResourceMap = Object.freeze({ init, update, setOrigin });
+  window.ResourceMap = Object.freeze({ init, update, setOrigin, attachCardActions });
 })();

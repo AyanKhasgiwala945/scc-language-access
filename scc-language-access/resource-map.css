@@ -87,3 +87,7 @@ button.resource-map-button {
 @media (max-width: 480px) {
   #resource-map { height: 320px; }
 }
+.resource-map-marker-undocumented { background: #59636f; color: #fff; }
+.resource-map-symbol.resource-map-marker-undocumented { background: #59636f; color: #fff; }
+.directory-unknown-choice { display: flex; gap: .6rem; align-items: flex-start; margin-block: 1rem; }
+.directory-unknown-choice input { width: auto; flex: 0 0 auto; }

@@ -1,0 +1,16 @@
+/* Language flow only: keep the existing visual design. */
+.language-grid { direction: ltr; }
+.language-choice > span { min-inline-size: 0; overflow-wrap: anywhere; }
+[data-native-name], [data-language-name] { display: block; unicode-bidi: isolate; }
+.resource-contact-value { direction: ltr; unicode-bidi: isolate; display: inline-block; }
+html[dir="rtl"] main { text-align: start; }
+html[dir="rtl"] .resource-card ul,
+html[dir="rtl"] .resource-card ol { padding-inline-start: 1.5rem; padding-inline-end: 0; }
+/* Leaflet positions its tiles and controls physically; do not reverse the map. */
+#resource-map { direction: ltr; }
+.resource-map-popup { text-align: start; }
+.leaflet-control-attribution { direction: ltr; }
+#resource-query, #journey-origin { box-sizing: border-box; inline-size: 100%; max-inline-size: 100%; font: inherit; }
+#journey-status bdi { unicode-bidi: isolate; }
+
+#resource-query { padding: 12px; margin-block: 6px; }

@@ -1,30 +1,36 @@
-# Translation status — October 18, 2026
+# Translation status — October 23, 2026
 
-All 14 target interfaces now have page text available: English and 13 AI-assisted draft translation packs. All tiles have standardized secondary language names and fixed native names. No fluent-speaker review is claimed.
+All 14 interfaces have page controls, fixed native tile names and translated secondary language names. The 13 non-English dictionaries are AI-assisted drafts; no fluent-speaker review is claimed. Persian includes right-to-left behavior and isolated contact text.
 
-| Interface | Page and matching-resource text | Resource cards / map locations | Review |
-| --- | --- | ---: | --- |
-| English | Base text | 25 / 10 | Public-source review; not provider-confirmed |
-| Chinese, Simplified | AI-assisted draft | 18 / 6 | Fluent-speaker review pending |
-| Chinese, Traditional | Draft derived from Simplified Chinese, with terminology adjustments | 18 / 6 | Fluent-speaker review pending |
-| Filipino | AI-assisted draft | 13 / 6 | Fluent-speaker review pending |
-| French | AI-assisted draft | 9 / 5 | Fluent-speaker review pending |
-| German | AI-assisted draft | 9 / 5 | Fluent-speaker review pending |
-| Hindi | AI-assisted draft | 11 / 5 | Fluent-speaker review pending |
-| Italian | AI-assisted draft | 9 / 5 | Fluent-speaker review pending |
-| Japanese | AI-assisted draft | 10 / 5 | Fluent-speaker review pending |
-| Korean | AI-assisted draft | 12 / 6 | Fluent-speaker review pending |
-| Persian | AI-assisted draft and RTL support | 12 / 5 | Fluent-speaker and rendered-layout checks pending |
-| Russian | AI-assisted draft | 11 / 5 | Fluent-speaker review pending |
-| Spanish | AI-assisted draft | 23 / 10 | Fluent-speaker review pending |
-| Vietnamese | AI-assisted draft | 17 / 7 | Fluent-speaker review pending |
+The expansion supplies translated descriptions, eligibility, access instructions, support explanations, hours, availability notices and location labels for all **178 new entries and five refreshed entries** in every non-English pack. Official names and physical addresses remain identifiable. The new pagination, undocumented-evidence controls and food-date labels are translated.
 
-Counts assume All services / All locations. Chinese counts use Any listed Chinese variety. The separate spoken-language choice can change those counts. All languages shows the full 30-resource collection and 12 mapped public contact locations.
+Some older records from the 43-resource baseline have translations only in languages that matched them at that time. Other selections, particularly the optional undocumented-language view, can expose English fallback on those older cards. All-pairs translation of those older details remains unfinished. Do not describe the whole directory as fully translated or human reviewed.
 
-Coverage includes interface/accessible labels, returned resource explanations and eligibility, language-support caveats, hours/access instructions, source titles, map notes and empty/error states. Official names and postal addresses remain identifiable. When a translation file cannot load, its native-language notice explains the English fallback.
+## Default result counts
 
-Persian uses right-to-left page/popups, a stable language-tile order, left-to-right map geometry and isolated addresses/phone numbers. Automated checks cover direction changes and isolation; inspect the actual rendered layout in the student's browser.
+These assume empty search, All services, All locations, default support type, the undocumented option unchecked and any listed Chinese variety. They describe language evidence, not translation completeness or confirmed current availability.
 
-Automation covers all 196 ordered language transitions, fixed native names, retained filters and each selected language's returned resource fields. It does not prove idiomatic wording, confirm an interpreter at a location, verify an entrance or complete the planned in-app transit feature.
+| Interface | Listings | Mapped entries | Review |
+| --- | ---: | ---: | --- |
+| English | 211 | 187 | Base text |
+| Chinese, Simplified | 56 | 36 | Draft; fluent-speaker review pending |
+| Chinese, Traditional | 56 | 36 | Draft; fluent-speaker review pending |
+| Filipino | 33 | 21 | Draft; fluent-speaker review pending |
+| French | 23 | 14 | Draft; fluent-speaker review pending |
+| German | 22 | 13 | Draft; fluent-speaker review pending |
+| Hindi | 25 | 14 | Draft; fluent-speaker review pending |
+| Italian | 22 | 13 | Draft; fluent-speaker review pending |
+| Japanese | 26 | 16 | Draft; fluent-speaker review pending |
+| Korean | 28 | 16 | Draft; fluent-speaker review pending |
+| Persian | 29 | 17 | Draft; fluent-speaker review pending |
+| Russian | 25 | 13 | Draft; fluent-speaker review pending |
+| Spanish | 165 | 142 | Draft; fluent-speaker review pending |
+| Vietnamese | 72 | 53 | Draft; fluent-speaker review pending |
 
-The starting-point form, its instructions, status and validation text are also translated in all 13 packs. User-entered places are preserved as typed, with automatic bidirectional isolation. Directions continue to open in Google Maps.
+All languages shows **221 listings / 194 mapped entries**. The first page contains up to 50 cards per evidence group; mapped counts include later-page entries. Choosing a specific spoken Chinese variety or a stricter support filter changes the counts.
+
+## Validation limits
+
+Automated checks cover all 14 interfaces, all 196 ordered interface transitions using a compatibility fixture, fixed native names, native search aliases, selected-language evidence filtering, Persian DOM direction changes and correct forwarding of native starting points. They do not establish idiomatic translations, rendered layout quality, third-party place recognition or provider language availability.
+
+A rendered browser was unavailable during packaging. Check the actual app in the student's browser and obtain fluent-speaker review where possible. Starting-point text is preserved as typed; Google Maps opens externally and follows its own language settings. The resource search uses curated multilingual concepts and indexed text; it is not an unrestricted semantic translator.

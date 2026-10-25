@@ -28,6 +28,9 @@ form.addEventListener("submit", async function (event) {
   supportSelect.disabled = chosenLanguage === "all";
   if (supportSelect.disabled) supportSelect.value = "all";
   const chosenSupportType = supportSelect.value;
+  const undocumentedInput = document.getElementById("include-undocumented");
+  if (undocumentedInput) undocumentedInput.disabled = chosenLanguage === "all";
+  const includeUndocumented = chosenLanguage !== "all" && Boolean(undocumentedInput && undocumentedInput.checked);
   const chosenNameQuery = nameInput.value;
   clearNameButton.disabled = chosenNameQuery.length === 0;
 
@@ -42,16 +45,16 @@ form.addEventListener("submit", async function (event) {
   }
   populateFilters(serviceData);
   const matches = services.filter(function (service) {
-    const languageMatches = ResourceResults.canShow(service, chosenLanguage);
+    const languageMatches = ResourceResults.canShow(service, chosenLanguage, includeUndocumented);
     const categoryMatches = chosenCategory === "all" || service.category === chosenCategory;
     const cityMatches = chosenCity === "all" || service.city === chosenCity;
     const supportMatches = matchesSupportType(service, chosenLanguage, chosenSupportType);
     const nameMatches = matchesResourceName(service, chosenNameQuery);
     return languageMatches && categoryMatches && cityMatches && supportMatches && nameMatches;
   });
-  const result = ResourceResults.render(matches, chosenLanguage);
+  const result = ResourceResults.render(matches, chosenLanguage, includeUndocumented);
   summary.textContent = result.summary;
-  if (window.ResourceMap) ResourceMap.update(matches, chosenLanguage);
+  if (window.ResourceMap) ResourceMap.update(matches, chosenLanguage, includeUndocumented);
   else {
     const text = "Map unavailable. Resource results still work. Please check the map files.";
     document.getElementById("map-summary").textContent = window.AppI18n ? AppI18n.t(text) : text;
@@ -61,7 +64,8 @@ form.addEventListener("submit", async function (event) {
 form.addEventListener("change", function (event) {
   if (event.target.name === "service-language" ||
       event.target.id === "category" || event.target.id === "city" ||
-      event.target.id === "spoken-chinese" || event.target.id === "support-type") {
+      event.target.id === "spoken-chinese" || event.target.id === "support-type" ||
+      event.target.id === "include-undocumented") {
     form.requestSubmit();
   }
 });
@@ -124,7 +128,7 @@ function populateFilters(data) {
 
 async function loadServices() {
   try {
-    const response = await fetch("data/services.json");
+    const response = await fetch("data/services.json?v=20261023-1", { cache: "no-cache" });
     if (!response.ok) throw new Error("Could not open services.json (" + response.status + ").");
     const data = await response.json();
     if (!Array.isArray(data.services) || !data.categories) throw new Error("Invalid service data.");

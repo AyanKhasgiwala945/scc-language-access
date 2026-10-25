@@ -14,3 +14,7 @@ Student work to record next:
 - Translation review obtained, by language:
 
 For later sessions record any code examples, debugging, translation drafts, libraries and map sources used. Keep real Git history of development increments. The final CAC disclosure should accurately describe AI's supporting role and the student's substantial technical contribution and understanding.
+
+## October 23, 2026 — directory expansion
+
+AI assistance used for public-source research and normalization, deduplication, address matching, expanding the directory to 221 listings, translation drafts for new/refreshed records, preserving multilingual search aliases, evidence filtering, pagination, map/card integration, automated harness checks and installation documentation. No provider contact or student browser tests are claimed. Fluent-speaker and rendered-browser checks remain pending. Earlier dated entries describe the project at those times.

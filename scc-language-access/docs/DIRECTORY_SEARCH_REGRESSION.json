@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "check_groups": 23,
+  "method": "Node integration with parsed HTML and a DOM/Leaflet harness; no rendered browser or fluent-speaker review",
+  "fixture": "Original 30-resource multilingual-search baseline, using the new search, results and map modules",
+  "current_directory_count": 221,
+  "tested": [
+    "All 14 interface languages and all 196 ordered interface-language transitions",
+    "Fixed native tile names, standardized secondary language names and Persian direction changes",
+    "Documented support, request and written-information groups; Chinese script and spoken-language distinctions",
+    "65 native day-labor aliases, 126 localized category cases and 196 interface/query-language combinations",
+    "Preserved Mountain View native aliases including 山景城 and माउंटेन व्यू",
+    "Search debounce, IME composition, clear behavior, delayed language requests and failed-pack fallback",
+    "Filter intersection, synchronized cards/pins, map actions and native starting-point directions",
+    "Data-loading failures, missing map scripts and stale search-text fallbacks"
+  ],
+  "note": "Historical fixture resource counts are compatibility expectations, not the current directory's totals. The native-city alias regression was corrected before this suite passed."
+}

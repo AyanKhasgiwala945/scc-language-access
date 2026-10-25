@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "method": "Static validation and temporary local HTTP server; not a rendered browser",
+  "listings": 221,
+  "mapped_entries": 194,
+  "source_records": 105,
+  "json_files_parsed": 19,
+  "javascript_syntax_checks": 7,
+  "local_http_assets_checked": 30,
+  "distribution_dates_and_times_validated": true,
+  "source_references_and_approximate_coordinate_bounds_validated": true,
+  "full_app_folder_in_archive": "scc-language-access/",
+  "excluded": [
+    "research snapshots",
+    "public browser map configuration",
+    "task-private helpers",
+    "Git metadata"
+  ]
+}

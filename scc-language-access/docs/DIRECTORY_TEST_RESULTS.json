@@ -1,0 +1,147 @@
+{
+  "passed": true,
+  "method": "DOM/Leaflet integration harness plus data validation; no installed real browser was available",
+  "checks": [
+    "221 unique resource listings, 105 source records and 194 valid map entries load; all source references resolve and no provider contact is falsely claimed",
+    "Initial card rendering is bounded at 50; every page can be loaded without duplicates; map details reveal an initially hidden card and attach working directions",
+    "All 14 interfaces retain native language tiles, correct RTL state, translated expansion controls and expected language-specific result/map counts",
+    "Named interpretation is distinguished from unenumerated requests; Hindi and Mandarin family-center evidence matches; generic Chinese and automatic translation do not imply fluent support",
+    "Optional undocumented-language results are separate grey pins; checking the option reveals all eligible locations, while the listed-language filter still excludes unknown evidence",
+    "Existing Spanish job/transit/Medicare/meal queries still find their intended programs; doctor search includes the three new clinics; city/category intersections, empty search and clear remain synchronized with the map",
+    "Every new or refreshed resource has translations for its descriptions, eligibility, access instructions, support evidence, hours, availability and location labels in all 13 non-English packs",
+    "Food Connection calls are labelled as referral assistance; school capacity/registration notices are visible; extensions are retained; expired distribution dates are suppressed",
+    "Directions retain native starting points and the corrected published school address; data failure and missing-map fallbacks preserve clear status and usable resource results"
+  ],
+  "expectedCounts": {
+    "all": {
+      "total": 221,
+      "mapped": 194,
+      "groups": {
+        "all": 221
+      }
+    },
+    "en": {
+      "total": 211,
+      "mapped": 187,
+      "groups": {
+        "listed": 173,
+        "request": 19,
+        "information": 19
+      }
+    },
+    "zh-Hans": {
+      "total": 56,
+      "mapped": 36,
+      "groups": {
+        "listed": 33,
+        "request": 18,
+        "information": 5
+      }
+    },
+    "zh-Hant": {
+      "total": 56,
+      "mapped": 36,
+      "groups": {
+        "listed": 33,
+        "request": 18,
+        "information": 5
+      }
+    },
+    "fil": {
+      "total": 33,
+      "mapped": 21,
+      "groups": {
+        "listed": 15,
+        "request": 18
+      }
+    },
+    "fr": {
+      "total": 23,
+      "mapped": 14,
+      "groups": {
+        "request": 21,
+        "information": 1,
+        "listed": 1
+      }
+    },
+    "de": {
+      "total": 22,
+      "mapped": 13,
+      "groups": {
+        "request": 21,
+        "information": 1
+      }
+    },
+    "hi": {
+      "total": 25,
+      "mapped": 14,
+      "groups": {
+        "listed": 3,
+        "request": 21,
+        "information": 1
+      }
+    },
+    "it": {
+      "total": 22,
+      "mapped": 13,
+      "groups": {
+        "request": 21,
+        "information": 1
+      }
+    },
+    "ja": {
+      "total": 26,
+      "mapped": 16,
+      "groups": {
+        "listed": 4,
+        "request": 21,
+        "information": 1
+      }
+    },
+    "ko": {
+      "total": 28,
+      "mapped": 16,
+      "groups": {
+        "listed": 4,
+        "request": 21,
+        "information": 3
+      }
+    },
+    "fa": {
+      "total": 29,
+      "mapped": 17,
+      "groups": {
+        "listed": 10,
+        "request": 18,
+        "information": 1
+      }
+    },
+    "ru": {
+      "total": 25,
+      "mapped": 13,
+      "groups": {
+        "request": 21,
+        "information": 3,
+        "listed": 1
+      }
+    },
+    "es": {
+      "total": 165,
+      "mapped": 142,
+      "groups": {
+        "listed": 138,
+        "request": 16,
+        "information": 11
+      }
+    },
+    "vi": {
+      "total": 72,
+      "mapped": 53,
+      "groups": {
+        "listed": 46,
+        "request": 18,
+        "information": 8
+      }
+    }
+  }
+}

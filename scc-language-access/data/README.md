@@ -1,32 +1,57 @@
-# Research data and matching
+# Resource data and language evidence
 
-services.json contains research drafts, not a comprehensive directory. Public sources were reviewed on October 15, 2026, Pacific time. No provider was contacted; all coordinates remain null until checked.
+The current directory has **221 unique resource IDs**, **105 source records**, and **194 mapped resource entries**. The October 23 expansion adds 178 entries to the prior 43-resource collection and refreshes five existing food entries. A program, service location and organization are different units; distribution dates are not counted as separate services.
 
-## Main fields
+## Files
 
-- id: stable identifier for the program record.
-- category: work, legal_advocacy, or benefits_health_access.
-- service_area: area served; it is separate from an office's city.
-- address_role: tells whether the address is a published service office or an administrative address.
-- language_support: one or more evidence-based language/support entries.
-- language_support[].languages: spoken-language identifiers when a list is documented; an empty list means not enumerated, not all languages.
-- language_support[].mode: how to interpret that evidence.
-- eligibility_note: restrictions the user needs to see before following a result.
-- access_steps: short summaries linked back to official information.
-- source_checked_on: when the webpage was checked; not a provider confirmation date.
-- remaining_checks: research to finish before publishing the record.
+- services.json: resource records, categories, public source records, evidence and directory statistics.
+- locations.json: approximate public contact coordinates keyed by service_id; there can be several resources at one address.
+- languages.json: interface choices, native names and spoken-language mappings.
+- locales/*.json: 13 draft translation dictionaries; English is the base text.
+- ../resource-search.js: curated concepts and a multilingual index for the current resource IDs. Adding a new service does not automatically add all its translations or search aliases.
 
-## Support modes
+## Resource fields
 
-| Mode | Result behavior |
+- id: stable record key; do not change it when correcting a record.
+- provider/name/category: organization or network, identifiable resource title and category key.
+- city: the contact location, not the full eligibility area. Phone / multiple locations and Online are access labels, not municipalities.
+- service_area/eligibility_note: geographic and other eligibility limits; an office address does not establish eligibility.
+- address/address_role: the published contact destination and its purpose. Directions use the published address; coordinates live separately in locations.json.
+- phone/phone_role: preserve extensions. food_connection_referral identifies Second Harvest Food Connection assistance, not a distribution site's direct number.
+- service_url: official details, including a deep link to the food finder where available.
+- language_support: source-linked evidence records with a mode, named language codes when documented, details and source_ids.
+- access_steps/hours_text/availability_note: visit instructions, source-reported timing and known enrollment notices.
+- source_ids/source_checked_on: public sources and their review dates, not provider confirmation.
+- provider_contacted/publication_status/remaining_checks: explicit research status.
+- distribution_events: a finite food schedule snapshot with date and California local start/end time. The display hides completed events and shows up to three upcoming dates.
+- directory_site_id/directory_program_ids: upstream food-finder identifiers retained after duplicate campaign consolidation.
+- previous_public_source_fields: provenance retained on five refreshed records; these are historical values, not current instructions.
+
+## Evidence modes
+
+| Mode | Treatment |
 | --- | --- |
-| staff_or_volunteers | Can match a listed language; show the method without promising availability at a particular time. |
-| listed_method_unspecified | Can show a documented language listing, with the help method marked unspecified. |
-| interpreter_on_request_unenumerated | Show separately as a possible interpreter pathway; do not claim every language is confirmed. |
-| written_information | Match users seeking written resources; keep separate from conversational assistance. |
+| staff_or_volunteers | Named staff or volunteer languages can match listed support. |
+| listed_method_unspecified | Named service languages can match; the method remains unspecified. |
+| interpreter_languages_listed | Named interpreter languages can match; do not relabel them as staff languages. |
+| interpreter_on_request_unenumerated | Separate request group; selected-language availability is unconfirmed. |
+| language_assistance_on_request_unenumerated | Separate request group; method and language need confirmation. |
+| multilingual_unenumerated | Separate request group; no universal language claim. |
+| organization_wide_staff_languages | Request group only for the named language; office availability remains unconfirmed. |
+| written_information | Written materials group, not spoken help. |
+| language_materials | Books/media group, not spoken help. |
+| not_documented | Excluded for a selected language unless the user opts into undocumented results. |
 
-A helpful order is documented language-specific assistance, followed by clearly marked interpreter-request pathways and written resources relevant to the user. Do not silently upgrade unknown support into a verified match.
+A general request pathway is never a guarantee that any particular language is available. The optional undocumented group also includes records documenting other languages without documenting the selected language. A stricter support filter still applies when this option is checked.
 
-languages.json registers interface preferences separately. Chinese script choices must not decide Mandarin versus Cantonese. Preserve a provider's Tagalog label even when the interface option is Filipino. Punjabi appears in one provider's source even though it is outside the requested interface list; keep that fact rather than deleting it.
+The Chinese interface scripts are separate from spoken Mandarin (cmn) and Cantonese (yue). Generic Chinese (zh) must not become a specific spoken variety. Filipino interface selection maps to the provider's Tagalog (tl) evidence. An automatically translated website is not evidence that staff speak the selected language.
 
-When adding a record, retain field-level source_ids, explicit unknowns and the correct program scope. Do not copy an organization's language claim onto unrelated services or branches.
+## Maintenance
+
+Check the official source, correct the existing stable ID where possible, retain field-level source references, and update the source date. Add locations only for a public service contact destination with an attributed coordinate source. Keep phone-only, confidential, administrative and unresolved destinations unmapped. The current map has 181 distinct normalized published address strings, which is not a field-verified building count.
+
+Food entries were filtered to Santa Clara County, active/current programs and intake open to new clients. Forty closed-intake programs were excluded. Merge duplicate campaigns by site and distribution type, then check against existing entries before adding. Refresh schedule and capacity snapshots before relying on them; the application does not poll an availability API.
+
+When changing display text, add matching translation keys to every non-English pack and update the native search index. English fallback can conceal a missing translation, so inspect the localized card. Update counts and rerun meaningful data/integration checks after changes. Official names and postal addresses may remain in their identifying form.
+
+See ../docs/SERVICE_DIRECTORY_2026-10-23.md for the source and validation report.

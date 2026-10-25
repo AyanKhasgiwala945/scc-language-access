@@ -121,7 +121,7 @@
     if (available.has(code)) {
       try {
         if (!cache.has(code)) {
-          const loading = fetch("data/locales/" + code + ".json?v=20261020-1", { cache: "no-cache" }).then(async response => {
+          const loading = fetch("data/locales/" + code + ".json?v=20261023-1", { cache: "no-cache" }).then(async response => {
             if (!response.ok) throw new Error("Translation file HTTP " + response.status);
             const data = await response.json();
             if (data.locale !== code || !data.texts || typeof data.texts !== "object") {
