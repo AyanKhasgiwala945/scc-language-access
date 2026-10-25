@@ -18,3 +18,11 @@ For later sessions record any code examples, debugging, translation drafts, libr
 ## October 23, 2026 — directory expansion
 
 AI assistance used for public-source research and normalization, deduplication, address matching, expanding the directory to 221 listings, translation drafts for new/refreshed records, preserving multilingual search aliases, evidence filtering, pagination, map/card integration, automated harness checks and installation documentation. No provider contact or student browser tests are claimed. Fluent-speaker and rendered-browser checks remain pending. Earlier dated entries describe the project at those times.
+
+## October 24, 2026 — translation completion
+
+AI assistance used to audit every resource/interface combination, draft missing translations, localize additional language names, preserve native search aliases, add coverage checks and prepare the update. The user reported that the three resource/map-count checks for the previous 221-listing package passed. No browser checks of this new package, fluent-speaker review or provider contact are claimed.
+
+## October 24, 2026 — bilingual names
+
+AI assistance used to draft local-script labels and institutional descriptors, implement bilingual card/popup headings, preserve published names and addresses, extend search aliases, verify behavior and prepare this update. Labels are not verified as official translated names. Fluent-speaker, provider-name and rendered-browser checks remain pending. No student testing of this new package is claimed.

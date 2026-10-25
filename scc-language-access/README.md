@@ -4,6 +4,8 @@ A static web app for finding community resources, understanding documented langu
 
 The October 23 directory update contains **221 resource listings and 194 mapped entries**, across nine categories. These are programs and service locations, not 221 independent organizations. Coverage focuses on Santa Clara County and retains selected nearby programs from earlier versions. It is not an exhaustive directory.
 
+The latest update adds bilingual organization/site labels to cards and map popups, keeps the published names recognizable, and makes the new labels searchable. Start with **INSTALL_BILINGUAL_NAMES.md** when installing this ZIP. It includes all previous updates.
+
 ## Run locally on Windows
 
 In the VS Code terminal:
@@ -28,7 +30,9 @@ Directions open in Google Maps. The app does not calculate routes, guarantee thi
 
 ## Read next
 
-- INSTALL_SERVICE_DIRECTORY_UPDATE.md: installation and browser checks.
+- INSTALL_BILINGUAL_NAMES.md: current installation and browser checks.
+- INSTALL_TRANSLATION_COMPLETION.md: earlier translation-completion instructions.
+- INSTALL_SERVICE_DIRECTORY_UPDATE.md: earlier directory-expansion instructions.
 - data/README.md: data structure, evidence modes and updating records.
 - docs/SERVICE_DIRECTORY_2026-10-23.md: sources, counting method, limitations and validation.
 - docs/TRANSLATION_STATUS.md: current translation coverage and review needs.

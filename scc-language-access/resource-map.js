@@ -122,7 +122,7 @@
     address.dir = "ltr";
     address.lang = "en";
     node.append(
-      element("h3", service.name),
+      window.ResourceNames ? ResourceNames.heading("h3", service) : element("h3", service.name),
       element("p", labels[kind]),
       address,
       element("p", location.visit_note),
@@ -211,8 +211,8 @@
       });
       const marker = window.L.marker(point, {
         icon, keyboard: true, riseOnHover: true,
-        title: t(service.name) + ". " + t(labels[kind]),
-        alt: t(service.name)
+        title: (window.ResourceNames ? ResourceNames.accessibleTitle(service) : t(service.name)) + ". " + t(labels[kind]),
+        alt: window.ResourceNames ? ResourceNames.accessibleTitle(service) : t(service.name)
       }).bindPopup(popup(service, location, kind), { maxWidth: 300 }).addTo(markerLayer);
       markersById.set(service.id, marker);
       points.push(point);
@@ -241,7 +241,7 @@
     }
     if (!window.L) throw new Error("Leaflet did not load; check the vendor/leaflet folder and script order.");
     if (!window.ResourceResults) throw new Error("resource-results.js must load before resource-map.js.");
-    const response = await fetch("data/locations.json?v=20261023-1", { cache: "no-cache" });
+    const response = await fetch("data/locations.json?v=20261024-2", { cache: "no-cache" });
     if (!response.ok) throw new Error("Could not open data/locations.json (" + response.status + ").");
     const data = await response.json();
     if (!Array.isArray(data.locations)) throw new Error("locations.json needs a locations array.");

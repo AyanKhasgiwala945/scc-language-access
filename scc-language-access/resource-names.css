@@ -1,0 +1,14 @@
+.resource-name-local {
+  display: block;
+  overflow-wrap: anywhere;
+}
+
+.resource-name-original {
+  display: block;
+  margin-block-start: 0.25rem;
+  font-size: 0.78em;
+  font-weight: normal;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+  unicode-bidi: isolate;
+}

@@ -149,7 +149,7 @@
   function createCard(service, language) {
     const card = element("article", undefined, "resource-card");
     card.dataset.serviceId = service.id;
-    card.append(element("h3", service.name));
+    card.append(window.ResourceNames ? ResourceNames.heading("h3", service) : element("h3", service.name));
     if (service.summary) card.append(element("p", service.summary));
     if (service.availability_note) card.append(element("p", service.availability_note));
     if (service.service_area) {

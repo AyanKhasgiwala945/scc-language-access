@@ -1,3 +1,5 @@
+> For the latest translation update, use INSTALL_TRANSLATION_COMPLETION.md.
+
 # Install the 221-listing update
 
 This is a complete app folder. It includes earlier search, language, map, support-filter and transit changes, so it can replace either the 31-resource or 43-resource version. It does not publish the website or change the private GitHub repository automatically.
@@ -65,4 +67,4 @@ The LF-to-CRLF warnings previously seen on Windows are informational. The folder
 
 ## Known limits
 
-This is a checked directory snapshot, not a live booking or availability feed. Food schedules can change, and past distribution dates are hidden automatically. Call or use the linked official listing before traveling. Translations are drafts; some details on older cards still fall back to English. This update reaches hundreds of listings, but does not claim every service in the county.
+This is a checked directory snapshot, not a live booking or availability feed. Food schedules can change, and past distribution dates are hidden automatically. Call or use the linked official listing before traveling. Translations are drafts. Missing keys on older cards were completed in the October 24 translation update; wording still needs fluent-speaker review. This update reaches hundreds of listings, but does not claim every service in the county.

@@ -22,7 +22,8 @@
     ru: "Russian", es: "Spanish", vi: "Vietnamese",
     zh: "Chinese (spoken variety or written script not specified)",
     "zh-Hans": "Chinese (Simplified)", "zh-Hant": "Chinese (Traditional)",
-    ur: "Urdu", pa: "Punjabi"
+    ur: "Urdu", pa: "Punjabi", ar: "Arabic", tr: "Turkish", to: "Tongan",
+    pt: "Portuguese", my: "Burmese", prs: "Dari", ps: "Pashto"
   };
   const failureNotices = {
     "zh-Hans": "无法加载简体中文翻译。内容暂以英语显示。",
@@ -42,6 +43,7 @@
   let locale = "en";
   let requestedLocale = "en";
   let dictionary = {};
+  let organizationNames = {};
   let request = 0;
 
   function t(text, values = {}) {
@@ -104,6 +106,11 @@
     return t(englishNames[code] || code);
   }
 
+  function organizationName(value) {
+    const original = String(value || "");
+    return organizationNames[original] || original;
+  }
+
   function serviceLanguage(code, spokenChinese = "zh") {
     if (code === "zh-Hans" || code === "zh-Hant") {
       return ["zh", "cmn", "yue"].includes(spokenChinese) ? spokenChinese : "zh";
@@ -117,21 +124,24 @@
     if (!interfaceLocales.includes(code)) code = "en";
     let nextLocale = "en";
     let nextDictionary = {};
+    let nextOrganizationNames = {};
     let notice = failureNotices[code] || "";
     if (available.has(code)) {
       try {
         if (!cache.has(code)) {
-          const loading = fetch("data/locales/" + code + ".json?v=20261023-1", { cache: "no-cache" }).then(async response => {
+          const loading = fetch("data/locales/" + code + ".json?v=20261024-2", { cache: "no-cache" }).then(async response => {
             if (!response.ok) throw new Error("Translation file HTTP " + response.status);
             const data = await response.json();
             if (data.locale !== code || !data.texts || typeof data.texts !== "object") {
               throw new Error("Invalid translation pack for " + code);
             }
-            return data.texts;
+            return data;
           }).catch(error => { cache.delete(code); throw error; });
           cache.set(code, loading);
         }
-        nextDictionary = await cache.get(code);
+        const pack = await cache.get(code);
+        nextDictionary = pack.texts;
+        nextOrganizationNames = pack.organization_names || {};
         nextLocale = code;
         notice = "";
       } catch (error) {
@@ -143,6 +153,7 @@
     requestedLocale = code;
     locale = nextLocale;
     dictionary = nextDictionary;
+    organizationNames = nextOrganizationNames;
     apply();
     const status = document.getElementById("translation-status");
     if (status) {
@@ -155,6 +166,6 @@
   }
 
   window.AppI18n = Object.freeze({ t, number, date, apply, languageName, displayLanguageName,
-    serviceLanguage, setLanguage, interfaceLocales,
+    serviceLanguage, setLanguage, interfaceLocales, organizationName,
     getLocale: () => locale, getSelectedLocale: () => requestedLocale });
 })();

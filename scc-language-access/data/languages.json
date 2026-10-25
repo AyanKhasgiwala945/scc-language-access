@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "note": "Planning metadata, not completed translations. Interface locale and spoken service language are separate selections. Chinese script preference cannot determine Mandarin versus Cantonese. Filipino interface may offer a Tagalog service search while preserving the provider's original label.",
+  "note": "Fourteen interfaces implemented. Interface locale and spoken service language remain separate. Draft translations await fluent-speaker review; Chinese script does not determine Mandarin or Cantonese.",
   "locales": [
     {
       "code": "en",
@@ -10,7 +10,7 @@
       "suggested_service_languages": [
         "en"
       ],
-      "translation_status": "source_text_to_be_written",
+      "translation_status": "base_text",
       "human_review_status": "not_reviewed"
     },
     {
@@ -22,7 +22,7 @@
         "cmn",
         "yue"
       ],
-      "translation_status": "planned",
+      "translation_status": "draft_complete_key_coverage",
       "human_review_status": "not_reviewed"
     },
     {
@@ -34,7 +34,7 @@
         "cmn",
         "yue"
       ],
-      "translation_status": "planned",
+      "translation_status": "draft_complete_key_coverage",
       "human_review_status": "not_reviewed"
     },
     {
@@ -45,7 +45,7 @@
       "suggested_service_languages": [
         "tl"
       ],
-      "translation_status": "planned",
+      "translation_status": "draft_complete_key_coverage",
       "human_review_status": "not_reviewed"
     },
     {
@@ -56,7 +56,7 @@
       "suggested_service_languages": [
         "fr"
       ],
-      "translation_status": "planned",
+      "translation_status": "draft_complete_key_coverage",
       "human_review_status": "not_reviewed"
     },
     {
@@ -67,7 +67,7 @@
       "suggested_service_languages": [
         "de"
       ],
-      "translation_status": "planned",
+      "translation_status": "draft_complete_key_coverage",
       "human_review_status": "not_reviewed"
     },
     {
@@ -78,7 +78,7 @@
       "suggested_service_languages": [
         "hi"
       ],
-      "translation_status": "planned",
+      "translation_status": "draft_complete_key_coverage",
       "human_review_status": "not_reviewed"
     },
     {
@@ -89,7 +89,7 @@
       "suggested_service_languages": [
         "it"
       ],
-      "translation_status": "planned",
+      "translation_status": "draft_complete_key_coverage",
       "human_review_status": "not_reviewed"
     },
     {
@@ -100,7 +100,7 @@
       "suggested_service_languages": [
         "ja"
       ],
-      "translation_status": "planned",
+      "translation_status": "draft_complete_key_coverage",
       "human_review_status": "not_reviewed"
     },
     {
@@ -111,7 +111,7 @@
       "suggested_service_languages": [
         "ko"
       ],
-      "translation_status": "planned",
+      "translation_status": "draft_complete_key_coverage",
       "human_review_status": "not_reviewed"
     },
     {
@@ -122,7 +122,7 @@
       "suggested_service_languages": [
         "fa"
       ],
-      "translation_status": "planned",
+      "translation_status": "draft_complete_key_coverage",
       "human_review_status": "not_reviewed"
     },
     {
@@ -133,7 +133,7 @@
       "suggested_service_languages": [
         "ru"
       ],
-      "translation_status": "planned",
+      "translation_status": "draft_complete_key_coverage",
       "human_review_status": "not_reviewed"
     },
     {
@@ -144,7 +144,7 @@
       "suggested_service_languages": [
         "es"
       ],
-      "translation_status": "planned",
+      "translation_status": "draft_complete_key_coverage",
       "human_review_status": "not_reviewed"
     },
     {
@@ -155,7 +155,7 @@
       "suggested_service_languages": [
         "vi"
       ],
-      "translation_status": "planned",
+      "translation_status": "draft_complete_key_coverage",
       "human_review_status": "not_reviewed"
     }
   ],

@@ -1,3 +1,5 @@
+> Historical expansion report. The older-card translation gaps described here were completed in the October 24 update; see TRANSLATION_STATUS.md.
+
 # Resource directory expansion — October 23, 2026
 
 ## What changed

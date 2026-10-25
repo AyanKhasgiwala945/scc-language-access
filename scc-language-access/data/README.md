@@ -55,3 +55,7 @@ Food entries were filtered to Santa Clara County, active/current programs and in
 When changing display text, add matching translation keys to every non-English pack and update the native search index. English fallback can conceal a missing translation, so inspect the localized card. Update counts and rerun meaningful data/integration checks after changes. Official names and postal addresses may remain in their identifying form.
 
 See ../docs/SERVICE_DIRECTORY_2026-10-23.md for the source and validation report.
+
+## Bilingual display names
+
+Each non-English locale pack has an organization_names mapping keyed by the exact published name before the first “ — ” in a resource title. The display labels are drafts, and the published name is retained for recognition. Update this mapping when adding a new named resource. It never changes the stored address, eligibility, language evidence or directions destination. The coverage checker verifies all current names in every pack.

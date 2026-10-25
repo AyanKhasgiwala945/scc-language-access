@@ -1,36 +1,37 @@
-# Translation status — October 23, 2026
+# Translation status — October 24, 2026
 
-All 14 interfaces have page controls, fixed native tile names and translated secondary language names. The 13 non-English dictionaries are AI-assisted drafts; no fluent-speaker review is claimed. Persian includes right-to-left behavior and isolated contact text.
+The update fills **1,864 missing dictionary entries** across all 13 non-English packs. All currently required keys for resource titles, descriptions, eligibility, hours, access instructions, support caveats, service areas, source headings, public map notes and application controls have mappings in every pack. Both Chinese scripts are included.
 
-The expansion supplies translated descriptions, eligibility, access instructions, support explanations, hours, availability notices and location labels for all **178 new entries and five refreshed entries** in every non-English pack. Official names and physical addresses remain identifiable. The new pagination, undocumented-evidence controls and food-date labels are translated.
+Coverage is checked across every one of the **221 resource listings**, including the optional undocumented-language view. This resolves the older-card missing-key limitation recorded in the October 23 expansion report. Coverage does not certify idiomatic wording or establish provider language availability. All non-English packs remain drafts awaiting fluent-speaker review.
 
-Some older records from the 43-resource baseline have translations only in languages that matched them at that time. Other selections, particularly the optional undocumented-language view, can expose English fallback on those older cards. All-pairs translation of those older details remains unfinished. Do not describe the whole directory as fully translated or human reviewed.
+| Interface | Missing entries filled | Default resources / mapped entries |
+| --- | ---: | ---: |
+| Chinese, Simplified | 106 | 56 / 36 |
+| Chinese, Traditional | 106 | 56 / 36 |
+| Filipino | 147 | 33 / 21 |
+| French | 178 | 23 / 14 |
+| German | 179 | 22 / 13 |
+| Hindi | 159 | 25 / 14 |
+| Italian | 179 | 22 / 13 |
+| Japanese | 172 | 26 / 16 |
+| Korean | 152 | 28 / 16 |
+| Persian | 152 | 29 / 17 |
+| Russian | 161 | 25 / 13 |
+| Spanish | 61 | 165 / 142 |
+| Vietnamese | 112 | 72 / 53 |
 
-## Default result counts
+Default counts assume empty search, All services, All locations, default support type, the broader-directory option unchecked and any listed Chinese variety. English remains **211 / 187**; All languages remains **221 / 194**. A stricter evidence filter or a specific spoken Chinese variety changes counts. These are evidence counts, not translation-completeness counts.
 
-These assume empty search, All services, All locations, default support type, the undocumented option unchecked and any listed Chinese variety. They describe language evidence, not translation completeness or confirmed current availability.
+Native tile names remain fixed, with translated secondary names. Persian retains right-to-left behavior and isolated contact values. The seven extra source-listed languages now have localized names instead of raw language codes.
 
-| Interface | Listings | Mapped entries | Review |
-| --- | ---: | ---: | --- |
-| English | 211 | 187 | Base text |
-| Chinese, Simplified | 56 | 36 | Draft; fluent-speaker review pending |
-| Chinese, Traditional | 56 | 36 | Draft; fluent-speaker review pending |
-| Filipino | 33 | 21 | Draft; fluent-speaker review pending |
-| French | 23 | 14 | Draft; fluent-speaker review pending |
-| German | 22 | 13 | Draft; fluent-speaker review pending |
-| Hindi | 25 | 14 | Draft; fluent-speaker review pending |
-| Italian | 22 | 13 | Draft; fluent-speaker review pending |
-| Japanese | 26 | 16 | Draft; fluent-speaker review pending |
-| Korean | 28 | 16 | Draft; fluent-speaker review pending |
-| Persian | 29 | 17 | Draft; fluent-speaker review pending |
-| Russian | 25 | 13 | Draft; fluent-speaker review pending |
-| Spanish | 165 | 142 | Draft; fluent-speaker review pending |
-| Vietnamese | 72 | 53 | Draft; fluent-speaker review pending |
+Organization and site names now have separate local display labels; the published spelling appears underneath when needed for recognition. Familiar acronyms, geographical names, postal addresses and identifiers such as CalFresh may retain their identifying spelling. The new labels are draft readings or descriptive renderings, not verified official translations. Instructions that refer to an English button on a provider's site retain the quoted label with a localized explanation. Third-party map labels and external pages follow those services' language behavior.
 
-All languages shows **221 listings / 194 mapped entries**. The first page contains up to 50 cards per evidence group; mapped counts include later-page entries. Choosing a specific spoken Chinese variety or a stricter support filter changes the counts.
+## Automated checks
 
-## Validation limits
+The included Python checker validates 737 required keys in each pack and template placeholders. An instrumented DOM/Leaflet harness exercises 2,873 card-language combinations and 2,522 mapped-entry/language combinations, including all later-page cards, and checks for unexpected English fallback. Separate integration checks cover default counts, filters, native names, RTL state, language names, search, directions and failure behavior. The 23-group search compatibility suite uses historical fixture counts and preserves all 196 interface/query-language combinations.
 
-Automated checks cover all 14 interfaces, all 196 ordered interface transitions using a compatibility fixture, fixed native names, native search aliases, selected-language evidence filtering, Persian DOM direction changes and correct forwarding of native starting points. They do not establish idiomatic translations, rendered layout quality, third-party place recognition or provider language availability.
+These checks are not a rendered-browser or fluent-speaker review. If a pack cannot load, the intentional native-language notice and English fallback remain available. Check actual line wrapping, mobile layout and wording in the browser.
 
-A rendered browser was unavailable during packaging. Check the actual app in the student's browser and obtain fluent-speaker review where possible. Starting-point text is preserved as typed; Google Maps opens externally and follows its own language settings. The resource search uses curated multilingual concepts and indexed text; it is not an unrestricted semantic translator.
+For future data changes, run `python tools/check_translations.py` from the app folder. Add missing mappings before publishing a new resource, and extend the multilingual search index without deleting curated aliases.
+
+The bilingual name update adds 208 explicit name labels per non-English pack. The coverage checker validates these alongside the 737 resource/interface keys. See BILINGUAL_NAMES_2026-10-24.md and BILINGUAL_NAMES_TEST_RESULTS.json.

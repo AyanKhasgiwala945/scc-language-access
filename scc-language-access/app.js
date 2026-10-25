@@ -128,7 +128,7 @@ function populateFilters(data) {
 
 async function loadServices() {
   try {
-    const response = await fetch("data/services.json?v=20261023-1", { cache: "no-cache" });
+    const response = await fetch("data/services.json?v=20261024-2", { cache: "no-cache" });
     if (!response.ok) throw new Error("Could not open services.json (" + response.status + ").");
     const data = await response.json();
     if (!Array.isArray(data.services) || !data.categories) throw new Error("Invalid service data.");
